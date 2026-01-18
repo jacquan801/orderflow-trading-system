@@ -1,0 +1,176 @@
+ORDER
+FLOW
+Metaverse's
+Full Guide
+Copyright ©2023 Metaverse Trading Academy | www.metaversetradingacademy.in
+Metaverse Trading Academy is a NISM Certified by SEBI and one of the
+Best Trading Academy in India, offering world-class education and
+training to traders of all levels. With a wealth of experience in the industry,
+the academy is renowned for its expert training, cutting-edge trading
+tools, and unparalleled support.
+One of the key areas of expertise at Metaverse Trading Academy is share
+market trading. The academy's instructors provide students with a deep
+understanding of the stock market, helping them to navigate complex
+financial instruments, such as futures, options, and derivatives. The
+academy's comprehensive curriculum includes a range of trading
+strategies and techniques, including order flow, market profile, volume
+profile, option chain profile, VWAP theory, and Delta Secret.
+In addition to share market trading, Metaverse Trading Academy also
+provides training in commodity market, crypto market, and forex market
+trading. The academy's instructors are experts in their respective fields,
+and are dedicated to providing students with a comprehensive
+understanding of the markets they trade in. Whether you're interested in
+trading gold, bitcoin, or forex, Metaverse Trading Academy has the tools
+and expertise you need to succeed.
+What sets Metaverse Trading Academy apart from other trading
+academies is its commitment to using institutional-grade tools and
+software. The academy provides students with access to cutting-edge
+trading platforms, advanced charting tools, and real-time market data,
+helping them to make informed trading decisions based on the latest
+market trends.
+Furthermore, Metaverse Trading Academy is dedicated to providing its
+students with unparalleled support. The academy's instructors are
+available to answer questions and provide guidance, and the academy
+also offers a range of support services, including access to a community
+of like-minded traders and ongoing education and training.
+In conclusion, if you're looking for the best trading academy in India, look
+no further than Metaverse Trading Academy. With its expert instructors,
+cutting-edge trading tools, and unwavering commitment to student
+success, Metaverse Trading Academy is the ideal choice for traders of all
+levels.
+Copyright ©2023 Metaverse Trading Academy | www.metaversetradingacademy.in
+Order flow is a footprint chart showing only the real-time market order
+executed trades to study the momentum and strength of the aggressive
+buyers and aggressive sellers. If the market buy order is hit, then the OFA
+is printed on the buy-side where the seller had a limit order and if the
+market sell order is hit, then the OFA is printed on the sell-side where the
+buyer had limit order.
+Please note, a limit order during the execution will get converted into a
+market order when the price reaches the limit level. For example, if the
+price of XYZ is 100, if you keep a Limit Sell order at 105 when the price
+reaches 105, then this limit order will be converted into a market order,
+and it will be released into the system. An order flow chart will include all
+the executed market orders.
+Copyright ©2023 Metaverse Trading Academy | www.metaversetradingacademy.in
+WHAT IS ORDER FLOW?
+Image: A typical Order flow imbalance chart
+A standard order flowchart is shown in the above picture. One can
+add/delete/amend any features of the order flow using the ‘Totals’ option.
+Besides, you can also add volume profile or volume histogram delta bar
+etc .using the same choice.
+Ask – It shows the total ‘Ask’ quantity for the selected time across the price
+range. If you view 15-minute order flow chart, then it shows the total ask
+quantities executed at market rates in that 15-minute window across the
+price range.
+Bid – It shows the total ‘Bid’ quantity executed at market rates for the
+selected time across the price range. If you view 15-minute order flow
+chart, then it shows the total bid quantities in that 15-minute window
+across the price range.
+Copyright ©2023 Metaverse Trading Academy | www.metaversetradingacademy.in
+Cumulative Delta/Volume – In this case, cumulative Delta is represented
+as a percentage of total volume.
+Volume – It shows the total volume for the selected period.
+Cumulative Volume – In this case, the volume of every period is added to
+the current window, and it will be displayed.
+Delta – It is the net difference between the Ask and Bid in that respective
+time window. It is calculated by subtracting the market order volumes
+transacted at the bid price from the market order volumes transacted at
+the ask price.
+Cumulative Delta – In this case, the ‘Delta’ of every selected timeframe is
+added to the Current window, and it will be displayed. It is the total
+volume of market orders traded till that time.
+It provides the broader dimension of the delta as it spans over the entire
+day. So, irrespective of your timeframe, the software totals the entire delta
+across the total time interval and displays a running total. When
+cumulative delta is positive, it reflects the aggressive buyer’s strength
+over the course of the session. 
+When cumulative delta is negative, it indicates the aggressive seller’s
+strength over the course of the session. Cumulative delta should never be
+studied in isolation. Up move in price with an increase in Cumulative
+delta’s positiveness indicate upmove supported by aggressive buyers.
+Thus you can believe the uptrend. However, a fall in Cumulative delta with
+upmove in price indicates long liquidation or profit booking. Similarly, if
+prices fall with increasing negative cumulative delta, that indicates a fall
+in prices supported by aggressive sellers. However, if market prices fall
+without an increase in negative cumulative delta, it indicates short-
+covering and profit- booking by bears.
+Copyright ©2023 Metaverse Trading Academy | www.metaversetradingacademy.in
+The above picture shows the order flow chart for the last 30-minute
+timeframe. In this case, the price range is from 27490 to 27525.
+If a market buy order is hit, then the OFA is printed on the buy-side where
+the seller had a limit order, and if a market sell order is hit, then the OFA is
+printed on the sell-side where the buyer had limit order.
+On the left side, you can see all the executed ‘Sell’ orders at different price
+levels. Similarly, on the right side, you can see all the executed ‘Buy’ orders.
+The price has seen the close below 27490 which indicates sellers were
+active in this time frame.
+It can also be seen on the chart. In this case, sell orders are more (even at
+first look) and a negative delta of 9440 and -5.2% cumulative delta
+indicates sellers are in precise control with the clear fall in price action.
+Delta Divergence occurs when prices are moving up, but Delta is coming
+down or vice versa. It is similar to the RSI divergence concept. If prices are
+going up and Delta reducing, it is an early indication of exhaustion of
+uptrend and reversal can happen anytime. Similarly, if prices are falling
+and Delta is decreasing, it is the first indication of exhaustion of downtrend,
+and reversal can happen anytime. By catching divergent moves, you can
+avoid getting trapped by a false move.
+Copyright ©2023 Metaverse Trading Academy | www.metaversetradingacademy.in
+WHAT IS THE LEVEL 2 NSE DATA?
+Level 1 provides best bid and ask price; Level 2 provides market depth data
+upto 5 best bid and ask prices and Level 3 provides market depth data
+unto 20 best bid and ask prices. Tick by tick data offers full order book. The
+real time data feed is provided in multicast format.
+A word of caution - Use Orderflow as a confirmation tool,
+but don’t use this to initiate a new trade!
+WHAT IS VPOC ZONE?
+VPOC (Volume Point of Control) – is the price, where most of the volume
+traded over the day. Market Profile with prominent VPOC – profile, that has
+clearly one significant VPOC. Value Area (Value) – is the range, where most
+of the volume (70% of the volume) has traded for the day.
+WHAT IS VOLUME POINT OF CONTROL?
+The price level that has the highest volume (widest horizontal row) is
+referred to as the point of control (POC), which identifies the price level
+where most trades took place. The range of prices around the POC that
+contain 70% of total volume for the period is called the value area.
+Copyright ©2023 Metaverse Trading Academy | www.metaversetradingacademy.in
+DO PROFESSIONAL TRADERS USE VOLUME PROFILE?
+A professional trader looks at the volume profile and realizes the stock is
+far away from the current “value area” (VA). Thus, they will put a limit order
+down near the 37700 area, to pick up the long position near the top of the
+value area high (VAH).
+Hope you liked this information and to know more, contact
+us today, we assure you that this tool will make your
+trading more effective so that you can earn maximum.
+That’s our vision. Often referred to as MTA, Metaverse Trading Academy, is a
+financial education and training company based in Rajkot, India. We provide
+education to beginner, intermediate, and advanced traders. 
+For many, MTA is synonymous with high standards, effective teaching, sound
+instructional materials, and a dedicated commitment to performance-
+oriented results. for more information, visit Metaversetradingacademy.in
+MarketTraders.com
+3900 Millenia Boulevard
+Orlando, Fl. 32839
+Ph: 800-866-7431
+Metaverse Trading Academy
+Creating Successful Traders
+Copyright ©2023 Metaverse Trading Academy
+Trading India exchange on margin carries a high level of risk, and may not be
+suitable for everyone. Past performance is not indicative of future results. The
+high degree of leverage can work against you as well as for you. Before getting
+involved in foreign exchange you should carefully consider your personal venture
+objectives, level of experience, and risk appetite. The possibility exists that you
+could sustain a loss of some or all of your initial deposit and therefore you should
+not place funds that you cannot afford to lose. You should be aware of all the
+risks associated with foreign exchange trading, and seek advice from an
+independent financial advisor if you have any doubts. The information contained
+in this web page does not constitute financial advice or a solicitation to buy or sell
+any Forex contract or securities of any type. MTA will not accept liability for any
+loss or damage, including without limitation any loss of profit, which may arise
+directly or indirectly from use of or reliance on such information.
+
+Please read our RISK DISCLAIMER, GENERAL DISCLAIMER and PRIVACY POLICY for
+more information.
+For regular information about this tool join our telegram channel today
+and subscribe our youtube channel https://t.me/MetaverseTA
+VIKAS SINGH GAHLOT
+(NISM Certified by SEBI)

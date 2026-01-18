@@ -1,0 +1,485 @@
+Market Structure Masterclass
+Episode 2 
+Supply & Demand
+ 
+By Pat x Ritesh
+Internal Topics
+1 - What is Supply & Demand?
+2- Orderblocks
+-Orderblock validity
+-Identifying a strong orderblock
+-Types of orderblocks
+-How to trade orderblocks
+3- Breakers
+-What is a breaker?
+-Validity of breakers
+-Trading breakers
+-Using COS
+4-Fair Value Gaps/Imbalance
+-What is an FVG?
+-FVG Examples
+-Identifying supply/demand zones using inefficiency
+-Bonus Section
+Part 1 - What is Supply and Demand?
+-Supply and Demand can be found as areas where institutional buyers/sellers enter the market and can provide 
+possible reversals in a market if found correctly. They are places in price with stacked orders and sometimes we have 
+underwater positions that have been opened and are looking to be getting out in a small loss/breakeven.
+-It is similar to Support & Resistance areas in some sense which act as previous pivot points in price but this time 
+we are ﬁnding untapped ‘Supply or Demand’. 
+-Imbalance between S&D is the main reason why price moves the way it does in any market. Price is attempting to 
+ﬁnd fair value for itself. 
+-When supply exceeds demand then we should see price downtrend. When the demand exceeds supply then we 
+should see price uptrend. If supply and demand are neutral then we should see a range in price.
+-S&D can be found through what is known as an orderblock.
+Supply > Demand = Downtrend
+Demand > Supply = Uptrend
+Demand = Supply = Ranging
+Part 2 - 
+Orderblocks
+Orderblock validity
+Identifying a strong orderblock
+Types of orderblocks
+How to trade orderblocks
+Orderblocks
+-Orderblocks are just another name for locating supply & demand. 
+-Orderblocks are zones in which price marks as a level of interest in where liquidity was injected to be 
+used at a later time. When institutional players move the market away they tend to leave footprints for us 
+retail traders to pick up on.
+-Orderblocks are somewhat like support and resistance areas but instead of being previous points of 
+interest and previous pivot points they act as areas of untapped and fresh supply/demand.
+-Orderblocks constitute supply and demand areas in a visual way. They offer precise entries and easy 
+invalidation levels; therefore, they are a fundamental pillar to price action trading.
+-A bullish orderblock (demand) tends to be the last 
+down candle before an impulsive move that broke 
+structure to the upside. Your orderblock is the origin 
+of that move. 
+-A bearish orderblock (supply) tends to 
+be the last up candle before an impulsive 
+move that broke structure to the 
+downside. Your orderblock is the origin 
+of that move.
+-The structure break can be BOS or COS.
+More OB examples:
+How to know if a OB is valid:
+Not every orderblock you mark out will be 100% conﬁrmed to bounce even if it ticks all of the boxes. Orderblocks 
+are a great tool but by no means a guaranteed win if a trade is executed. So how can we minimize our losses?
+-The orderblock HAS TO lead to a break in structure. This can be either a break in structure of a change of structure 
+(talked about in episode 1).
+-Look for orderblocks around high time frame levels, support/resistance areas for reversal conﬂuence.
+-The higher the time frame of the orderblock the more likely it will give a reversal.
+-If the orderblock originally takes out an opposing orderblock with an impulsive move this adds to the likeness of it 
+being valid.
+-The orderblock must lead to a rapid/impulsive move. Usually leaves imbalance (fvg, we talk about this later on).
+Identifying a strong OB:
+-The best reaction you will get from an orderblock is the ﬁrst time back (FTB). Overtime the more touches you have at this 
+supply or demand the less chance of it continuing to hold as that point of interest. Orders drying out.
+-When identifying a reaction it is good to watch price action on a lower time frame. The more you watch PA around OB’s the 
+more you will understand whether the supply/demand is actually there and whether it is worth entering a trade. 
+-The longer the time spent hovering around/inside the OB (respective to time frame) the less interest you should begin to have 
+with that area giving a reversal.
+-The longer price spends away from the orderblock after the initial impulse the stronger the OB should be.
+-If price starts wicking all the way through the orderblock then it is a signal to me that the supply/demand is not here. 
+-If the zone is strong we should see a clean reversal away from it.
+-An orderblock can fail as supply/demand thus turning into a breaker (opposite orderblock). More on this later in the episode.
+Types of Orderblocks:
+There are 4 different types of orderblocks that can be formed. 2 types of reversal & 2 types of continuation. 
+These can be implemented with BOS & COS.
+Demand Reversals = 
+Drop - Base - Rally
+(Stronger OB’s)
+Demand Continuation = 
+Rally - Base - Rally
+Supply Reversals = 
+Rally - Base - Drop
+(Stronger OB’s)
+Supply Continuation = 
+Drop - Base - Drop
+Orderblock recap:
+1)
+The OB MUST lead to a break in structure.
+2)
+The OB MUST lead to an impulsive move.
+3)
+Try to look for orderblocks that have conﬂuence with HTF key levels.
+4)
+Higher the TF of OB the higher the conviction for a reaction here.
+5)
+Bullish OB (Demand) = Last down candle before the impulsive move up that broke structure.
+6)
+Bearish OB (Supply) = Last up candle before the impulsive move up that broke structure.
+Trading an Orderblock: 
+Example 1: (ATOM, M30)
+a) First we need to ﬁnd our market structure 
+break. In this case it is going to be a demand 
+reversal. 
+Drop - Base - Rally. Trading the change of 
+structure. We locate our market structure 
+break. 
+b) Once our structure break has been 
+conﬁrmed we locate our OB.
+In this case it is the last down candle before 
+the impulsive move up that broke structure
+(Demand).
+c) Now we have located our demand and have a conﬁrmed structure break we are looking for any conﬂuence 
+that might add to the reversal of price at our demand. (Key levels)
+Key support level found & sat above our orderblock. This is a great conﬂuence to have especially with such a 
+clean level we can target now. Eyeing price to move back around into our demand we have located.
+d) Bid the top of the OB with a stop loss below it. If you have a clear level of support you can put your stop 
+loss slightly tighter as long as you have a clear invalidation if we were to lose that level. Target upside 
+liquidity/any untapped swing highs. (Supply is the same but opposite)
+e) Price ﬁlled order block and 
+instantly a great reaction from 
+this area. IMPORTANT as we 
+already spoke about! 
+15% move
+Example 2: (CRV M30)
+a) First we are going to look for a break in 
+structure. Playing a downtrend continuation 
+here, Drop-Base-Drop.
+b) As we watch PA develop and following our 
+current trend of lower highs and lower lows 
+we are waiting for a clear break in structure. 
+A new lower low to be formed.
+c) Price makes an impulsive move to the 
+downside forming a new lower low and a 
+break in structure. 
+d) Now locating our orderblock. (The last up candle before the impulsive move that broke structure to the 
+downside). Also looking for our drop-base-drop. 
+e) Orderblock located. Now for 
+added conﬂuence does the 
+orderblock have some sort of 
+alignment with a higher time 
+frame point of interest? (H1)
+-Yes
+f) Orderblock located, conviction is high. Now all that 
+is left to do is execute the trade once price returns. 
+We take our entry at the bottom with the orderblock 
+and our stop loss above the previous high given this is 
+an area of higher time frame resistance.
+g) Target new lows given we are wanting to play a 
+continuation of the current trend. We are looking for 
+price to make a new lower low.
+Example 3: (BNB H4)
+a) (MSB) Market Structure 
+Break: 
+Market structure is broken 
+indicating orderﬂow wants to 
+trend price lower. 
+Supply reversal - Rally - Base - 
+Drop
+c) Entry would be at the start of the Orderblock which 
+price tagged to the exact dollar and some and target 
+would be swing lows after identifying orderﬂow wanted 
+lower levels when market structure was broken and 
+shifted.
+b) Up move before the down candle that led to 
+break in market structure. Following the break in 
+market structure the price comes back to its 
+identiﬁed supply and origin of the move, now 
+identiﬁed as a bearish orderblock and supply 
+level. Institutional footprint now identiﬁed. 
+Example 4: (AVAX H1)
+a) Price Runs Liquidity to the downside. 
+When swing points get ran it adds to 
+conﬂuence of a reversal. Swing points 
+are often areas where traders like to 
+leave their stops and are known as 
+liquidity pockets in the market. Before 
+smart money can engineer liquidity 
+there needs to be liquidity collected. 
+Liquidity is ran and collected shortly 
+after the down candle before the COS is 
+created. 
+b) Market structure broken following a 
+run of a low. Price puts in a higher high 
+after making lower highs. 
+c) Down candle before the up candle 
+that lead to a break in market 
+structure. After COS price comes back 
+to its identiﬁed demand and origin of 
+the move now identiﬁed as a bullish 
+orderblock and demand level. 
+Institutional footprint now identiﬁed.  
+d) Entry would be at the start of the 
+Orderblock which price tagged and 
+target would be swing highs after 
+identifying orderﬂow wanted higher 
+levels when market structure was 
+broken and shifted.
+Part 3 - 
+Breakers
+What is a breaker?
+Using COS
+Validity of breakers
+Trading breakers
+What is a breaker?:
+-A breaker is when an orderblock fails to hold as a ‘supply or demand’ area and ﬂips for the opposite cause. 
+-For example if a demand fails to be demand it is ﬂipped for supply. 
+-If a supply OB fails to hold then it is ﬂipped as demand. 
+-Similar way to having simple support & resistance ﬂips it works the same way for Supply & Demand.
+-They act as very strong points of interest if located and executed correctly.
+-They are very strong points of interest as large participants that had orders at these Supply/Demands will 
+be looking to get out in a small loss/breakeven once price returns to this area.
+Examples:
+-Bullish Breaker Example. The last up candle that 
+lead to a new low breaking market structure. Thus 
+leaving supply. Price returns to orderblock but fails 
+to act as supply and turns to demand breaker.
+-Bearish Breaker Example. The last down candle that 
+lead to a new high breaking market structure. 
+Demand is formed but when price returns to the 
+orderblock it fails to hold. Forms breaker supply.
+Validity of breakers:
+-MUST have been a valid orderblock previously. 
+-Price should move through the supply or demand with barely any resistance (impulsive move) which gives 
+an instant invalidation thus increasing the validation of the breaker being formed. 
+-If a change of structure happens after the supply/demand has been ﬂipped and invalidated it increases the 
+interest of the breaker. 
+-Breakers work the same way as orderblocks in how to invalidate them. 
+Go back and look at how to ﬁnd strength and weakness of OB’s from the 
+start of this episode and use these tips on breakers also.
+Trading Breakers:
+Example 1: LINK (M30). Supply ﬂipping to bullish 
+breaker.
+a) Locate the trend and market structure. Awaiting any 
+sort of clear sweep and market structure break.
+b) Price sweeps. Orderblock has been found. In this 
+case it is a supply. The last up candle that lead to a 
+break in structure (new lower low).
+c) Is there a higher time frame POI here to add conﬂuence for a possible reversal in play? The exact same 
+scenario as when trading an orderblock.
+-Yes
+d) Of course. Trend is still down. Realistically we are 
+looking to play continuation to the downside. But we watch 
+how price reacts at this supply before executing any trade.
+Price ignores the supply completely with an aggressive 
+move right through it. For added conﬂuence we form a 
+change in structure as we have now put in a higher high.
+Supply ﬂipped for breaker with a lot of signs of strength.
+f) Bid the top of the breaker with a stop loss below it. Given the breaker is strong and valid we should see a 
+very good reaction from here. Targeting the recent highs I have marked. (16% Move)
+Example 2: Matic (H1). Demand ﬂipping bearish breaker.
+a) Price sweeps previous higher. Demand located that lead 
+to a new higher high & sweep. Last down candle before the 
+move that broke structure to the upside.
+b) Demand fails to act as demand and price impulses 
+straight through. Leads to a change in structure. Price has 
+gone from making higher lows to now a lower low (COS).
+Demand has ﬂipped supply and we are looking to bid the 
+retest of orderblock.
+c) Watch for a reaction at the breaker. Take a position at the bottom of it with a stop loss above and target 
+these lows marked. 
+Using COS:
+Flipped s/d is where supply and demand are interacting and have a bit of a battle. you 
+need to ﬁnd out who took control over whom and have your bias built upon the 
+concept. We are not just focusing on the change of structure but we are ﬁnding out if 
+S/D is stronger at this current moment.
+- The ﬁrst example here we have supply which took control over demand. In other 
+words, when the market pulls back to form higher low it failed to hold the low and we 
+have lower low and change of structure.
+- We can sell the pullback to the now supply and have our invalidation above the 
+swing high.
+- Similar concept for demand as well (ex 2). When the market pulls back to make a 
+lower high demand took control of the supply and we broke the high which made the 
+previous low, we have our change of structure. 
+- We can buy the pullback to demand and have our invalidation below the swing low.
+- In the ﬁrst example here price is making HH-HL. So for price 
+to make HH it broke the structure of the high and now we 
+have a demand in grey box.
+- As price is pulling back to our demand zone what we expect 
+is the continuation of the bullish orderﬂow and make HH.
+- But what we often see in the market is price pulls back and 
+ﬁll those buy order and it attempts to make HH but failed to 
+do so. (Also known as a weak low)
+- As soon as price goes below the previous reaction low 
+means demand is failed to do its job and when we take out the 
+initial swing low we will have our change of structure. So 
+what we have now is demand failing and change of structure 
+which denotes a lot of supply has stepped in to take out 
+demand and take out structural low. 
+- So what we can ﬁnd out now is whether the 
+impulsive move down has occurred with 
+having imbalance/inefficiency or not to 
+increase the probability of the setup.
+- We can mark out the supply or breakers to 
+sell the pullback. Stop above the high.
+- Same concept with bullish case just opposite notation and 
+we can see the demand taking over supply once it failed to 
+make LL and leads to a change of structure.
+- We can ﬁnd out whether the impulse move up has occurred 
+with having imbalance/inefficiency or not to increase the 
+probability of the setup.
+- We can mark out the demand or breakers to buy the 
+pullback.
+What is an FVG?
+FVG Examples
+Identifying supply/demand zones using inefficiency
+Bonus Section
+Part 4 - 
+Fair value gap (Imbalance)
+What is an FVG?
+-Fair value gaps can also be known as imbalance. They are formed when you have price imbalances in the 
+market when price is not equal. Areas in the market that only offer one participant that tend to ﬁll the 
+remaining participants at a later time. More buyers than sellers or more sellers than buyers. 
+-Finding these fvgs can become a huge beneﬁt to your trading to add conﬂuence to your entries and 
+directional bias.
+-The higher the time frame the higher the conviction for that area you should have with price reacting there.
+-Having fvg with conﬂuence of key levels/order blocks etc is a huge advantage.
+Examples:
+You can see how it was formed from the bottom of the wick and 
+the top of another wick leaving a so-called “gap”. This is a gap 
+created in price that evidently is partially ﬁlled later on in price 
+action. 
+You need to decide where to bid on the fvg and if it has 
+conﬂuence with a possible order block or key level. Sure price 
+ﬁlled into the fvg here but it didn't completely ﬁll. 
+A lot of traders like to bid on the closest point of imbalance as 
+they ﬁnd it to have a higher hit rate when it comes to entries. 
+For this one if you were waiting for a complete ﬁll of imbalance 
+you would have never got it. 
+BITCOIN H4
+MATIC H4
+Notes:
+Following on from that recent chart I want to 
+make clear that fvg should not be used as a 
+single entry point. Just because an imbalance 
+has ﬁlled it does not necessarily mean that 
+price has to react in this area. There is 
+imbalance all over a single chart on multiple 
+time frames. 
+That previous chart was MATIC H4. Yes price 
+reacted to the H4 imbalance but also had a 
+higher time frame conﬂuence. H12 Supply.
+How to identify best supply/demand zones using inefficiency:
+In order to ﬁnd the best supply & demand zone:
+-Find areas where Inefficiency (fvg) has been created.
+-Find the last recent candle before the Inefficiency.
+-Check after creating inefficiency did it create change of structure or not.
+-Find appropriate breakers or S/D zones below or above inefficiency and that will be the best S/D zone.
+Examples on next slides.
+Using FVG with OB Example
+Taken from Pats PDF:
+a) Here we are playing a demand 
+reversal play. Drop-base-rally. As 
+always we ﬁnd the trend & current 
+market structure. Waiting for possible 
+reversal in play, our COS.
+b) Price grabs liquidity to the downside and instantly 
+reverses given us an impulsive move through supply. 
+Leaving a gap in the market and our FVG is directly 
+above our OB for conﬂuence (the last down candle 
+before the impulsive move up that broke structure).
+Imbalance conﬂuence with 
+Structure break and order 
+block. All 3 of these give you 
+good conviction to take an 
+entry around these levels. 
+Given we want structure to 
+repair itself we would like to 
+see the fair value gap ﬁlled.
+c) Price ﬁlls OB & FVG. We take the 
+long at the top of our orderblock with 
+a stop loss below. This is a really nice 
+example of how price has impulsive 
+moves leaving an imbalance that 
+usually ends up doing a round trip to 
+repair structure before the next 
+move. Target the liquidity above, i.e. 
+above the highs.
+Bonus section.
+Deeper look at FVG (content via rektproofs concepts):
+3 parts to an FVG :
+a) Consolidation: Price consolidates and forms a supply/demand prior to break.
+b) Manipulated Expansion: Price trends one direction in a sudden movement disregarding
+formed levels in between.
+c) Price Retracement: Price slowly retraces to previously formed supply/demand
+ﬁlling the price inefficiencies.
+Example 1: 
+a. Consolidation
+ Price consolidations for a select 
+time. Between consolidation we 
+have bracketing orders. Orders are 
+being traded between a set range 
+constantly exchanging hands. At 
+the same during this consolidation 
+we have bigger market players 
+ﬁlling their positions.
+ In this example we have a consolidation that led to 
+bigger role players ﬁlling their longs in a long period 
+of time. Prior to the up move we form a demand level. 
+(Heavy selling to lure retail to short to quickly offset 
+a break to the upside).
+b. Manipulated Expansion: 
+Rather than creating a clear market 
+structure of lows and highs price 
+instead quickly expands 
+disregarding any resistance on the 
+way up. The market's goal is to lure 
+traders. During this break in the 
+market we can clearly foretell that 
+it was a manipulated move in the 
+fashion that it broke straight up 
+instead of a more organic move up 
+leaving a fair value gap and 
+imbalance in the market. 
+This price pole is heavily favored towards the long side and didn't give 
+any period of time for short positions to ﬁll. Participants get lured 
+into thinking that we are breaking out and start longing this period of 
+price action at the top while those who ﬁlled long positions below 
+start unloading their positions on retail while ﬁlling their short 
+positions. 
+c. Price Retracement 
+Price slowly retraces the breakout move to the origin of the move. Considering the nature of the breakout 
+and how quickly it happened we can assume that this was only a long driven move in the market. Longs 
+being ﬁlled out weighting the market and the sentiment as price retraces market role players start ﬁlling 
+shorts to ﬁll the price inefficiency.
+Example 2:
+a. Consolidation
+ Price consolidations for a select 
+time. Between consolidation we 
+have bracketing orders. Orders are 
+being traded between a set range 
+constantly exchanging hands. At 
+the same during this consolidation 
+we have bigger market players 
+ﬁlling their positions.
+ In this example we have a consolidation that led to 
+bigger role players ﬁlling their shorts in a long period 
+of time. Prior to the down move we form a supply 
+level. (Heavy buying to lure retail to long quickly 
+offset a break to the upside).
+b. Manipulated Expansion: 
+Rather than creating a clear market 
+structure of lows and highs price 
+instead quickly expands 
+disregarding any support on the 
+way down. The market's goal is to 
+lure traders. During this break in 
+the market we can clearly foretell 
+that it was a manipulated move in 
+the fashion that it broke straight 
+down instead of a more organic 
+move down leaving a fair value gap 
+and imbalance in the market. 
+This price pole is heavily favored towards the short side and didn't 
+give any period of time for short positions to ﬁll. Participants get 
+lured into thinking that we are breaking out and start longing this 
+period of price action at the top while those who ﬁlled short positions 
+below start unloading their positions on retail while ﬁlling their long 
+positions. 
+c. Price Retracement 
+Price slowly retraces the breakout move to the origin of the move. Considering the nature of the breakdown 
+and how quickly it happened we can assume that this was only a short driven move in the market. Longs 
+being ﬁlled out weighting the market and the sentiment as price retraces market role players start ﬁlling 
+longs to ﬁll the price inefficiency.
+Homework
+This episodes homework will probably take quite a bit of backtesting but it is easier to spot these play out 
+backtesting than trying to see them develop in real time. On each orderblock try to ﬁnd a valid setup that you could 
+have played out.
+- Find 1 demand reversal orderblock.
+- Find 1 demand continuation orderblock.
+- Find 1 supply reversal orderblock.
+- Find 1 supply continuation orderblock.
+- Find 1 breaker orderblock can be bullish or bearish.
+- Find a reversal orderblock setup with imbalance above/below it depending on whether its S/D.
+End of MSM Episode 2

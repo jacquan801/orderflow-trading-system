@@ -1,0 +1,25 @@
+Volume Profile & VWAP Strategy Guide
+Overview:
+This trading method utilizes volume distribution and VWAP (Volume Weighted Average Price) to find
+high probability trades.
+It's effective for both scalping and swing trading.
+Core Concepts:
+- High Volume Nodes (HVN) and Low Volume Nodes (LVN)
+- VWAP deviation levels and mean reversion
+- Point of Control (POC) as a magnet for price
+Trade Setup:
+1. Identify value area and POC from volume profile.
+2. Use VWAP standard deviation bands (±1, ±2) for overbought/oversold zones.
+3. Enter trades when price reverts to VWAP after testing an LVN.
+Indicators:
+- Volume Profile
+- VWAP Bands
+- RSI or CCI for confirmation
+Timeframes:
+- 5min/15min for intraday
+- 1hr/4hr for swing
+Risk Management:
+- Define stop-loss based on LVN rejection or ATR.
+- Use volume clusters to set profit targets.
+Note:
+Avoid entries during low volume periods. Works best in trending or mean-reversion markets.

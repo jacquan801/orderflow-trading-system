@@ -1,0 +1,677 @@
+50 
+ 
+Volume Cluster (within a REJECTION) 
+This is very similar to the previous trading setup. The only difference is that (in step 2) you 
+look for the significant Volume Cluster in a strong rejection of lower or higher prices (not in a 
+trend). 
+A strong rejection of higher prices is when the price goes aggressively upwards and then it 
+suddenly turns and goes into a rapid sell-off (= higher prices got rejected). A rejection of lower 
+prices is the same, only reversed. 
+The picture below shows a strong rejection of higher prices: 
+ 
+ 
+Here is the complete guide step by step: 
+1. Set your Order Flow software to show Volumes (not Bid x Ask). This will make it way 
+easier to identify heavy volume zones. This way, the Order Flow will show in shades 
+of grey and the heavy volume areas will stand out more. 
+2. Find a strong rejection of higher or lower prices and look for dark grey areas (Volume 
+Clusters) that stand out. Those show heavy volumes (institutional activity).  
+3. You need to see the price move away from the Volume Cluster making at least one or 
+two whole footprints (candles) above or below this area. I like to use the 30 Minute 
+footprint chart for this. 
+4. Then you need to wait for a pullback. When the price returns back to the Volume 
+Cluster, you enter your trade. 
+51 
+ 
+5. If the Volume Cluster got formed in a rejection of lower prices, you look to go Long (in 
+the direction of the rejection). If there was a rejection of higher prices, you look to 
+take a Short trade. 
+ 
+The logic behind this setup is the same as with the Volume Clusters in a trend mentioned 
+earlier. In this case, the strong Buyers entered much of their position in the Volume Cluster 
+created during the initial rejection. As the price later retested this area, those Buyers were 
+defending their Longs and Sellers abandoned their Shorts. 
+ 
+ 
+52 
+ 
+EXAMPLES: Volume Clusters (within a REJECTION) 
+Example #1: Volume Cluster (within a rejection) 
+ 
+ 
+Example #2: Volume Cluster (within a rejection) 
+ 
+53 
+ 
+Example #3: Volume Cluster (within a rejection) 
+ 
+ 
+Example #4: Volume Cluster (within a rejection) 
+ 
+ 
+54 
+ 
+Trading Setup #2: Multiple Nodes 
+This setup is designed to track institutional trading activity using the High Volume Nodes 
+(HVN). The HVN shows where the heaviest volumes were traded within one footprint by 
+creating a black outline around that cell. 
+ 
+This setup focuses on finding two consecutive footprints that have their HVNs at the same 
+price level—this is what I call the “Multiple Node.” This tells us that in both these footprints 
+the most important price level was the same. Therefore, we can assume that this level is 
+important. 
+In this setup, the minimum number of footprints with HVNs next to each other is two. If there 
+are more, then the level is even stronger. 
+I look for the Multiple Nodes in these significant areas: 
+• Within a trend 
+• Before a trend 
+• In a strong rejection of higher/lower prices 
+This trading setup does not use Bid x Ask, so you can apply it to spot Forex as well (I still 
+recommend Futures though). 
+ 
+The concrete steps to trading the Multiple Nodes setup are: 
+1. Set your Order Flow so it shows Volumes (this is only my preference. You can also use 
+Bid x Ask setting). My preferred time frame is the 30 Minute chart. 
+55 
+ 
+2. Identify a place where there are more HVNs next to each other (= Multiple Node). This 
+place needs to form before the start of the trend, within a trend, or in a strong 
+rejection of higher/lower prices. 
+3. There need to be at least two whole footprints formed AFTER the Multiple Node was 
+formed. Those footprints need to be completely above or below the Multiple Node. 
+4. Wait for a pullback to the Multiple Node. 
+5. Enter a trade. If the price hits the Multiple Node from above, then go Long. If the price 
+hits the Multiple Node from below, then go Short. Trade only the first touch (first test). 
+ 
+ 
+ 
+56 
+ 
+EXAMPLES: Multiple Nodes 
+Example #1: Multiple Nodes (in a Trend) 
+ 
+ 
+Example #2: Multiple Nodes (in a Trend) 
+ 
+ 
+57 
+ 
+Example #3: Multiple Nodes (before a Trend) 
+ 
+ 
+Example #4: Multiple Nodes (before a Trend) 
+ 
+58 
+ 
+Example #5: Multiple Nodes (in a strong rejection of higher/lower prices) 
+ 
+ 
+Example #6: Multiple Nodes (in a strong rejection of higher/lower prices) 
+ 
+ 
+59 
+ 
+Trading setup #3: Trades Filter 
+The Trades Filter setting is a unique feature of my Order Flow software. It enables you to filter 
+out the market's noise and display only the largest trading orders (the BIG guys). This simple 
+strategy is based on following those big orders. 
+You can set the Trades Filter in the indicator settings to show only trades bigger than X lots. 
+In the picture below, I put the filter to 25, which means it will only show trades with more 
+than 25 lots executed with ONE order (as I mentioned earlier, it won’t catch the Iceberg 
+orders). 
+I currently use this setting with currency Futures (mainly EUR futures – 6E): 
+ 
+ 
+Every trading instrument has its own specifics and different volumes. The 25 lot setting suits 
+currency Futures, but it does not work, for example, on the ES (S&P 500 futures). There the 
+number needs to be significantly higher—around 300 or more. Also, heavy volumes are 
+traded only in the US session, so you won’t get any signals during the EU or Asian session. 
+You need to adjust this number to the instrument you’re trading and, in some cases, the time 
+of day you’re trading as well. A rule of thumb here is to set it to a number that gives you 
+around 5–10 trading signals per day.  
+Let’s now talk about the setup so all this becomes clearer.  
+ 
+ 
+ 
+ 
+60 
+ 
+The setup is very similar to Setup #1: Volume Clusters. Here are the steps: 
+1. Set your Order Flow to show Bid x Ask. Then enable the Trades Filter in the Indicator 
+settings and set the minimum trade size (for EUR Futures, I use 25 lots). 
+2. Look for highlighted values (red/green) on the Trades Filter—values that are not 0. 
+Those are big trading orders that work as strong Support and Resistance zones. 
+3. You need to see the price move away from such an area first, making at least one or 
+two whole footprints (candles) above or below this area. I like to use the 30 Minute 
+footprint for this. 
+4. Then you need to wait for a pullback. When the price returns to this big order area, 
+you enter your trade. 
+5. If the price hits this area from above, then you enter Long. If it makes a pullback from 
+below, then you go Short. Green does not mean you go Long and red does not mean 
+you go Short! 
+6. Trade only the first hit (first test). Don’t attempt to trade one trading level more than 
+once, as the probability of a 2nd successful reaction to the same level is smaller. 
+ 
+You can trade this setup as a standalone setup, or you can decide to trade it after you see the 
+entry point gets confirmed by any of the “trade confirmation” setups taught in this book. 
+*BTW – If you decide to use my Order Flow software, you will also receive my trading 
+workspaces. This way, you actually won’t need to set the Trades Filter yourself. 
+61 
+ 
+EXAMPLES: Trades Filter 
+Example #1: Trades Filter 
+ 
+ 
+Example #2: Trades Filter 
+ 
+ 
+ 
+62 
+ 
+Example #3: Trades Filter 
+ 
+ 
+Example #4: Trades Filter 
+ 
+ 
+ 
+ 
+63 
+ 
+Example #5: Trades Filter 
+ 
+ 
+Example #6: Trades Filter 
+ 
+ 
+64 
+ 
+Trading setup #4: Stacked Imbalances 
+An Imbalance means that one side of the market is way stronger than the other. Either the 
+Buyers are way stronger than the Sellers or the Sellers are much stronger than the Buyers. 
+This “strength” is measured by comparing the Bid and Ask. The default setting of my software 
+is that if Bid is 300% or more than the Ask, it is marked (in blue color) as Selling Imbalance. If 
+the Ask is 300% or more than the Bid, it is a Buying Imbalance (also in blue). 
+Selling Imbalances often occur in a downtrend and Buying Imbalances often show in an 
+uptrend. 
+Selling Imbalances occur at the Bid; Buying Imbalances occur at the Ask. 
+ 
+You have the option to turn on/off the imbalances as well as change the trigger percentage 
+in my Order Flow software settings. 
+65 
+ 
+ 
+ 
+If there are multiple Stacked Imbalances on top of each other, this represents a strong 
+Support/Resistance zone. It indicates that either Buyers or Sellers were really active and 
+strong at this place. It also implies that when the price comes back into this area again, it is 
+likely that those Strong Buyers/Sellers will become active again. We can expect that there will 
+be a reaction.  
+ 
+The way to trade this is very similar to the previous setups: 
+1. Set your Order Flow to show Bid x Ask. Make sure you have the Imbalances turned 
+“on” in the Indicator settings. 
+2. If there are more than three Buying or Selling Imbalances stacked on top of each other 
+(default setting, which you can change), then it represents a Stacked Imbalance and 
+this zone will automatically get highlighted. A Support zone created by Stacked Buying 
+Imbalances gets highlighted in green. A Resistance zone created by Stacked Selling 
+Imbalances gets highlighted in red. 
+3. You need to see the price move away from these highlighted areas first, making at 
+least one or two whole footprints (candles) above or below it. I like to use the 30 
+Minute footprint chart for this. 
+66 
+ 
+4. Then you need to wait for a pullback. When the price returns back to this Stacked 
+Imbalance zone, then you enter your trade. 
+5. If the price hit this zone from above, then you enter Long. If it makes a pullback from 
+below, then you go Short. An area highlighted in red = Resistance. An area highlighted 
+in green = Support. 
+6. Trade only the first hit (first test). Don’t attempt to trade one trading level more than 
+once as the probability of a second successful reaction to the same level is much lower. 
+7. It is best to look for Stacked Imbalances within a trend or before a trend begins. 
+Additionally, it does not need to be a strong trend; a strong one-way price movement 
+will do. 
+ 
+ 
+ 
+ 
+ 
+ 
+67 
+ 
+EXAMPLES: Stacked Imbalances 
+Example #1: Stacked Imbalances 
+ 
+ 
+Example #2: Stacked Imbalances 
+ 
+ 
+68 
+ 
+Example #3: Stacked Imbalances 
+ 
+ 
+Example #4: Stacked Imbalances 
+ 
+ 
+ 
+69 
+ 
+Example #5: Stacked Imbalances 
+ 
+ 
+Example #6: Stacked Imbalances 
+ 
+ 
+70 
+ 
+Trading setup #5: Unfinished Business 
+Unfinished Business represents a market imperfection. It shows that when the price changed 
+its direction, the high or low it created did not form properly. 
+There is an Auction process when a new high/low is formed, and this process needs to end in 
+a certain way. A properly formed high needs to have 0 contracts traded at Bid, and a properly 
+formed Low needs to have 0 contracts traded at Ask. 
+When the market turns from a new low or high without this happening (Bid AND Ask are both 
+more than 0), it is called an Unfinished Business (or a Failed Auction).  
+My software makes this easy to spot by drawing a dotted green or red line there: 
+ 
+Now I am going to show you a few tips for how you can use Unfinished Business. I don’t have 
+a trading setup based solely on trading Unfinished Business; instead, I use it primarily to 
+support other trade setups. 
+The main thing to remember about Unfinished Business is that it works like a magnet. The 
+price is drawn towards it, and if it comes close, it is likely to move through it. 
+71 
+ 
+So, if Unfinished Business works as a magnet, how do we use this information? There are 
+several ways: 
+• Take Profit 
+• Stop Loss 
+• Confirmation 
+• Warning against bad trades 
+ 
+Take Profit 
+If you are in a profitable trade and you are thinking about taking your profit, you can check if 
+the price is moving towards Unfinished Business. If it is, then you might remain in your 
+position a little bit longer until the price tests the Unfinished Business—because it should 
+work as a magnet. This can help you to stretch your Take Profit by a few pips. Be careful, 
+though, as there is no guarantee the market will test the Unfinished Business if it is too far 
+away. This technique for extending your take profit works best if the price is already close to 
+the Unfinished Business.  
+ 
+I was using this method in a live trading video, which you can find on the webpage I made for 
+you (https://www.trader-dale.com/of-book/) 
+72 
+ 
+This particular video is called “LIVE: Trading JPY Futures - Trailing Position and Delta 
+Divergence.” 
+ 
+Stop Loss 
+When you are deciding where to place your Stop Loss, bear in mind that Unfinished Business 
+works like a magnet. If you place your SL in a way that the Unfinished Business is behind it, 
+then if the price comes close to your SL, it will most likely shoot past it—to test the Unfinished 
+Business. 
+ 
+I am not saying I always stick to these rules regarding the Unfinished Business as this is not 
+my main trading strategy. I use Unfinished Business mostly to read the charts, feel what is 
+going on, and make the best picture of what I expect to occur. No trade is perfect, and there 
+will always be something you won’t like. But you need to weigh the pros and cons and decide 
+in the end whether the trade is worth taking the risk. 
+ 
+Confirmation 
+Bearing in mind that Unfinished Business works as a magnet, you can also use it to confirm a 
+trend. Imagine you are in a Long position and the price goes upwards but then it reverses and 
+73 
+ 
+it starts going against you. Unfinished Business can help you identify whether this is most 
+likely just a pullback or if this is a change of a trend. If you see Unfinished Business at the top 
+of the reversal, then the price probably turned temporarily. It will likely continue upwards 
+again to test the Unfinished Business (magnet).  
+ 
+ 
+I also used this approach in the live trading session video called “LIVE: Trading JPY Futures - 
+Trailing Position and Delta Divergence.” (https://www.trader-dale.com/of-book/) 
+ 
+Warning against Entering a Bad Trade 
+The Unfinished Business can also warn you against entering a bad trade. Again, the logic is 
+that Unfinished Business works as a magnet, and if the price comes close, it will most likely 
+test it. 
+Simply put, you don’t want to enter a Long trade when there is the Unfinished Business below 
+and you don’t want to enter a Short trade when there is the Unfinished Business above your 
+entry. 
+Why? Because Unfinished Business works as a magnet, and by entering such a trade you 
+would risk the price shooting past your trade entry to test the Unfinished Business. 
+74 
+ 
+ 
+ 
+Below are some more examples of Unfinished Business. Notice how the price has the 
+tendency to hit those areas and fix the market imperfection that Unfinished Business 
+represents. 
+ 
+ 
+75 
+ 
+EXAMPLES: Unfinished Business 
+Example #1: Unfinished Business 
+ 
+ 
+Example #2: Unfinished Business 
+ 
+ 
+76 
+ 
+Example #3: Unfinished Business 
+ 
+ 
+Example #4: Unfinished Business 
+ 
+ 
+ 
+77 
+ 
+Example #5: Unfinished Business 
+ 
+ 
+Example #6: Unfinished Business 
+ 
+ 
+ 
+78 
+ 
+Example #7: Unfinished Business 
+ 
+ 
+Even though I spent quite a lot of space talking about various uses of Unfinished Business, I 
+would still advise you to focus on the other setups first. Those are standalone and proven 
+trading setups. Unfinished Business is something extra—a bonus. It is an approach that only 
+helps you read the market and helps with your decision-making. Your trading should be based 
+on other strategies, and Unfinished Business should be used as an addition to that.  
+ 
+ 
+79 
+ 
+Order Flow – Confirmations 
+Confirmation setups are not standard trading setups. You should not base your trading 
+strategy on them alone. Their strength lies in giving you a hint when the market is starting to 
+react to a Support/Resistance zone you found using one of your main trading setups. That 
+would be a setup based on Volume Profile or one of the setups I showed you in the previous 
+chapter. 
+This is how it works:  
+First, go through the chart and identify the Support and Resistance zones. You can do this 
+with Volume Profile, Order Flow main setups, or identify S/R zones another way you are 
+familiar with. 
+After that, mark those S/R zones in your chart. Then wait until the price makes it there. When 
+it does, switch to Order Flow, and wait for a confirmation.  
+It is important to note that Support and Resistance are ZONES, NOT EXACT levels. When the 
+price reaches such a zone, you want to see a confirmation there, somewhere within that zone. 
+Such a confirmation tells you that the BIG guys (institutions) are starting to react there. 
+There are four confirmations I like to use. These can give you the final push to enter your 
+trade.  
+I also like to use these confirmations when I am unsure whether or not to take a trade. This 
+can be, for example, because the price moves very quickly and aggressively against my trading 
+level or the trading level is not really clear (not clear where exactly to place it). I also use 
+confirmations when my trading level is not particularly strong and I am not sure whether to 
+trade it or not. 
+In all such situations, Order Flow confirmation can help you decide whether to take the trade 
+or skip it. 
+There are four confirmations I look for when the price reaches a significant Support or 
+Resistance zone. I look for: Big Limit Orders, Absorption, a sign of Aggressive Buyers/Sellers, 
+and confirmation on the Cumulative Delta.  
+80 
+ 
+Confirmation Setup #1: Big Limit Orders 
+When the price reaches a strong Support/Resistance zone, you need to see a sign of a reaction 
+first. This sign could be a BIG institution jumping into the market. 
+You want to see somebody big who has been waiting around the S/R zone (like you have been) 
+to jump in the trade. 
+Passive traders who wait for the price to come to them use Limit orders. They don’t chase the 
+market with aggressive Market orders. A Limit order is more suitable because they get filled 
+for the price THEY want. 
+The Limit Confirmation Strategy is quite simple. First, you identify a significant S/R zone (for 
+example, with Volume Profile). Then you wait and look for somebody big to jump in a trade 
+there. 
+• To get a Resistance zone confirmed, you need to see a Limit Sell order appear.  
+• To get a Support zone confirmed, you need to see a Limit Buy order appear.  
+ 
+Important: a Limit Sell shows on the Ask and a Limit Buy shows on the Bid. 
+ 
+ 
+81 
+ 
+Steps to Limit Orders Confirmation Setup: 
+1. Identify a strong Support/Resistance zone using your primary strategy (this could be 
+Volume Profile, Order Flow, Price Action, etc.). 
+2. When the price gets to that zone, open your Order Flow and wait for a big Limit order 
+(unusually large volumes) to appear. For a Short trade confirmation, you want to see 
+a large number on the Ask. For a Long trade confirmation, it needs to appear on the 
+Bid. 
+3. I prefer to look for such confirmations on a 5 Minute Bid x Ask Order Flow chart. 
+4. An important fact to remember is that unusually large volume is different for each 
+trading instrument and each trading session! That’s why it is essential to start trading 
+with just one trading instrument. After you have mastered it, only then should you 
+look to add another.  
+5. Enter your trade as soon as you identify the big Limit order. Sometimes it does not 
+appear all at once, and it may take a few minutes until the whole order is placed. 
+ 
+Below is a EUR Futures, 5 Minute chart showing a Long trade confirmation. If this occurred in 
+a Support zone, it would be a confirmation to enter a Long trade immediately. 
+ 
+82 
+ 
+Below is a EUR Futures, 5 Minute chart showing a Short trade confirmation. If this occurred 
+in a Resistance zone, it would be a confirmation to enter a Short trade immediately. 
+ 
+ 
+More examples of the Limit order confirmation are below. To reiterate for emphasis, the 
+confirmation must appear around a Support/Resistance zone, NOT just anywhere! I will show 
+you how to identify S/R zones using Volume Profile later in this book. 
+ 
+ 
+83 
+ 
+EXAMPLES: Big Limit Orders 
+Example #1: Big Limit Orders 
+ 
+ 
+Example #2: Big Limit Orders 
+ 
+84 
+ 
+Example #3: Big Limit Orders 
+ 
+ 
+Example #4: Big Limit Orders 
+ 
+ 
+85 
+ 
+Example #5: Big Limit Orders 
+ 
+Example #6: Big Limit Orders 
+ 
+86 
+ 
+Confirmation Setup #2: Absorption 
+This confirmation setup is similar to the Limit order setup, only a bit simpler. 
+In this case, the confirmation you want to see in a Support/Resistance zone is Buyers or Sellers 
+who absorb all the market momentum. 
+Imagine, for example, that Sellers are pushing the price downwards using aggressive Market 
+Sell orders. But then strong Buyers appear, and they absorb all the selling pressure—all the 
+selling momentum. They buy everything the Sellers are selling. The price does not drop 
+anymore, and heavy volumes start to appear. Those heavy volumes appear on the BID 
+(aggressive Sellers) and ASK (aggressive Buyers). 
+So, when you see huge volumes traded on the Bid and Ask (both!) around some S/R zone, 
+then it is most likely the Absorption taking place. What is happening there is that the Selling 
+or Buying pressure (momentum) is getting absorbed, making a price reversal likely. That’s the 
+confirmation you want to see! 
+ 
+ 
+It is also hard to provide an exact definition of the term “unusually large volumes” as they are 
+different for every trading instrument and trading session. With that said, a simple technique 
+you can use is to look at recent Order Flow footprints and determine an average cell volume. 
+An “unusually large” or “huge” volume would be volume way above this average. 
+87 
+ 
+An important thing to keep in mind is that this large volume doesn’t appear all at once. It can 
+take a while before you can safely tell that the volumes you see jumping in are unusually large 
+compared to the average. 
+ 
+Steps of the Absorption Setup: 
+1. Identify a strong Support/Resistance zone using your main strategy (this could be 
+Volume Profile strategies, Price Action strategy, etc.). 
+2. When the price gets near that S/R zone, open your Order Flow chart and wait for 
+unusually heavy volumes to appear on Bid and Ask (both!). The absorption needs to 
+appear around the S/R zone. If it does, then the S/R zone is confirmed. 
+3. Enter your trade as soon as you identify the Absorption. It may take a few minutes 
+until all the orders on Bid and Ask are placed before you can safely tell that the market 
+is absorbing the Buying/Selling pressure. 
+I prefer to look for the Absorption on the 5 Minute chart or on a 30 Minute chart. 
+ 
+ 
+ 
+88 
+ 
+EXAMPLES: Absorption 
+Example #1: Absorption 
+ 
+ 
+Example #2: Absorption 
+ 
+89 
+ 
+Example #3: Absorption 
+ 
+ 
+Example #4: Absorption 
+ 
+90 
+ 
+Example #5: Absorption 
+ 
+ 
+Example #6: Absorption 
+ 
+91 
+ 
+Confirmation Setup #3: Aggressive Orders and Delta 
+A really nice confirmation is when you spot aggressive market participants joining the party 
+around a strong Support/Resistance zone. 
+For example, imagine the price moving upwards, entering a Resistance zone, and then 
+aggressive Sellers start to appear. This is a typical indication that the price will most likely turn 
+downwards. 
+If the price enters a Resistance zone and you see big volumes starting to appear on Bid, then 
+it is a confirmation that aggressive Sellers are jumping in. 
+If the price enters a Support zone and you see big volumes starting to appear on Ask, then it 
+is confirmation that aggressive Buyers are jumping in. 
+Aggressive Buyers show on Ask and aggressive Sellers show on Bid.  
+It looks like this: 
+ 
+ 
+Those aggressive Buyers/Sellers reveal to you that they see the Support/Resistance as well as 
+you do and that they want to trade it. They don’t want to miss this trading opportunity. In 
+order not to miss it, they need to enter their trade with a Market order. With a Market order 
+they can be 100% sure their trading order will get filled.  
+92 
+ 
+You can look for aggressive Buyers or Sellers by reading individual cells within each footprint 
+(for this, I prefer 5 Minute footprints). Another way to get a quick picture of what is going on 
+in the footprint is the Delta. 
+ 
+Delta 
+Delta shows a sum of Bid and Ask for each footprint. 
+If the Delta below the footprint is negative, then more volumes were traded at the Bid. This 
+means that aggressive Sellers dominated in that given footprint. The opposite goes for a 
+positive Delta. A positive Delta tells us that there were more volumes traded on the Ask and 
+that aggressive Buyers dominated that footprint. 
+Delta shows below each footprint with my Order Flow indicator either as a negative red 
+number or as a positive green number. 
+ 
+ 
+ 
+ 
+ 
+ 
+93 
+ 
+Steps to Aggressive Orders + Delta Setup: 
+1. Identify a strong Support/Resistance zone using your main strategy (this could be a 
+Volume Profile strategy, Price Action, etc.). 
+2. When the price gets near that S/R zone, open your Order Flow chart (with Bid x Ask 
+cell content and 5 Minute time frame) and look for aggressive orders. 
+If the price entered a Resistance zone, you want to see aggressive Sell orders (way 
+larger volumes on the Bid than the Ask). If the price reached Support, you want to see 
+aggressive Buy orders (way larger volumes on the Ask as compared to the Bid).  
+If Bid grows bigger than Ask or the other way around, it will also show on the Delta.  It 
+means that aggressive Buyers or Sellers started to jump in. 
+For a Short trade confirmation, you want to see a negative Delta. For a Long trade 
+confirmation, you want to see a positive Delta. 
+3. When you recognize that aggressive Buyers or Sellers have started to jump in and 
+confirmed your Support/Resistance zone, you can immediately enter your trade.  
+ 
+ 
+ 
+94 
+ 
+BONUS: Confirmation #1 or #2 Combined with Confirmation #3 
+The best scenario you can ask for is when there is a combination of two confirmations. The 
+first confirmation you will see is either confirmation #1 (Limit order) or confirmation #2 
+(Absorption). The confirmation that comes after is the one I have just shown you—the 
+“Aggressive orders” confirmation. 
+This basically means that some large passive market participant was waiting for the 
+Support/Resistance to get hit. Then this big guy jumped in (Limit order or Absorption), which 
+caused a snowball effect and more people started to join in, this time more aggressively (with 
+Market orders) as they did not want to miss the opportunity. 
+Here is an example: 
+ 
+ 
+ 
+ 
+95 
+ 
+EXAMPLES: Aggressive Orders and Delta 
+Example #1: Aggressive Orders and Delta 
+ 
+ 
+Example #2: Aggressive Orders and Delta 
+ 
+96 
+ 
+Example #3: Aggressive Orders and Delta 
+ 
+ 
+Example #4: Aggressive Orders and Delta 
+ 
+ 
+97 
+ 
+Example #5: Aggressive Orders and Delta 
+ 
+ 
+ 
+98 
+ 
+Confirmation Setup #4: Cumulative Delta Divergence 
+Before I describe this strategy, let me first tell you the distinction between Delta and 
+Cumulative Delta.  
+Delta = Ask – Bid. 
+Simply put, Delta is the difference between Buyers and Sellers in each footprint.  
+Cumulative Delta is a sum of all Deltas since the beginning of the day. For example, if the 1st 
+footprint has Delta = 30, the 2nd footprint has Delta = 100, and the 3rd footprint has Delta = -
+50, then by the time the 3rd footprint finishes printing, the Cumulative Delta will be +80 
+(30+100-50). 
+ 
+Here is an example: 
+ 
+As you can see in the picture above, the Order Flow software automatically calculates the 
+Cumulative Delta in the summary panel below the chart. This is a standard feature included 
+with most Order Flow software. 
+ 
+99 
+ 
+However, there is an easier way to display the Cumulative Delta. In my Order Flow software, 
+you can print Cumulative Delta on a 1 Minute line chart, and this is how it looks: 
+ 
+I recommend opening a simple Price chart (1 Minute time frame) atop the Cumulative Delta 
+line chart. This way, you can easily compare price and Cumulative Delta movement, allowing 
+you to spot divergences between the two much more easily. It looks like this: 
+ 

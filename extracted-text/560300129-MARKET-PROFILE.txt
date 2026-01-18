@@ -1,0 +1,583 @@
+Este artículo es un resumen de cómo abordo una 
+sesión de negociación abierta de acuerdo con los 
+principios introducidos por James Dalton en su libro 
+"Mind Over Markets". 
+Introducción 
+Pasé parte del año pasado haciendo trabajo estadístico 
+en Open Ranges. Es un tema bastante 
+interesante. Está lejos de ser una ciencia perfecta, sin 
+embargo, hay oportunidades interesantes, bordes, que 
+se presentan durante las aperturas del mercado. 
+Mi primer encuentro con el tema Market Opening fue 
+hace 7 años cuando estaba leyendo por enésima vez el 
+libro "Street Smarts" de Larry Connors y Linda Bradford 
+Raschke. 
+Estaba estudiando Range Contraction and expansion = 
+Volatility en ese momento, por lo tanto, tratando de 
+poner en mis manos TODO lo que pudiera encontrar 
+sobre el tema. La razón detrás de esto fue el hecho de 
+que la volatilidad podría ser más fácil "Predicho o 
+Estimado" que los precios. No estaba estudiando 
+Openings / Open Ranges en ese momento. 
+En el capítulo de 19 Street Smarts, discutieron los 
+principios de Volatility + Open Range presentados por 
+Toby Crabel. Los hechos y datos presentados fueron 
+muy interesantes. Corrí a la tienda al día siguiente y 
+compré una copia del libro de Toby Crabel, "Day 
+Trading with Short Term Price Patterns and Opening 
+Range Breakout". Fue un descubrimiento emocionante , 
+al menos para mí. 
+No estaba interesado en el comercio diario en ese 
+momento, por lo tanto, no sabía que The Open Range 
+era uno de los factores más importantes para el 
+comercio intradía. Una vez que eso quedó claro, el 
+siguiente factor interesante fue el hecho de que 
+parecía ser estadísticamente medible y podría 
+proporcionar una ventaja. 
+No era consciente de la ventaja significativa que se 
+podía obtener al identificar y reconocer los diversos 
+tipos de mercado abierto que se desarrollan a 
+diario. Como las estadísticas y las condiciones reales 
+del mercado a menudo gobiernan, es raro encontrar 
+que dos días sean exactamente idénticos. Podemos 
+encontrar fuertes similitudes pero raramente 
+coincidencias perfectas. 
+Del Sr. Crabel, quedó claro que para el COMERCIO A 
+CORTO PLAZO, es extremadamente importante 
+SALTAR TEMPRANO en el TREN EN 
+MOVIMIENTO. ¡Cuanto antes sea la entrada, mejores 
+serán las posibilidades de éxito! IMPERATIVO y 
+claro. Principalmente en los DÍAS DE 
+TENDENCIA. Todos esperamos atraparlos, ¿no? 
+Los trabajos de otros autores, es decir, Mark Fischer, 
+Linda Bradford, Connors, señalaron las mismas 
+conclusiones. 
+Teniendo esa información de fondo, en 2009 cuando 
+estaba estudiando el perfil del mercado y me encontré 
+con los capítulos de tipos abiertos, me pareció muy 
+interesante la estructura presentada. 
+Peter Steidlmayer había categorizado en cuatro tipos 
+principales. La identificación de estas aperturas puede 
+dar pistas invaluables sobre cómo se espera que se 
+desarrolle el día y, lo que es más importante, qué 
+operaciones deben evitarse y qué operaciones 
+presentan la mayor probabilidad de 
+probabilidad. Reconocer estas variaciones abiertas 
+también da indicaciones tempranas sobre qué 
+participantes del mercado están presentes o entrando o 
+saliendo del mercado. 
+Creo que de todos los tipos, Open-Drive y Open-Test 
+Drive son los más fáciles de detectar. El estudio de la 
+sesión de la noche a la mañana o la sesión "GLOBEX / 
+ETH" (Horario de negociación electrónica) es esencial 
+para proporcionar pistas sobre la probabilidad de una 
+conducción abierta o una prueba abierta. 
+Los profesionales del comercio a corto plazo ponen 
+gran énfasis en los precios altos y bajos durante la 
+noche. Estas son áreas importantes y dan pistas sobre 
+el inventario para la sesión de día entrante. La 
+preparación junto con la experiencia y la conciencia 
+pueden alertar a los operadores competentes para que 
+se preparen para la posibilidad de tales oportunidades 
+de mercado y oportunidades de ganancias antes de que 
+ocurran. 
+Tipos abiertos de perfil de mercado de 
+Mind Over Markets 
+En Mind Over Markets, el Sr. Dalton, el Sr. Dalton 
+describió los tipos abiertos y abiertos como sigue. 
+Información temprana del mercado que puede dar 
+pistas sobre la dirección del mercado y la confianza: 
+•  1) Precio de apertura dentro o fuera del valor / 
+rango de ayer 
+•  2) Trading Day Extreme 
+•  3) Tipo de apertura 
+•  4) Aceptación de precios dentro o fuera del valor / 
+rango de ayer 
+  
+Precio de apertura dentro o fuera del 
+valor / rango de ayer 
+•  1) Si el precio de apertura está dentro del Valor / 
+Rango de ayer, hay mayores probabilidades de un 
+día más rotativo / de equilibrio con un rango más 
+pequeño. 
+•  2) Si el precio de apertura está fuera del Valor / 
+Rango de ayer, hay mayores probabilidades de un 
+día más direccional / de tendencia con un rango más 
+grande. 
+Trading Day Extreme 
+•  1) El máximo o mínimo del día ocurre en los 
+primeros 30 minutos alrededor del 50% del tiempo. 
+•  2) El máximo o mínimo del día ocurre en los 
+primeros 60 minutos alrededor del 75% del tiempo. 
+Tipo de apertura 
+1) Open-Drive : es la apertura de mayor confianza que 
+generalmente es causada por los participantes de OTF 
+que han tomado sus decisiones comerciales antes de la 
+campana de apertura. El mercado se abre y subasta 
+agresivamente en una dirección. El precio no regresa a 
+través del rango de apertura y deja el extremo más 
+confiable. 
+2) Open-Test-Drive : es la siguiente apertura de mayor 
+confianza que generalmente se abre y prueba más allá 
+de una referencia conocida para asegurarse de que no 
+haya nuevos negocios que hacer en esa dirección. El 
+mercado luego se revierte y subasta agresivamente a 
+través de la apertura. Este tipo de apertura deja el 
+segundo extremo más confiable. 
+3) Open-Rejection-Reverse : se caracteriza por un 
+mercado que abre, cotiza en una dirección y luego 
+cumple con la actividad opuesta lo suficientemente 
+fuerte como para revertir el precio y devolverlo a través 
+del rango de apertura. Apertura de confianza más baja 
+donde los extremos iniciales solo se mantienen 
+aproximadamente la mitad del tiempo. 
+4) Subasta abierta (valor / rango interior) : el mercado 
+abre, las subastas en una dirección hasta que la 
+actividad se desacelera, luego las subastas en la otra 
+dirección. Ni el comprador OTF ni el vendedor OTF 
+están presentes con ningún nivel de 
+confianza. Cualquier extremo establecido desde el 
+principio, tiene una baja probabilidad de mantenerse 
+durante todo el día. 
+5) Subasta abierta (valor / rango externo ) : abre el 
+valor / rango externo y las subastas se abren. Mayores 
+probabilidades de desarrollar una convicción 
+direccional debido a un valor / rango externo abierto. 
+El tipo de apertura establece el tono para el día y tiene 
+mucho que ver con el tipo de día que se desarrolla. Las 
+aperturas de mayor confianza tienden a evolucionar 
+hacia días más direccionales / de tendencia y las 
+aperturas de menor confianza tienden a evolucionar 
+hacia días más rotativos / de equilibrio. El siguiente 
+cuadro muestra la relación entre los tipos de apertura y 
+los tipos de día, así como los perfiles de mercado. 
+Aceptación de precios dentro o fuera del valor / 
+rango de ayer 
+•  1) Si hay una aceptación de precios dentro del Valor / 
+Rango de ayer, hay mayores probabilidades de un día 
+más rotativo / de equilibrio con un rango más pequeño. 
+•  2) Si hay una aceptación de precios fuera del Valor / 
+Rango de ayer, hay mayores probabilidades de un día 
+más direccional / de tendencia con un rango más grande. 
+Aplicaciones prácticas de tipos 
+abiertos y estrategias de rango abierto 
+Admiro y respeto el trabajo del Sr. Dalton. Sus libros y 
+conferencias son excelentes. Hasta el día de hoy, creo 
+que sus libros, principalmente el primero "Mente sobre 
+los mercados", deberían ser leídos por cualquier 
+comerciante, incluso aquellos que no aplican los 
+conceptos de perfil de mercado. Interesante y 
+altamente informativo. 
+Sin embargo, como mencioné anteriormente, Market 
+Profile está lejos de ser la solución integral para operar 
+o invertir. Market Profile es una fantástica herramienta 
+de estructura. Pero Market Profile no puede 
+proporcionar a los comerciantes ni a los inversores el 
+tipo de respuestas que cada comerciante o inversor 
+había buscado una vez en su vida: ¡Dónde entrar o 
+salir! 
+De hecho, parece que no puedo LEER el tipo abierto 
+con gráficos de tipo de perfil de mercado: ni el perfil de 
+volumen ni los cuadros de TPO; , Puede deberse a mi 
+falta de Habilidades o Degradación de la vista con la 
+edad, ¡pero no lo descifro! 
+Recientemente me encontré con un seminario en el que 
+alguien afirmó haber desarrollado un programa de 
+software que puede identificar, predecir con alto grado 
+de precisión, el tipo Open con anticipación. ¡Todo lo 
+que puedo decir es: Guau! Si es cierto, ¡eso es 
+simplemente increíble! Sin embargo, escéptico como 
+soy, me quedé con mi sentido común y decidí 
+incorporar la Estrategia de separación de rango abierto 
+para ayudarme a posicionarme. El proceso de elección 
+se describe a continuación: 
+Mi reacción inicial cuando comencé a explorar el 
+comercio intradiario y el mercado abierto fue: 
+•  Mercado abierto ... ¿Y ahora qué? 
+Con los conceptos de Market Profile en mente, se 
+convirtió en: 
+•  ¿Qué está tratando de hacer el mercado? 
+•  ¿Qué tipo de día será? 
+•  ¿Que viene despues? 
+•  ¿Brecha? ¿Cuan grande? ¿Se rellenará la 
+brecha? ¿Están las reglas de juego en juego? 
+¡Todavía no estaba seguro! ¡Decidí poner fin a mi 
+trabajo de adivinanzas! 
+Hoy, me siento cómodo operando al aire libre. Mucha 
+gente no lo hace. Se reduce a la personalidad o 
+simplemente ¡ELECCIÓN! La respuesta simple sobre si 
+alguien debería intercambiarlos o no, realmente se 
+reduce a probar la estrategia y ver lo que se siente 
+bien para usted. 
+Si necesita mantenerse a un lado durante los primeros 
+10, 30, 60 o 120 minutos para dejar que el mercado 
+muestre su sesgo, entonces hágalo por todos los 
+medios. Hay mil formas de comerciar; ninguno es el 
+CAMINO PERFECTO! 
+Hay algunas pistas que pueden alertarlo sobre un 
+sesgo potencial como se mencionó anteriormente. Por 
+ejemplo, la tendencia previa a la sesión (si el mercado 
+ofrece una acción de 24 horas), la relevancia de la 
+ubicación del precio actual para la sesión del día 
+anterior (¡¿es una brecha abierta?!) O el área de 
+Semana / Mes Anterior o un área que es IMPORTANTE 
+según a su análisis Cualquiera sea la razón, escriba, 
+resalte las áreas en sus gráficos o DOM, y actúe de 
+acuerdo con su plan o sesgo. 
+¡Por favor, recuerde que la apertura puede cambiar 
+completamente el sentimiento en el mercado! ¡Los 
+mercados son DINÁMICOS, NO ESTÁTICOS! Y, a 
+menudo lo hace de manera radical. 
+Los sesgos son BUENOS, pero no debemos verlos 
+como HECHOS sino como 
+PROBABILIDADES. Desarrollar hipótesis o escenarios, 
+tenerlos en cuenta, ayuda enormemente aquí. Los 
+mercados hacen lo que decidan los participantes de 
+Heck en ese momento. ¡Los mercados cambian 
+rápidamente! 
+La herramienta más útil que he encontrado para 
+establecer un sesgo rápido más allá de la apertura es a 
+través del uso de la teoría del rango de apertura. Tiene 
+reglas muy claras y es muy objetivo. Existen 
+variaciones en cuanto a períodos y rangos, y ninguna 
+es la respuesta perfecta. Mi elección personal se basó 
+en estudios estadísticos que hice para los mercados 
+que comercializo. Uso el tiempo como factor primario y 
+el Rango de garrapatas como secundario. Varía de 
+persona a persona. 
+Por lo general, la estrategia de rango abierto se basa 
+en el precio máximo y mínimo de la primera vela de 
+cinco minutos. Pero el mismo concepto se puede 
+aplicar en marcos de tiempo más pequeños o más 
+grandes. Por ejemplo, la vela de apertura de 1, 5 o 15 
+minutos puede proporcionar un sesgo temporal de 
+rango abierto mucho antes del cierre de la primera 
+barra de 30 o 60 minutos. El precio por encima del 
+rango abierto de 1, 5 o 15 minutos constituye un sesgo 
+alcista, el precio por debajo es bajista. 
+¡Pero ten cuidado con los descansos falsos! A veces 
+quedarás atrapado. 
+Realmente, la clave está en aprender a sentir el 
+sentimiento a medida que el precio rompe estos niveles 
+clave ... 5 min Barra de rango abierto alta o baja ... 15 
+min Rango abierto alta o baja ... o oscilación de 
+máximos o mínimos. ¿El precio está aceptando estas 
+áreas o las está demorando y rechazando? 
+¿Qué sucede si nos perdemos el Open? 
+¿Qué sucede si nos perdemos el 
+Open? 
+Si pierde un disco abierto ... DEJARLO IR. 
+No necesitas atrapar CADA movimiento. ¡Nadie lo 
+necesita ni lo hace! 
+Mantenga su enfoque por delante del precio. 
+•  Si su lectura del precio fue correcta, ¿a dónde 
+debería / podría ir después? ¿Próximo destino? 
+•  ¿Dónde será la próxima oportunidad comercial (si es 
+que existe)? 
+•  ¿Qué movimiento de precios se requerirá para 
+validar esa evaluación? 
+•  ¿Qué movimiento de precios lo invalidará y requerirá 
+una reevaluación? 
+Permanecer enfocado. Hay más oportunidades por 
+delante y requerirá una mente clara y objetiva. 
+RECUERDE: No necesitamos (¡ni puedo!) Atrapar 
+CADA movimiento. 
+Y finalmente... 
+Hipótesis o escenarios: "SI ... 
+ENTONCES!" 
+Cuando comercio trato de 
+•  Mantenga la conciencia por delante del precio con 
+una idea clara de las expectativas y un plan de 
+acción para cualquier evento. 
+Al llevar a cabo mi análisis, pienso varios pasos 
+adelante: mentalidad de jugar al ajedrez: 
+•  ¿A dónde va el precio? 
+•  ¿Cómo es probable que actúe? ¿Por qué? 
+•  ¿Proporcionará eso una oportunidad 
+comercial? ¿Cómo será si mi análisis es correcto? 
+•  ¿Cómo se verá el precio si me equivoco? ¿Qué más 
+podría hacer? 
+Esto no es predicción. Esto es simplemente 
+planificación anticipada ... desarrollo de escenarios "SI 
+ENTONCES" basados en una evaluación de la probable 
+acción / desarrollo de precios futuros. 
+Si la "lectura" del movimiento de precios resulta 
+correcta, uno tendrá una oportunidad comercial. Si 
+resulta incorrecto, ¡es hora de apartarse y reevaluar las 
+prioridades! 
+¡Espero que el artículo ayude! 
+ 
+ 
+ 
+This article is a summary on how I approach a trading 
+session Open according to principles introduced by 
+James Dalton in his book "Mind Over Markets". 
+Introduction 
+I have spent part of last year doing statistical work on 
+Open Ranges. It is quite an interesting subject. It is far 
+from being perfect science, however, there are 
+interesting opportunities - Edges - that present 
+themselves during market Openings. 
+My first encounter with the subject Market Opening was 
+7 years ago when I was reading for the N-th time the 
+book "Street Smarts" from Larry Connors and Linda 
+Bradford Raschke. 
+I was studying Range Contraction and expansion = 
+Volatility at the time, therefore trying to get my hands 
+on EVERYTHING I could possibly find on the subject. 
+The reason behind it was the fact that volatility could 
+be easier "Predicted or Estimated" than prices. I wasn't 
+studying Openings/Open Ranges at that time. 
+On chapter of 19 Street Smarts, they discussed 
+Volatility + Open Range principles presented by Toby 
+Crabel. The facts and data presented was very 
+interesting. I ran to the store the next day and bought a 
+copy of Toby Crabel's book, " Day Trading with Short 
+Term Price Patterns and Opening Range Breakout".  It 
+was an exciting discovery - for me at least. 
+I wasn't interested in day trading at the time, therefore I 
+didn't know that The Open Range was one of the most 
+Important Factors for Intraday Trading.  Once that 
+became clear, the next interesting factor was the fact 
+that It seemed to be statistical measurable and could 
+provide an edge. 
+I wasn't aware of the significant edge that could be 
+gained from identifying and recognizing the various 
+market open types that unfold on a daily basis. As 
+statistics and real market conditions often rule, it is 
+rare to find two days are exactly identical. We can find 
+strong similarities but rarely perfect matches. 
+From Mr. Crabel, It became clear that for SHORT TERM 
+TRADE, it is extremely important to JUMP EARLY in the 
+MOVING TRAIN. The Earlier the Entry the better the 
+chances for success! IMPERATIVE and Clear. 
+Principally in the TREND DAYS. We all hope to catch 
+those, don't we? 
+Works from other Authors- i.e Mark Fischer, Linda 
+Bradford, Connors - pointed to the same conclusions. 
+Having that background information, in 2009 when I 
+was studying Market profile and came across the open 
+types chapters, I found it very interesting the structure 
+presented. 
+Peter Steidlmayer had categorized into four principal 
+types. Identifying these opens can give invaluable clues 
+for how the day would be expected to develop and more 
+importantly, which trades should be avoided and which 
+trades present the higher probability opportunity. 
+Recognizing these open variations also give early 
+indications as to which market participants are present 
+or entering / exiting the market. 
+I believe that from all types, the Open-Drive and Open-
+Test Drive are the easier to spot. Study of the overnight 
+session or "GLOBEX/E.T.H "(Electronic Trading Hours) 
+session is essential to providing the clues to the 
+likelihood of an Open-Drive or Open-Test Drive. 
+Short term trade professionals place great emphasis on 
+the Overnight High and Low prices. These are important 
+areas and give clues regarding Inventory for the 
+incoming Day Session. Preparation along with 
+experience and awareness can alert proficient traders 
+to prepare themselves for the possibility of such market 
+opens and profiting opportunities before they occur. 
+Mind Over Markets Market Profile 
+Open Types 
+In Mind Over Markets, Mr. Dalton, Mr. Dalton described 
+open and Open Types as Follows. 
+Early Market Information that can give clues to Market 
+Direction and Confidence: 
+•  1) Opening Price Inside or Outside Yesterday's 
+Value/Range 
+•  2) Trading Day Extreme 
+•  3) Opening Type 
+•  4) Price Acceptance Inside or Outside Yesterday's 
+Value/Range 
+  
+Opening Price Inside or Outside 
+Yesterday's Value/Range 
+•  1) If opening price is within yesterday's 
+Value/Range, there are higher odds of a more 
+rotational/balancing day with a smaller range. 
+•  2) If opening price is outside yesterday's 
+Value/Range, there are higher odds of a more 
+directional/trending day with a larger range. 
+Trading Day Extreme 
+•  1) The High or Low of the Day occurs in first 30 
+minutes around 50% of the time. 
+•  2) The High or Low of the Day occurs in first 60 
+minutes around 75% of the time. 
+Opening Type 
+1) Open-Drive: Is the highest confidence opening which 
+is generally caused by OTF participants who have made 
+their trade decisions before the opening bell. The 
+market opens and aggressively auctions in one 
+direction. Price does not return back through the 
+opening range and leaves the most reliable extreme. 
+2) Open-Test-Drive: Is the next highest confidence 
+opening which generally opens and tests beyond a 
+known reference to make sure there is no new business 
+to be done in that direction. The market then reverses 
+and auctions aggressively back through the open. This 
+opening type leaves the second most reliable extreme. 
+3) Open-Rejection-Reverse: Is characterized by a market 
+that opens, trades in one direction, and then meets 
+opposite activity strong enough to reverse price and 
+return it back through the opening range. Lower 
+confidence opening where initial extremes only hold 
+about half the time. 
+4) Open-Auction (Inside Value/Range): Market opens, 
+auctions in one direction until activity slows, then 
+auctions in the other direction. Neither, the OTF buyer 
+or OTF seller is present with any level of confidence. 
+Any extremes established early on, have a low 
+probability of holding for the entire day. 
+5) Open-Auction (Outside Value/Range): Opens outside 
+Value/Range and auctions around open. Higher odds of 
+directional conviction developing because of open 
+outside Value/Range. 
+The type of opening sets the tone for the day and has a 
+lot to do with the type of day that develops. The higher 
+confidence opens tend to evolve into more 
+directional/trending days and the lower confidence 
+opens tend to evolve into more rotational/balancing 
+days. The chart below shows the relationship between 
+opening types and day types as well as market profiles. 
+Price Acceptance Inside or Outside Yesterday's 
+Value/Range 
+•  1) If there is price acceptance within yesterday's 
+Value/Range, there are higher odds of a more 
+rotational/balancing day with a smaller range. 
+•  2) If there is price acceptance outside yesterday's 
+Value/Range, there are higher odds of a more 
+directional/trending day with a larger range. 
+Open Types Practical Applications 
+and Open Range Strategies 
+I admire and respect the work from Mr. Dalton. His 
+books and lectures are excellent. Up to this day I think 
+his books, principally the first one "Mind over markets", 
+should be read by any trader, even those not applying 
+the concepts of market profile. Interesting and highly 
+informative. 
+However, as I previously mentioned, Market Profile is 
+far from being the One stop shop solution to trading or 
+investing. Market Profile is a fantastic structure tool. 
+But Market Profile can't provide traders nor investors 
+with the type of answers that every single trader or 
+investor had once in his lifetime looked for: Where to 
+get in or to get out! 
+In fact I can't really seem to be able to READ the Open 
+Type with Market Profile type Charts - Neither VOLUME 
+Profile nor TPO CHARTS; , It may be due to my lack of 
+Skills or Degrading Eyesight with age, but I fail to 
+Decipher it! 
+Recently I came across a seminar in which someone 
+claimed to have developed a software program that can 
+pinpoint - Predict with high degree of precision - the 
+Open type ahead of time. All I can say is...WOW! If 
+true, that's simply amazing!  However, Skeptical as I 
+am, I stuck with my common sense and chose to 
+incorporate the Open Range Breakout Strategy to help 
+me to position myself instead.  The choice process is 
+described below: 
+My initial reaction when I started to explore Intraday 
+trade and market opened was: 
+•  Market opened… What Now? 
+With Market Profile concepts in mind, it became: 
+•  What is the market trying to do? 
+•  What type of day will it be? 
+•  What comes next? 
+•  Gap? How Big? Will the Gap be filled? Are Gap 
+Rules in Play? 
+I was uncertain Still! I decided to put an end on my 
+guess work! 
+Today, I feel comfortable trading the open. Many 
+people don't. It is boils down to personality or simply 
+CHOICE! The simple answer as to whether someone 
+should trade them or not, really comes down to trying 
+the strategy out and seeing what feels right for you. 
+If you need to stand aside for the first 10, 30, 60 or 120 
+minutes to let the market show it's bias, then by all 
+means do so. There are thousand ways to trade; none 
+is the PERFECT WAY! 
+There are some clues that can alert you to a potential 
+bias as previously mentioned. For example the pre-
+session trend (if the market offers 24 hour action), 
+relevance of current price location to prior day's 
+session (is it a gap open?!!!) or Prior Week/Month area 
+or an area that is IMPORTANT according to your 
+analysis. Whatever the reason may be, write down, 
+highlight the areas on your charts or DOM, and act 
+according to your plan or Bias. 
+Please, remember that the open can completely change 
+the sentiment in the market! Markets are DYNAMIC not 
+STATIC!  And, it often does in radical ways. 
+Bias are GOOD, but we should not look at them as 
+FACTS but rather as PROBABILITIES. Developing 
+Hypothesis or scenarios, having them in mind, help 
+tremendously here. Markets do whatever the Heck 
+participants decide at that moment. Markets change 
+rapidly! 
+The most useful tool I have found for establishing a 
+quick bias beyond the open is via the use of Opening 
+Range Theory. It has very clear cut rules and is very 
+objective. There are variations in regards to periods 
+and ranges, with none being the perfect answer. My 
+personal choice was based upon statistical studies I 
+have done for the markets I trade. I use time as primary 
+factor and the Tick Range as secondary. It varies from 
+person to person. 
+Typically the Open Range Strategy is based on the first 
+five minute candle's high and low price. But the same 
+concept can be applied at smaller or larger time frames. 
+For example, the opening 1, 5 or 15-min candle can 
+provide a temporary Open Range bias well before the 
+close of the first 30 or 60 minute bar. Price above the 
+1, 5 or 15-min Open Range constitutes a bullish bias, 
+price below is bearish. 
+Watch for false breaks though! Sometimes you'll get 
+trapped. 
+Really the key is in learning to feel the sentiment as 
+price breaks these key levels… 5 min Open Range bar 
+high or low… 15 min Open Range high or low… or 
+swing highs or lows. Is price accepting these areas, or 
+is it stalling and rejecting them? 
+What Happens if We Miss the Open? 
+What Happens if We Miss the Open? 
+If you miss an open drive… LET IT GO. 
+You don't need to catch EVERY move. Nobody Needs 
+or Does! 
+Keep your focus ahead of price. 
+•  If your read of price was correct, where should/could 
+it go next? Next Destination? 
+•  Where will the next trade opportunity be (if at all)? 
+•  What price movement will be required to validate 
+that assessment? 
+•  What price movement will invalidate it, requiring 
+reassessment? 
+Remain focused. There is further opportunity ahead and 
+it will require a clear and objective mind. 
+REMEMBER:  We don't need to (Nor Can !)catch 
+EVERY move. 
+And Finally... 
+Hypothesis or Scenarios - "IF 
+...THEN!" 
+When trading I try to 
+•  Keep awareness ahead of price with a clear idea of 
+expectations and a plan of action for whatever 
+eventuates. 
+In conducting my analysis, I think several steps ahead - 
+Chess Playing mentality: 
+•  Where is price going? 
+•  How is it likely to act? Why? 
+•  Will that provide a trade opportunity? What will it 
+look like if my analysis is correct? 
+•  What will price look like if I'm wrong? What else 
+could it do? 
+This is not prediction. This is simply forward planning… 
+developing "IF-THEN" scenarios based upon ones 
+assessment of the likely future price action / 
+development. 
+If one's "read" of price movement proves correct, one 
+will have a trade opportunity. If it proves incorrect, it is 
+time to stand aside and reassess priorities! 
+I hope the article helps! 
+ 

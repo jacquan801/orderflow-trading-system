@@ -1,0 +1,428 @@
+ED 1.3
+ORDER FLOW
+ORDER FLOW
+Help Manual.
+Everything you need to know about this
+analysis tool.
+DELTA-VALUE.COM
+Joaquín Cabello
+INDEX
+INDEX
+CME FUTURES MARKET
+2. TYPES OF ORDERS EXISTING IN THE MARKET
+3. CROSSING OF ORDERS
+4. THE DOM, DESCRIPTION OF REFLECTED ORDERS
+5. THE TAPE
+6. ORDER FLOW
+7. OPERATIONAL LEVELS
+DECISION POINT LEVELS
+TECHNICAL LEVELS
+VAH, VAL, and POC VOLUME PROFILE LEVELS
+8. INTERPRETATION OF CANDLES ACCORDING TO ORDER FLOW
+THRUSTING SAIL
+Sail Exhaustion or Brake
+Sail Reversal
+9. INPUT PATTERNS
+REVERSAL CANDLE PATTERN
+CANDLE PATTERN IMPULSE
+EFFORT/RESULT
+HELP MANUAL
+PAGE| 01
+INTRODUCTION
+CME (Chicago Mercantile Exchange) group is a
+American futures company. It is the market
+of the largest and most diverse derivative instruments
+of the world, operating more than 3 billion
+contracts per year.
+In our case, CME will be the place where we can
+to come to negotiate the futures contracts that
+let's use in our speculation system,
+finding in that market a multitude of assets
+that range from the most important indices in the world
+until the foreign exchange and commodities market.
+CME has an official website
+(http://www.cmegroup.comfrom where we will be able to
+obtain interesting information for our trading
+daily.
+For example, we will be able to see the trading volume.
+accumulated by future maturities with it
+we will know when to change the contract expiration
+as we see that the volume is going
+transferring from one due date to another.
+Where we are
+TODAY
+HELP MANUAL
+PAGE | 02
+INTRODUCTION
+In the image we see more than 1.4 million contracts for the March-18 expiration and a little more than
+0.28MM for the June-18 maturity. When we see evenly distributed the volume of
+hiring between one expiration and another will be the time to make the contract change in
+our platform to correctly read the volume in Order Flow and the Dom or
+book of orders.
+HELP MANUAL
+PAGE | 02
+2. TYPES OF ORDERS EXISTING IN THE
+MARKET
+The market makes two types of orders
+basically THE MARKET and LIABILITIES. The orders
+In the MARKET, there are orders that produce an effect.
+immediate rise or fall in price, while
+that the PASSIVES do not have a direct effect on the
+price movement.
+Market orders are only two: Sell
+Market and Buy Market that will come
+represented in a Flow Order chart by
+BID and ASK respectively.
+Limit orders are those that wait to be executed.
+executed and only executed for the price that
+mark. The orders, Market and Stop, are executed at
+best price available at that time.
+The PASSIVE orders are two: Sell Limit and Buy
+Limit.
+There are two more types of orders than in the DOM
+and in the Order Flow chart they have
+At the time the Stop order is executed, it will be
+the execution mechanism makes it
+behave like an aggressive order.
+representation as orders TO MARKET in the
+Bid or Ask side which are:
+Sell Stop
+Buy Stop
+HELP MANUAL
+PAGE | 04
+THE CROSSING OF THE
+ORDERS
+The scheme of the order mechanism is the
+next:
+BID:
+Sell Stop (At Market)
+Buy Stop (At Market)
+Buy Limit
+ASK
+Sell Market (TO MARKET) ASK
+Buy Market
+Sell Limit
+Graphical representation of crossing mechanism
+of orders and the reflection of these, as
+market orders (MRK) ASK and BID
+Where we are
+TODAY
+BEGINNER'S MANUAL
+PAGE | 06
+THE DOM, DESCRIPTION OF
+REFLECTED ORDERS
+At any price level, we will have
+two types of information regarding
+to the volume:
+volume of contracts traded
+traded volume broken down by
+buyers and sellers.
+The imbalance or unbalance due to
+comparison between supply and demand
+between the bid and the ask, it is read diagonally and
+shows a significant excess of one over
+another. That is, the offer is compared to the
+demand, which is a higher level, and
+vice versa
+The left side always changes to red.
+in imbalances due to sales and the right side
+it turns green in imbalances due to purchases.
+The candle in the previous figure shows how, in
+at each price level, buyers
+aggressive entered the market and
+they pressured the price. Such aggression leads to
+price at higher levels.
+In my humble opinion, the optimal size of the
+imbalance depends on the asset with which
+is being worked on and by the time frame. To me
+I personally like working in frameworks.
+5-minute temporals and with a 300% or
+more than the ratio of imbalances or imbalance.
+Where we are
+TODAY
+BEGINNER'S MANUAL
+PAGE | 05
+From all the above, it can be concluded that, in
+first place, to stop the movement you
+they need limit orders, and secondly
+place, the market orders are the ones that
+they make the price move in a
+determined address.
+If market or aggressive orders do not
+they existed, the quotation of any
+instrument would be stagnant without presenting
+no movement. The markets are
+they move thanks to the purchases and sales
+market being executed. The Order visualization
+Flow shows us the volume of transactions
+crusades and executions against the market
+limited.ro of ASK vs BID orders
+All orders issued by the operators
+in a market are part
+from the order book. In English this tool
+It is called Depth Of Market (DOM) in Spanish
+market depth
+FORMS OF
+REPRESENTATION OF
+ORDER FLOW
+In the order book we find the
+complete crossing of operations, we can
+appreciate as in column (4) the orders of
+buy market crosses with the orders
+limited sales (2) this crossing occurs due to
+the Ask side, ultimately the purchases. On the side
+opposite we have market sales (3)
+limited purchase crosses (1) in
+definitive sales or Bid.
+There are different forms of representation
+from an Order Flow chart the most
+The difference between ASK and BID is the spread.
+(spread) that in the case we see in the image
+It is only 1 tick. When the price moves, it does not
+It means that there will be more sellers.
+that buyers, or vice versa.
+usual ones are those that represent us
+total volumes per each price tick or
+well those that represent us both
+sides of the market. The buying side (Ask) or
+the seller side (Bid). A third way to
+to see a representation of an Order Flow graph is
+through the imbalance that
+the percentage occurs between the purchase
+and the sale, between the ask and the bid.
+It’s always the same, what changes is the
+interest that exists. It is about a balance in the
+flow of purchase and sale orders that can
+to break at any moment.
+BEGINNER'S MANUAL
+PAGE | 06
+HOW THEY ARE BUILT
+THE IMBALANCES OR
+IMBALANCES
+At any price level, we will have
+two types of information regarding
+to the volume:
+traded contract volume
+traded volume broken down by
+buyers and sellers.
+The imbalance or disruption due to
+comparison between supply and demand,
+between the bid and the ask, it is read diagonally and
+shows a significant excess of one over
+another. That is, the offer is compared with the
+demand, which is a higher level, and
+vice versa.
+The left side always changes to red.
+in imbalances from sales and the right side
+It turns green in imbalances due to purchases.
+The candle in the previous figure shows how, in
+at each price level, the buyers
+aggressive ones entered the market and
+pressed the price. Such aggression leads to
+price at higher levels.
+In my modest opinion, the optimal size of
+imbalance depends on the asset with which
+It is being worked on and by the time frame. To me
+I personally like to work in frames.
+5-minute temporals and with a 300% or
+more than the ratio of imbalances or disequilibrium.
+Where we are
+TODAY
+BEGINNER'S MANUAL
+PAGE | 07
+The higher the imbalance ratios, the more...
+they will filter these and fewer erroneous signals will
+they will produce.
+To see how to insert the imbalances in a
+Order Flow chart, on the Atas platform,
+you can click on this
+linkhttps://youtu.be/otg3C_QKcOY  
+ANALYSIS WITH IMBALANCES
+In the upper capture you can see two graphs. To the
+to the left is the 5-minute chart with
+imbalances of the future of mini
+S&P 500 and to the right the same chart in
+Bid * Ask Volume andthe indicator
+delta .
+You can see in the graph on the left how in the
+bearish trend predominates the
+imbalances due to sales and in the upward trend
+imbalances due to purchases.
+To your right, you can see the histograms of
+delta indicator, but in certain areas of the
+candle doesn't mark the entries for purchases very well or
+sales.
+The proposed situation took place in the
+the first hours of the American session that is
+where the market is characterized by being
+particularly volatile. This is one of the reasons
+for which we chose such a short period.
+Another reason is to find and show the
+The imbalances show who controls the
+market and what the current trend is. The more
+imbalances that exist are greater is the movement of
+price.
+imbalances more clearly.
+.
+BEGINNER'S MANUAL
+PAGE | 08
+THE IMBALANCE IN THE TURN
+OF THE MARKET
+Market turns are the ideal areas to work with imbalances and engage in low trading.
+risk. We will look for levels of possible turns that are significant. This can be the maximum / minimum
+of the day, the level of support / resistance or the limits of volume profiles.
+In the lower chart, marked with a green line, is the day's maximum indicator that could signify
+resistance.
+We can see how in the area of the day's high, sales begin to emerge and there is a divergence.
+between the bullish candles and the market sentiment as sales prevail in the candles although the
+price bullish close.
+You can also confirm this with the delta that is indicating the sellers' domain to us.
+market.
+How many times have you gone shopping in the market thinking that the bullish trend is going to
+continue and has turned against you? Maybe if you had had this information you would have
+thought
+By observing the market in this way, you will have a higher probability of having a better
+operational and consequently a better profitability in your trading.
+BEGINNER'S MANUAL
+PAGE | 09
+THE IMBALANCE IN THE TURN
+OF THE MARKET
+Let's go back to our example of turning. The next thing we observe is a very strong feeling.
+seller in the 15:45 candle, from there on what is seen in the order flow chart by
+imbalances or imbalances accompanied by the bearish sentiment of the market.
+Where to make our bearish entry in the market?
+As you can see, the 2:1 target is achieved quickly, the stop is very tight and the security
+in the operation is high.
+Achieving greater profit is a matter of making a correct reading of the volumes.
+buyers and sellers in the market.
+BEGINNER'S MANUAL
+PAGE | 10
+WHY DO THEY LOSE IT
+74.17% OF TRADERS
+The real reason why 74.17% of
+traders are not profitable it's not just that
+one is a compendium of many factors.
+Excessive leverage, lack of
+patience in operations, anxiety, bad
+patterns... but there is one that few people
+take into account and it is the scarce training.
+25.83%
+Actually, when we talk about scarce
+training is not that a person has not
+completed a specific trading training
+which is always very advisable, well for
+self-study or through acquired training.
+Often, people interested in the
+trading carries out or acquires a lot
+training but they usually focus on only one
+trading parcel.
+Almost all traders who train to
+operating the markets stays in trading
+indicator-based technician. They carry out
+also training of another technical type such as
+Elliott waves, impulse theory of
+Fibonacci, harmonic patterns, action of
+price, Dow theory... but all of this
+encompassed in what is technical trading.
+Always in the same plot.
+74,17%  
+They might even buy at high prices
+courses based on these operational techniques
+that effectively make it practically
+it does not make the trader profitable because
+they simply try to do it without reasoning it
+market, they try to do it in a way
+automatic.
+Where we are
+TODAY  
+BEGINNER'S MANUAL
+PAGE | 11
+Tired of all the training acquired and without having obtained the desired result, they abandon.
+the markets thickening the list of the 80% of losing traders without realizing where the error is
+principal.
+In the real estate crisis of 2008, no one thought to look for a head-and-shoulders chart pattern.
+shoulder or putting an RSI in overbought to anticipate declines in housing prices,
+simply because everyone assumes that the price fluctuates due to supply and demand. An asset
+Any asset we are going to trade is no different, and its price will move based on supply and demand.
+Use advanced tools that allow for the reading of supply and demand such as Order
+Flow, the tape or order book will allow the individual trader to observe the supply positions and
+demand, the buyers' or sellers' positions in the market at all times along with the
+appropriate software help will provide an advantage in certain operational areas that will be made
+with a high probability that your trading will consistently be profitable and your ratio of
+benefit/risk should be optimized to the maximum.
+The interaction between supply and demand is expressed through volume, that is, only after
+the execution of a certain amount of orders the price reacts by moving, not before. For this
+those who operate with volume have an advantage over those who operate by analyzing charts with
+technical indicators or without them, just with the price. The main methods for analyzing the
+Trading volume includes Order Flow, Volume or Market Profile, and VSA.
+These methods or systems allow traders to gain operational advantage, accompany the
+institutional in their movements and anticipate or stop operating before those traders - who are
+80% - in which they only see the graphics with traditional systems and tools and they carry out their
+late and delayed market entries and exits.
+BEGINNER'S MANUAL
+PAGE | 12
+CONCLUSIONS
+Current trading, more than 80% of the volume
+they are generated by high-frequency machines
+moving to the supply and demand form
+very fast, the traditional indicators and
+theories with which most traders
+they operate from the beginning and mid of
+last century. The markets and the internet have
+left outdated by themselves
+tools and only with the help of those that
+allow us to analyze the volume and the
+buying and selling positions we will be able
+to achieve consistent returns.
+With Order Flow we can achieve
+analyze the flow of orders in order to
+detect the current market sentiment and
+flow with it. It also helps us to find
+opportunities where the potential benefit
+what we can obtain is clearly
+superior to potential loss.
+Inwww.delta-value.comyou can find
+material about Order Flow and others
+resources to study the volume that
+they may be of use to you.
+Today, there are many people interested in
+this subject and that is why from this website
+we constantly work to contribute
+educational and useful about trading, well in form
+of text articles or in videos
+explanatory. So don't forget to follow this
+blog and its channels on social media, like this
+how to contact us for any
+any doubt in which we can help you.
+Where we are
+A warm greeting,
+Joaquín Cabello- Delta Value
+TODAY
+BEGINNER'S MANUAL
+PAGE | 13
+LEGAL WARNING:
+Delta-Value.com or any person/company related to this project will not accept any
+responsibility for any loss or damage in trading as a result of reliance on the
+information provided on our website including our webinars, quotes, charts, etc.
+The operation in investment funds or ETFs are forms of investment with the risk of losing part of it.
+from the money of an account and are not suitable for all investors.
+The trading in futures, CFDs, options, or other forms of leveraged speculation are the ways of
+investment with the risk of losing all the money in an account and even more, and they are not suitable
+for all investors.
+Therefore, both in spot trading and in leveraged trading, we decline all
+responsibility for any decision to buy or sell securities and/or listed assets in
+the markets, influenced by these opinions or replicating the positions published on the web and
+other channels of www.delta-value.com or in online seminars, courses, and meetings.
+The operation in assets of the financial markets requires knowledge and extensive experience. They are
+complex and in some cases leveraged products whose use can lead to severe losses in
+the capital, being able to exceed the losses the invested capital, therefore the investor must verify
+that the assets in which it operates fit its investment profile and assume the risk of its own
+operational.
+Delta-Value.com does not assume any responsibility for any direct or indirect loss that
+could result from the use of this website or our services. Users must be
+plenamente informados sobre los riesgos, gestión monetaria, apalancamiento y los gastos asociados  
+with trading in the financial markets.
+The content of the website and the services offered are not intended to be, are not, and cannot be
+cannot be considered under any circumstances, advice on investment matters or any other type of
+financial advice, nor can it serve as a basis for any contract, commitment, or decision of
+no type.

@@ -1,0 +1,881 @@
+Orderflows Trader 6
+User Guide
+Last Update: October 6, 2022
+When it comes to trading, understanding order flow is essential. That's why we've developed a suite of new 
+tools to help you do just that. With these tools, you'll be able to find trades more easily, confirm that the order
+flow is moving in your favor, and even get out of trades early if the subsequent order flow isn't moving as 
+expected. So whether you're a experienced trader or just getting started, these new tools will help you take 
+your trading to the next level.
+Orderflows Trader 6 is the most advanced order flow analysis software on the market, the first trading
+software that allows a trader to automate order flow if they wish.
+There are 19 pre-programmed indicators that are plottable (readable by 3rd party add-on software like
+Markers from The Indicator Store).
+There are also 3 Delta based analysis tools to help traders better understand the current state of the market.
+Use the order flow indicators in conjunction with market structure and common sense. These are the tools I 
+use in my own trading and that is why they are in the software – so that you can also have access to the most 
+advanced trading tools on the market.
+The default settings for Orderflows Trader are set for most liquid markets such as ES, MES, CL, 6E, UB, ZB, FGBL.
+If you are trading other markets, you will want to make some minor adjustments in the settings as you see fit 
+based on your trading style, risk tolerance and trading plan.
+While there are a lot of indicators to use, you will not enable all of them at the same time. Each market has 
+nuances resulting from the volume, volatility, and market participants.
+Just as you wouldn’t add all the default indicators available in NinjaTrader on the same chart, the same goes 
+for Orderflows Trader. It is not a case of more is better. Think in terms of quality over quantity and what I 
+mean is only put indicators on the chart you get value from in your trading. Often times traders think “I have 
+all these indicators, so I am going to use them all.” The problem with that is they are taking a shotgun 
+approach to trading. Understand your market and which parts of order flow really have an impact in them.
+For example, while Thin Prints is powerful in very liquid markets like ES, using Thin prints in a thinly traded
+market like NQ will give a lot of signals simply because there is less volume being traded at price.
+All the tools and indicators from the previous version of Orderflows Trader 5 are included in Orderflows Trader 6. 
+Plus we have added a new plottable indicator, enhanced 5 of the existing indicators, and added 3 new Delta 
+markings.
+Orderflows Trader 6 is the most complete footprint charting tool available.
+There are 19 indicators in the latest version of Orderflows Trader, but several new features that make reading the
+order flow and understanding what is happening in the market much easier.
+If you are an existing Orderflows Trader software user, please remove the previous version of Orderflows Trader 
+from NinjaTrader, then install the new version of Orderflows Trader, and then shut down NinjaTrader and restart 
+it.
+I highly recommend you create a new chart and load OFT 6 onto it using the default setting.
+Please note, if you have a lot of tabs with charts open, when you start NinjaTrader it needs to pull the data for all 
+your different charts during that time and the initial startup will be slowed down. For example, if you have 20 tabs 
+of charts in your workspace. But once the charts are all loaded, the software will run normally.
+Orderflows Trader 6 has 19 order flow based indicators that can be 
+Prominent POC 
+Orderflows Tails 
+Delta Divergence 
+Exhaustion Prints 
+Imbalance 
+Reversals Market 
+Sweep Market 
+Weakness
+Orderflows Sequencing
+POC Slingshot
+Zero Print 
+Value Area
+Engulfing Value 
+Area Inverse 
+Imbalance Stacked 
+Imbalance Thin 
+Prints 
+Orderflows Ratio Px 
+Exhaustion Orderflows Ratio 
+Px Defense Multilple Imbalances
+The plotting 
+feature is new for
+all the indicators. 
+This is a HUGE 
+upgrade. 
+Orderflows 
+Trader is now the
+only footprint 
+chart available 
+that will let you 
+automate order 
+flow analysis with
+3rd party software
+such as Markers 
+Plus The Force 
+from The 
+Indicator Store.
+Also new for all
+the indicators is the ability to draw out zones from the bar
+where the indicator is giving a bullish or bearish signal.
+Thin Prints is a new indicator.
+We have also made improvements to Value Area, 
+Inverse Imbalances, Multiple Imbalances, Orderflows 
+Ratio Px Exhaustion and Px Defense.
+Orderflows Trader 6 has 19 order flow based indicators that can be 
+Orderflows Trader 6 has 3 Delta analysis tool. These three tools are to enhance your visual analysis and are not
+plottable.
+Delta/Volume – Bar delta divided by bar volume.
+Extreme Delta – When delta is near to its highest reading, either positive or negative.
+Small Min/Max Delta – When there is lack of Min delta or lack of Max delta in a bar.
+These indicators were developed to help traders understand the strength of aggressive trading taking place in 
+the market. Delta is the difference between aggressive buyers and aggressive sellers in a bar so any clue to 
+determine when one side is either very strong or very weak will help a trader understand market current 
+conditions.
+Orderflows Trader is not just an order flow footprint chart. Think of it as a Swiss-Army knife of order flow 
+analysis. You now have the ability to choose which pieces of order flow you want to highlight on your chart. 
+Every market trades different and as a result, different parts of the order flow carry more weight.
+For example, while the ES trades the most volume, you can use most of the tools in Orderflows Trader. 
+However, if you are trading a smaller market like HG (Copper) you will probably not use some of the analysis 
+that you would on ES because the volume is smaller.
+That is the beauty of Orderflows Trader, the ability to apply the pieces of order flow that are most relevant to
+you and to the market you are trading. You can focus on what matters most to you as a trader.
+Orderflows Trader 6 – Draw Mode
+Another upgrade that we made is now every indicator in Orderflows Trader has a DRAW mode ability to allow 
+you to draw a zone out from the bar until it is retested by the market or a fixed amount of bars. Previously 
+DRAW mode was only on a few select indicators, now it is on all.
+This is extremely useful for identifying support and resistance based off certain indicators as Stacked
+Imbalances, Prominent POCs, Orderflows Sequencing and Market Weakness.
+It can also be used for identifying areas of weak order flow that the market needs to repair such as
+Buying/Selling Tails and Value Areas.
+Orderflows Trader 6 – Zones Example
+Bullish Prominent POC acting as support
+Market Weakness zone acting as resistance
+Orderflows Trader 6 – Zones Example
+Market Weakness zone acting as support
+Orderflows Trader 6 – Plot Every Order Flow Indicator Programmed Into Orderflows Trader.
+Since the beginning of Orderflows.com and Orderflows Trader we have sought ways to make analyzing and 
+trading order flow easier for traders. We have released many tools and indicators, many of which have been 
+copied by other “gurus” and vendors and they have come up with ridiculous names for them like the “Order 
+Flow Exhaustion Algo.” The problem is since they are just copy cats, they don’t understand the reason behind 
+the tool or indicator and they are missing pieces of it and applying it incorrectly. As the originator and source 
+of many order flow tools/indicators you can rest assured you are getting the best information on how to use 
+it as well as comfort in knowing the programming behind it is correct.
+We are pleased to announce that we have taken a GIANT step forward in the order flow automation process by 
+plotting what I consider to be the most important parts of order flow analysis which are the 19 pre- 
+programmed tools/indicators in the Orderflows Trader footprint chart.
+Now you can put together YOUR own order flow chart based on what you want to analyze in the order flow.
+For instance, if you only want to take trades when there is an Orderflows Ratio and an Exhaustion Print, you 
+can set up your chart to only highlight when that occurs.
+Or, maybe you just want to take trades that have a Prominent POC and Orderflows Sequencing and Thin Prints
+in the bar, you can set up to show only when that occurs.
+It gives you a lot of freedom and not fixing you to a predetermined way of trading order flow. 
+Trade based on what makes the most sense to you.
+A question I get asked frequently is what is the best market and/or best chart type to look at.
+Order flow can be used in just about every Futures market, even thinly traded markets like Live Cattle and 
+Hogs. This is Lean Hogs and the same things you would look at on ES or NQ also apply.
+Bullish Prominent POC
+Bullish Orderflows Ratio
+Bullish Zero prints
+Strong Delta/Volume
+Orderflows Trader 6 – System requirements.
+I run Orderflows Trader on several different PCs.
+An i-5 with 32 gb ram and 512g SSD drive. (4-year-old PC).
+An i-7 with 16 gb ram and 1TB SSD drive.
+An i-9 with 32 gb ram and 1TB SSD drive.
+When there are a lot of charts open it will slow down the initial startup as there is a lot of data to be pulled in.
+Orderflows Trader 6 – System requirements.
+I run Orderflows Trader on several different PCs.
+An i-5 with 32 gb ram and 512g SSD drive. (4-year-old PC).
+An i-7 with 16 gb ram and 1TB SSD drive.
+An i-9 with 32 gb ram and 1TB SSD drive.
+When there are a lot of charts open it will slow down the initial startup as there is a lot of data to be pulled in.
+On the more powerful computers the Orderflows Trader does run faster as expected, but it will run on older 
+machines with smaller processors. But let me just say this, if you are trading with real money and you are 
+running on an older PC with a slower processor you should really upgrade to something more modern because 
+there is money involved. Just as if you are a mechanic, you want to have the best tools you can afford, not a set 
+of tools bought at Dollar Tree or Walmart.
+How much data to load? Generally speaking, I think 5 days 
+is about the MAXIMUM data you really need to load. More 
+realistically 1 or 3 days is better for most charts.
+The more days of historical data you ask NinjaTrader to
+load when opening a chart will cause it to take longer in
+opening a chart and when you start NinjaTrader. If you try
+to load 30 days of data it will take longer than loading 3
+days of data.
+This is especially true in markets that are volatile and trade a
+lot of volume, those markets take longer to load.
+A 1-minute NQ chart will take longer to load than a 1- 
+minute Wheat chart simply because there are more 
+trades and volume that needs to be plotted.
+Orderflows Trader requires tick replay to analyze past market 
+activity. Make sure you have tick replay enabled.
+If tick replay is not enabled, the data will only start to plot from the time you open a chart and if you change a 
+chart you will lose the data you have accumulated up to that point and your new chart will start as a blank 
+chart.
+With tick replay enabled you will be able to see previous data on your chart.
+Orderflows Trader requires tick replay to analyze past market
+Make sure you have tick replay enabled. When you open a chart, there needs to be a check in the box next to
+Tick Replay. If this box is not checked, Orderflows Trader won’t plot on your chart.
+Orderflows Trader requires tick replay to analyze past market
+If you don’t have the option to enable Tick Replay, like in the picture below, you will need to set it up in the
+NinajTrader Control Panel.
+No option to enable Tick Replay.
+Orderflows Trader requires tick replay to analyze past market
+If you don’t have Tick Replay as an option then you need to enable Tick Replay in the Tools section of the 
+NinjaTrader Control Panel.
+Orderflows Trader requires tick replay to analyze past market
+From the NinjaTrader Control Panel, click on Tools and select Options at the bottom.
+Orderflows Trader requires tick replay to analyze past market
+From the NinjaTrader Control Panel, click on Tools and select Options at the bottom.
+Orderflows Trader requires tick replay to analyze past market
+Click on Market data, then click the empty box to the right of Show Tick Replay to put a check in it. Finally, click
+apply.
+Check this box. 
+Then click 
+Apply.
+Orderflows Trader requires tick replay to analyze past market
+Then reopen the data series of the chart and you will now have the option to enable Tick Replay. 
+Put a check in the box to the right of Tick Replay and finally click Apply.
+Put a check here.
+Click Apply.
+How to change the chart background from black to white
+Chart background. NinjaTrader’s default chart color is black. I don’t like to use a black background chart. 
+Reading order flow is like reading a book. Books are not printed on black paper, they are printed on white 
+paper with black text. It makes sense to have a white background chart with black numbers. Plus with the 
+coloring of activities taking place in the order flow it is much easier to read the chart.
+To change the background color is easy. Please follow these steps on the next pages.
+1. Open a new chart.
+How to change the chart background from black to white
+2. Right click on the chart so that you can open the Properties. Or press Ctrl+T
+How to change the chart background from black to white
+3. Scroll down to Colors
+How to change the chart background from black to white
+4. Change Chart Background to White
+How to change the chart background from black to white
+5. Change Text to Black. Default is Slate Grey and that is difficult to read on a White Chart.
+How to change the chart background from black to white
+6. I prefer the time and price axis to display bigger, so I change the Font to 18px.
+and time in the upper left
+How to change the chart background from black to white
+How to change the chart background from black to white.
+7. I like to show the date
+date range.
+If you want to trade
+from the chart, turn
+it on here.
+corner so enable Show
+How to change the chart background from black to white.
+8. Here is the nice clean white chart.
+The default settings of Orderflows Trader are optimized for a 1-minute ES chart. 
+The default settings are your starting point for any market you trade.
+You should only put tools on your chart that will help your analysis.
+Even though there are 19 indicators available in Orderflows Trader, it does not mean you have to add all 19
+at the same time on your chart. You will confuse yourself. Focus on the analysis that helps you understand
+what the market is doing and can do.
+Orderflows Trader 6 – Properties Settings – License token.
+This is where you copy + paste your License token that was sent to you via email.
+After entering your License token, make
+ 
+  sure
+ 
+  you
+ 
+  click
+ 
+  Apply
+ 
+  on
+   the
+ 
+  bottom corner
+ 
+  of
+   the
+ 
+  Properties
+ 
+  Box
+ 
+  for
+   it   
+to
+   register
+ 
+  on
+   the license
+ 
+  server
+ 
+ .
+If   you
+ 
+  don’t
+ 
+  enter
+ 
+  your
+ 
+  license token,
+ 
+  the
+ 
+  software
+ 
+  will
+ 
+  not
+ 
+  work.
+ 
+ 
+Orderflows Trader 6 – Properties Settings – Global Settings.
+Signal Spacing in Ticks – how much space between signals. 1 is fine. You don’t want to set it too wide that the
+signals appear off your screen.
+Value Area Percent – 70% is the default for defining the Value Area.
+Minimal Imbalance Volume – 10 is the default. This is the minimal amount of volume required for an 
+imbalance to trigger. In thin-volume markets, imbalances of 1 vs. 5 or 0 vs. 4 appear regularly and are not 
+very practical for analysis.
+Imbalance Trigger in Percent – Default is 400, which is 400% or 4 to 1. This setting affects all the indicators that
+are related to imbalance such as Imbalance Reversals, Inverse Imbalance, Stacked Imbalances and Multiple 
+Imbalances.
+Orderflows Trader 6 – Properties Settings - Buying/Selling Tail.
+When a Buying Tail appears, it represents a lack of passive selling on a move down. Bullish.
+When a Selling Tail appears, it represents a lack of passive buying on a move up. Bearish.
+Orderflows Trader 6 – Properties Settings - Delta Divergence
+Occurs when the market makes a new or equal high on negative delta or makes a new or equal low on positive
+delta.
+More effective when used with Orderflows Ratio.
+A reversal signal.
+Orderflows Trader 6 – Properties Settings - Exhaustion Prints
+Measures market exhaustion seen in the edge of bars. In the original version of OFT this was named Small 
+Digit Prints.
+Useful for reversal trades as well as keeping you in a winning trade longer.
+Bearish Exhaustion Prints appear on the top offer price field on red down candles
+Bullish Exhaustion Prints appear on the bottom bid price field on green up candles.
+Orderflows Trader 6 – Properties Settings - Imbalance Reversal
+Reads the order flow at the edges of bars for reversals in the order flow. A sign of potentially trapped traders.
+A reversal indicator.
+A bullish imbalance reversal will color in the bottom two bid prices in a green up candle. 
+A bearish imbalance reversal will color in the top two bid prices in a red down candle.
+You can set a Minimal Imbalance Reversal Volume. Default is 10 contracts. Meaning there must be at least 10
+contracts traded in an imbalance as part of the reversal.
+Orderflows Trader 6 – Properties Settings – Inverse Volume Imbalance.
+Inverse Imbalances are a sign of trapped traders who were looking for a breakout that never happened. It is 
+important to watch how the market reacts when the market returns to the trap level. Basically, an Inverse 
+Imbalance is the opposite of a Stacked Volume Imbalance. These are traders who are long and wrong or are 
+short at lows.
+Orderflows Trader 6 – Properties Settings - Market Sweep Detector.
+Detects potential market sweep activity across several price levels. A market sweep occurs when a trader 
+trades through several price levels instantly. They life several consecutive offers or hit several consecutive bids
+at once.
+Good for momentum trading as it is a sign of strong buying or selling.
+Be aware if using in thinly traded markets, the lack of volume traded may look like Sweep activity, but is more
+likely just due to lack of volume. This applies to markets like NQ, MNQ, RTY, YM, FDAX.
+By default this indicator is disabled. To enable it, simply click on the box to the right of Enable Market Sweep.
+Orderflows Trader 6 – Properties Settings – Market Weakness Detector
+Signals when order flow is exhibiting weaking on a move up (bearish sign) or weaking on a move down (bullish 
+sign). Buying Market Weakness means that while the market is moving lower, the selling taking place is getting
+weaker which often signals a rebound in price as sellers are not as strong as before. Selling Weakness means 
+that while the market is moving higher, the buying taking place is getting weaker on the way up which often 
+signals a drop in price.
+Reversal signal.
+Orderflows Trader 6 – Properties Settings - Orderflows Sequencing
+Highlights aggressive traders getting past larger and larger bids or offers in the order book. Helps see where 
+there are strong buying or selling taking place as the market is trading through resting stacked liquidity.
+Important to see where previous resting stacked liquidity was when coming back to that level.
+Orderflows Trader 6 – Properties Settings - Orderflows Ratio
+Measures Price Exhaustion (a ratio of 30 and above) or Price Defense (a ratio of 0.69 to 0) in the order
+flow. The lowest a ratio can be is 0, it will never be negative.
+You can now a zone, either fixed or until tested from the ratio. The ratio zone will draw out from below the
+low with a green bar or above the high with a red bar. Also now you can set the ratio colors. I prefer Blue for
+bullish ratios and Red for bearish ratios.
+Orderflows Trader 6 – Properties Settings - POC 
+Slingshot A POC (Point of Control) trade setup.
+Colors the bar’s POC GREEN for a bullish signal.
+Colors the bar’s POC RED for a bearish signal.
+Once in a while a bar will have both a Prominent POC and a POC Slingshot. The POC Slingshot will take
+precedence over the Prominent POC.
+Orderflows Trader 6 – Properties Settings - Prominent POC
+Highlights Prominent POC (Point of Control) which act 
+as support or resistance.
+Colors the bar’s POC CYAN for a bullish Prominent POC.
+Colors the bar’s POC Magenta for a bearish Prominent POC. 
+You can set 3 Prominent POCs to look for. Level 1, Level 2 and
+Level 3.
+A new feature we added is the ability to draw out zones from 
+the Prominent POC which is useful to define support and 
+resistance levels.
+When Look Back Bars is set to 0, OFT will look for
+Prominent POCs anywhere in the market structure.
+Orderflows Trader 6 – Properties Settings – Stacked Imbalance.
+A Stacked Imbalance is when there are 3 (you can adjust it) or more imbalances stacked on top of each other 
+in a bar.
+A Bullish Stacked Imbalance (Stacked Buying Imbalance) occurs when there are 3 or more buying imbalances 
+in a green up candle.
+A Bearish Stacked Imbalance (Stacked Selling Imbalance) occurs when there are 3 or more selling imbalances
+in a red down candle.
+The Stacked Imbalance zones can be drawn out a fixed number of bars or until the market restest the level.
+Orderflows Trader 6 – Properties Settings – Thin Prints.
+Thin Prints in a bar is a sign of momentum. What is happening is there is very little counter trade in the two- 
+way auction. Similar to a Market Sweep, the difference being a bar can exhibit several thin prints spread out in
+a bar, while a Market Sweep is looking for activity over a consecutive range.
+Thin Prints is meant for most markets. However, if you are trading a market with thin volume you will see a lot
+of Thin Prints simply because there is little volume trading.
+Thin Prints is disabled by default. To enable Thin Prints, simple check the box to the right of Enable Thin Prints.
+Orderflows Trader 6 – Properties Settings – Value Area.
+Highlight the Value Area of a bar. In the previous version of Orderflows Trader the Value Area was Gray. Now, 
+if the candle is a green up candle, the Value Area is colored Green and if the candle is a down red candle, the 
+Value Area is colored Red. This gives the trader a much clearer visual of the direction of value.
+Doji candles, bars that open and close at the same price are still colored gray as they are a sign of market
+indecision and can give you a clue as to when the market is pausing.
+Orderflows Trader 6 – Properties Settings – Engulfing Value Area (EVA).
+Engulfing Value Area (EVA as we refer to it) is when the current Value Area engulfs the previous bar’s Value
+Area.
+A Bullish Engulfing Value Area occurs when the Value Area of a green up candle engulfs the Value Area of the 
+previous bar. The Bullish Engulfing Value Area is colored Blue to stand out over the normal Value Area.
+A Bearish Engulfing Value Area occurs when the Value Area of a red down candle is engulfs the Value Area of 
+the previous bar. The Bearish Engulfing Value Area is colored a darker shade of Red to stand out over the 
+normal Value Area.
+Orderflows Trader 6 – Properties Settings – Zero 
+Print. A Zero Print will occur at the edges of candles.
+A Buying Zero Print will appear on the bottom bid side of a bar.
+A Selling Zero Print will appear on the top offer side of a bar.
+Generally, a zero print is a sign of momentum as there is lack of two-way trading.
+Orderflows Trader 6 – Properties Settings - Ladder content 
+Customize your order flow bar.
+4 types of footprint charts:
+Bid Ask
+Delta 
+Volume
+Diagonal Delta
+Can highlight up to 3 POC levels in a bar.
+Ticks aggregation is if you want to aggregate ticks
+together. For example, in NQ bars often have big 
+ranges, to make it easier to read you can set this 
+setting to 4, so 4 ticks would be one level. Also 
+useful for crypto markets.
+Up/Down tick mode would be used in Forex markets.
+Orderflows Trader 6 – Properties Settings - 
+Ladder content
+Customize your order flow 
+bar. Shorten Big Numbers
+Allows you to take big volume numbers and 
+represent them in K or M. For example, instead of 
+a volume of 47,511, it would show as 47.5K. 
+Instead of 1,109,289 it would show as 1.1M. This is 
+useful when analyzing cryptocurrencies or markets 
+in notional value.
+Text Color – If you want to change the color of 
+the numbers in the footprint chart. This is where 
+you would change it. To change the color of the 
+numbers on the X and Y axis (Time and Price) you 
+do that from the Chart Properties as explained in 
+the chart background setup.
+Orderflows Trader 6 – Properties Settings - Misc
+Grid Color is set to transparent. If you want to have a spreadsheet-looking chart for the footprint, then simply
+change the color to a contrasting color for your chart. If you have a white background chart, you would set 
+Grid Color to black. If you have a black background chart, you would set Grid Color to white.
+Orderflows Trader 6 – Properties Settings - Summary Content.
+Let's you set up the bar data you want to see at the bottom 
+of the chart.
+For the default chart, the following is set 
+up: Cumulative Delta
+Delta
+   Delta/Volume – The bar delta divided by bar volume.
+Max Delta
+Min Delta
+Volume (this is the volume for the bar only, not the day).
+Orderflows Trader 6 – Properties Settings - Summary Content.
+Let's you set up the bar data you want to see at the bottom 
+of the chart.
+Extreme Delta/Volume Threshold – This will highlight the 
+Delta/Volume field either CYAN for extreme bullish delta or 
+Magenta for extreme bearish delta. This is a measure of 
+Delta/Volume (bar delta divided by bar volume). Default is
+25% which means if the bar’s delta is greater than 25% of 
+the bar’s volume it is a sign of strong aggressiveness. If the 
+Delta field is green or red, it is considered normal trading 
+conditions.
+You can adjust the threshold based on the market you are
+trading. You can also adjust the colors.
+Orderflows Trader 6 – Properties Settings - Summary Content.
+Let's you set up the bar data you want to see at the bottom 
+of the chart.
+Extreme Delta Threshold – This will highlight the Delta field 
+either CYAN for extreme bullish delta or Magenta for extreme
+bearish delta. This is the relationship between Max and Min 
+Delta and Delta. If Delta is within 95% of the Max Delta, the 
+Delta field will be colored CYAN. If Delta is within 95% of the 
+Min Delta, the Delta field will be colored Magenta.
+You can adjust the threshold based on the market you are
+trading. You can also adjust the colors.
+Orderflows Trader 6 – Properties Settings - Summary Content.
+Let's you set up the bar data you want to see at the bottom 
+of the chart.
+Extreme Min/Max Delta Threshold. When the Min or Max 
+Delta is between 0 and 3 (3 is the default setting, which you 
+can adjust) meaning there is very small Max Delta or very 
+small Min Delta in a bar, the Max or Min Delta field will be 
+colors. Max Delta indicates how strong positive delta was in 
+a bar and Min Delta indicates how strong negative delta was 
+in a bar. When a bar has very little Max Delta that means 
+aggressive buyers never had control of the bar. When a bar 
+has very little or no Min Delta that means sellers never had 
+control of the bar.
+You can adjust the threshold based on the market you 
+are trading. You can also adjust the color.
+Orderflows Trader 6 – Properties Settings - Unfinished 
+Business Plot when unfinished business in a bar appears.
+By default his setting is disabled. If you want to enable it, you must click on the box to the right of Detect
+Unfinished Business.
+Orderflows Trader 6 – Properties Settings – Volume Imbalance.
+Imbalance At Ask Text Color – Set to 
+Blue. Imbalance At Bid Text Color – Set to
+Red.
+This settings colors the volume in the footprint 
+chart when there is an imbalance.
+You can also adjust the font and size of the font by
+clicking the sideways arrow to expand the selection.
+Remember the default setting for the Imbalance
+Threshold is in the Global Settings.
+Orderflows Trader 6 – Properties Settings – Volume Imbalance.
+Multiple Imbalance – draws an OliveDrab colored box around 
+the bar when there is multiple buying imbalances in a green-up
+candle.
+Draws a Chocolate colored box around the bar when 
+there is multiple selling imbalances in a bar.
+You can adjust the color and amount of imbalances
+in a bar.
+You can now draw zones from the Multiple 
+Imbalance bars. Note that the zones will be drawn 
+from the top of a green up candle or the bottom of a
+red down candle.
+Orderflows Trader 6 – Properties Settings – Volume Profile.
+Display the day’s volume profile. By default this is disabled. If you want to enable the volume profile, check the
+box to the right of Display Volume Profile. You can also choose to display the profile on the right or left of the 
+chart.
+Orderflows Trader 6 – Properties Settings – Data Series, Setup, Visual - DO NOT ADJUST!
+Data Series is the chart you are looking at.
+Setup is how the Orderflows Trader
+plots the footprint chart.
+Visual is the scale and Panel where the footprint
+appears.
+These
+ 
+  settings
+ 
+  are
+ 
+  NOT
+ 
+   for
+   the
+ 
+  user
+ 
+  to
+   adjust.
+ 
+ 
+Orderflows Trader 6 – Properties Settings – Plots 1
+These are the plots for each indicator in Orderflows Trader.
+The default shape is Triangle down for a sell and Triangle
+up for a buy.
+The default dash style is 
+Solid. The default width is 4.
+The colors are linked to the individual indicator settings. 
+When you change an indicator’s color and click apply, 
+the next time you open the indicator settings the color in
+the Plots field will be updated. You don’t need to change
+the color in both places.
+Orderflows Trader 6 - Properties Settings – Plots 2
+These are the plots for each indicator in Orderflows Trader.
+The default shape is Triangle down for a sell and Triangle
+up for a buy.
+The default dash style is 
+Solid. The default width is 4.
+The colors are linked to the individual indicator settings. 
+When you change an indicator’s color and click apply, 
+the next time you open the indicator settings the color in
+the Plots field will be updated. You don’t need to change
+the color in both places.
+Plots – Bullish plots are below the bar. Bearish plots are above the bar.
+Orderflows Trader 6 – Settings
+Orderflows Trader 6 – Properties Settings - Buying/Selling Tail.
+When a Buying Tail appears, it represents a lack of passive selling on a move down. Bullish.
+When a Selling Tail appears, it represents a lack of passive buying on a move up. Bearish.
+Orderflows Trader 6 – Chart Examples. – Bullish Buying Tail
+Orderflows Trader 6 – Chart Examples. – Bearish Buying Tail
+Orderflows Trader 6 – Properties Settings - Delta Divergence
+Occurs when the market makes a new or equal high on negative delta or makes a new or equal low on positive
+delta.
+More effective when used with Orderflows Ratio.
+A reversal signal.
+Orderflows Trader 6 – Chart Examples. – Bearish Delta Divergence.
+Orderflows Trader 6 – Chart Examples – Bullish Delta Divergence.
+Orderflows Trader 6 – Properties Settings - Exhaustion Prints
+Measures market exhaustion seen in the edge of bars. In the original version of OFT this was named Small 
+Digit Prints.
+Useful for reversal trades as well as keeping you in a winning trade longer.
+Bearish Exhaustion Prints appear on the top offer price field on red down candles
+Bullish Exhaustion Prints appear on the bottom bid price field on green up candles.
+Orderflows Trader 6 – Chart Examples – Exhaustion Prints.
+Orderflows Trader 6 – Properties Settings - Imbalance Reversal
+Reads the order flow at the edges of bars for reversals in the order flow. A sign of potentially trapped traders.
+A reversal indicator.
+A bullish imbalance reversal will color in the bottom two bid prices in a green up candle. 
+A bearish imbalance reversal will color in the top two bid prices in a red down candle.
+You can set a Minimal Imbalance Reversal Volume. Default is 10 contracts. Meaning there must be at least 10
+contracts traded in an imbalance as part of the reversal.
+Orderflows Trader 6 – Chart Examples – Bearish Imbalance Reversal.
+Orderflows Trader 6 – Chart Examples – Bearish Imbalance Reversal with zone drawn out.
+Orderflows Trader 6 – Chart Examples – Bullish Imbalance Reversal with zone drawn out.
+Orderflows Trader 6 – Properties Settings – Inverse Volume Imbalance.
+Inverse Imbalances are a sign of trapped traders who were looking for a breakout that never happened. It is 
+important to watch how the market reacts when the market returns to the trap level. Basically, an Inverse 
+Imbalance is the opposite of a Stacked Volume Imbalance. These are traders who are long and wrong or are 
+short at lows.
+Orderflows Trader 6 – Chart Examples – Bearish Inverse Volume Imbalance.
+Orderflows Trader 6 – Chart Examples Bullish Imbalance Reversal.
+Orderflows Trader 6 – Properties Settings - Market Sweep Detector.
+Detects potential market sweep activity across several price levels. A market sweep occurs when a trader 
+trades through several price levels instantly. They life several consecutive offers or hit several consecutive bids
+at once.
+Good for momentum trading as it is a sign of strong buying or selling.
+Be aware if using in thinly traded markets, the lack of volume traded may look like Sweep activity, but is more
+likely just due to lack of volume. This applies to markets like NQ, MNQ, RTY, YM, FDAX.
+By default this indicator is disabled. To enable it, simply click on the box to the right of Enable Market Sweep.
+Orderflows Trader 6 – Chart Examples – Market Sweep.
+Orderflows Trader 6 – Chart Examples – Market Sweeps.
+Market Sweeps can occur around stacked imbalances. But not always.
+Orderflows Trader 6 – Chart Examples – Market Sweeps.
+Market Sweeps can occur around stacked imbalances. But not 
+always. The Market Sweep can just ahead of the stacked imbalance.
+Orderflows Trader 6 – Chart Examples – Market Sweeps.
+Market Sweeps are interesting when they occur during the overnight session in
+very liquid markets like ES.
+Orderflows Trader 6 – Properties Settings – Market Weakness Detector
+Signals when order flow is exhibiting weaking on a move up (bearish sign) or weaking on a move down (bullish 
+sign). Buying Market Weakness means that while the market is moving lower, the selling taking place is getting
+weaker which often signals a rebound in price as sellers are not as strong as before. Selling Weakness means 
+that while the market is moving higher, the buying taking place is getting weaker on the way up which often 
+signals a drop in price.
+Reversal signal.
+Orderflows Trader 6 – Chart Examples. – Bullish Market Weakness 
+Until Test Zone drawn out.
+Orderflows Trader 6 – Chart Examples – Bearish Market Weakness – Until Tested Zone Drawn Out.
+Orderflows Trader 6 – Properties Settings - Orderflows Sequencing
+Highlights aggressive traders getting past larger and larger bids or offers in the order book. Helps see where 
+there are strong buying or selling taking place as the market is trading through resting stacked liquidity.
+Important to see where previous resting stacked liquidity was when coming back to that level.
+Orderflows Trader 6 – Chart Examples – Bearish Orderflows Sequencing.
+Orderflows Trader 6 – Chart Examples – Bullish Orderflows Sequencing.
+Orderflows Trader 6 – Properties Settings - Orderflows Ratio
+Measures Price Exhaustion (a ratio of 30 and above) or Price Defense (a ratio of 0.69 to 0) in the order
+flow. The lowest a ratio can be is 0, it will never be negative.
+You can now a zone, either fixed or until tested from the ratio. The ratio zone will draw out from below the
+low with a green bar or above the high with a red bar. Also now you can set the ratio colors. I prefer Blue for
+bullish ratios and Red for bearish ratios.
+Orderflows Trader 6 – Chart Examples – Bullish Orderflows Ratio
+Orderflows Trader 6 – Chart Examples – Bearish Orderflows Ratio.
+Orderflows Trader 6 – Chart Examples – Orderflows Ratios.
+If you don’t want the Orderflows 
+Ratio colored in, simply set the 
+Orderflows Ratio Zone Size to 0 in 
+the indicator setting. This gives you a 
+clearner chart.
+Orderflows Trader 6 – Properties Settings - POC 
+Slingshot A POC (Point of Control) trade setup.
+Colors the bar’s POC GREEN for a bullish signal.
+Colors the bar’s POC RED for a bearish signal.
+Once in a while a bar will have both a Prominent POC and a POC Slingshot. The POC Slingshot will take
+precedence over the Prominent POC.
+Orderflows Trader 6 – Chart Examples –
+Bearish POC Slingshot
+Orderflows Trader 6 – Chart Examples – Bullish POC Slingshot.
+Orderflows Trader 6 – Properties Settings - Prominent POC
+Highlights Prominent POC (Point of Control) which act 
+as support or resistance.
+Colors the bar’s POC CYAN for a bullish Prominent POC.
+Colors the bar’s POC Magenta for a bearish Prominent POC. 
+You can set 3 Prominent POCs to look for. Level 1, Level 2 and
+Level 3.
+A new feature we added is the ability to draw out zones from 
+the Prominent POC which is useful to define support and 
+resistance levels.
+When Look Back Bars is set to 0, OFT will look for
+Prominent POCs anywhere in the market structure.
+Orderflows Trader 6 – Chart Examples – Bearish Prominent POC.
+Orderflows Trader 6 – Chart Examples – Bullish Prominent POC.
+Orderflows Trader 6 – Chart Examples –
+Prominent POC Draw Zones Until Tested.
+Orderflows Trader 6 – Properties Settings – Stacked Imbalance.
+A Stacked Imbalance is when there are 3 (you can adjust it) or more imbalances stacked on top of each other 
+in a bar.
+A Bullish Stacked Imbalance (Stacked Buying Imbalance) occurs when there are 3 or more buying imbalances 
+in a green up candle.
+A Bearish Stacked Imbalance (Stacked Selling Imbalance) occurs when there are 3 or more selling imbalances
+in a red down candle.
+The Stacked Imbalance zones can be drawn out a fixed number of bars or until the market restest the level.
+Orderflows Trader 6 – Chart Examples – Stacked Buying Imbalance
+Orderflows Trader 6 – Chart Examples – Stacked Selling Imbalance.
+Orderflows Trader 6 – Properties Settings – Thin Prints.
+Thin Prints in a bar is a sign of momentum. What is happening is there is very little counter trade in the two- 
+way auction. Similar to a Market Sweep, the difference being a bar can exhibit several thin prints spread out in
+a bar, while a Market Sweep is looking for activity over a consecutive range.
+Thin Prints is meant for most markets. However, if you are trading a market with thin volume you will see a lot
+of Thin Prints simply because there is little volume trading.
+Thin Prints is disabled by default. To enable Thin Prints, simple check the box to the right of Enable Thin Prints.
+Orderflows Trader 6 – Chart Examples – Thin Prints.
+When there are multiple thin prints in
+a bar the bar is outlined heavier than 
+the multiple imbalances.
+Orderflows Trader 6 – Chart Examples – Thin 
+Prints. Thin Prints are a sign of momentum.
+Orderflows Trader 6 – Properties Settings – Value Area.
+Highlight the Value Area of a bar. In the previous version of Orderflows Trader the Value Area was Gray. Now, 
+if the candle is a green up candle, the Value Area is colored Green and if the candle is a down red candle, the 
+Value Area is colored Red. This gives the trader a much clearer visual of the direction of value.
+Doji candles, bars that open and close at the same price are still colored gray as they are a sign of market
+indecision and can give you a clue as to when the market is pausing.
+Bullish Value 
+Area
+Orderflows Trader 6 – Chart Examples – Value 
+Areas. Bullish Value Areas are shaded green.
+Bearish Value Areas are shaded red.
+Bearish Value Area
+Orderflows Trader 6 – Properties Settings – Engulfing Value Area (EVA).
+Engulfing Value Area (EVA as we refer to it) is when the current Value Area engulfs the previous bar’s Value
+Area.
+A Bullish Engulfing Value Area occurs when the Value Area of a green up candle engulfs the Value Area of the 
+previous bar. The Bullish Engulfing Value Area is colored Blue to stand out over the normal Value Area.
+A Bearish Engulfing Value Area occurs when the Value Area of a red down candle is engulfs the Value Area of 
+the previous bar. The Bearish Engulfing Value Area is colored a darker shade of Red to stand out over the 
+normal Value Area.
+Orderflows Trader 6 – Chart Examples – Bearish Engulfing Value Areas are colored a 
+stronger red.
+Bearish Engulfing Value Area
+Orderflows Trader 6 – Chart Examples – 
+Bullish Englufing Value Areas are shaded
+blue.
+Bullish Engulfing Value Area
+Bullish Engulfing Value Area
+Orderflows Trader 6 – Properties Settings – Zero 
+Print. A Zero Print will occur at the edges of candles.
+A Buying Zero Print will appear on the bottom bid side of a bar.
+A Selling Zero Print will appear on the top offer side of a bar.
+Generally, a zero print is a sign of momentum as there is lack of two-way trading. 
+Zero Prints also occur when the Orderflows Ratio is 0.
+Orderflows Trader 6 – Chart Examples – Bullish Zero Prints.
+Orderflows Trader 6 – Chart Examples – Bearish Zero Print.
+Orderflows Trader 6 – Properties Settings - Ladder content 
+Customize your order flow bar.
+4 types of footprint charts:
+Bid Ask
+Delta 
+Volume
+Diagonal Delta
+Can highlight up to 3 POC levels in a bar.
+Ticks aggregation is if you want to aggregate ticks
+together. For example, in NQ bars often have big 
+ranges, to make it easier to read you can set this 
+setting to 4, so 4 ticks would be one level. Also 
+useful for crypto markets.
+Up/Down tick mode would be used in Forex markets.
+Orderflows Trader 6 – Chart Examples – Bid/Ask Footprint.
+Orderflows Trader 6 – Chart Examples – Delta Footprint.
+Orderflows Trader 6 – Chart Examples – Volume Footprint.
+Orderflows Trader 6 – Chart Examples – Diagonal Delta Footprint.
+Orderflows Trader 6 – Properties Settings - 
+Ladder content
+Customize your order flow 
+bar. Shorten Big Numbers
+Allows you to take big volume numbers and 
+represent them in K or M. For example, instead of 
+a volume of 47,511, it would show as 47.5K. 
+Instead of 1,109,289 it would show as 1.1M. This is 
+useful when analyzing cryptocurrencies or markets 
+in notional value.
+Text Color – If you want to change the color of 
+the numbers in the footprint chart. This is where 
+you would change it. To change the color of the 
+numbers on the X and Y axis (Time and Price) you 
+do that from the Chart Properties as explained in 
+the chart background setup.
+Orderflows Trader 6 – Properties Settings - Misc
+Grid Color is set to transparent. If you want to have a spreadsheet-looking chart for the footprint, then simply
+change the color to a contrasting color for your chart. If you have a white background chart, you would set 
+Grid Color to black. If you have a black background chart, you would set Grid Color to white.
+I prefer not to use a grid as it looks like a giant Excel spreadsheet.
+Orderflows Trader 6 – Chart Examples – Grid Lines.
+Orderflows Trader 6 – Properties Settings - Summary Content.
+Let's you set up the bar data you want to see at the bottom 
+of the chart.
+For the default chart, the following is set 
+up: Cumulative Delta
+Delta
+   Delta/Volume – The bar delta divided by bar volume.
+Max Delta
+Min Delta
+Volume (this is the volume for the bar only, not the day).
+Orderflows Trader 6 – Properties Settings - Summary Content.
+Let's you set up the bar data you want to see at the bottom 
+of the chart.
+Extreme Delta/Volume Threshold – This will highlight the 
+Delta/Volume field either CYAN for extreme bullish delta or 
+Magenta for extreme bearish delta. This is a measure of 
+Delta/Volume (bar delta divided by bar volume). Default is
+25% which means if the bar’s delta is greater than 25% of 
+the bar’s volume it is a sign of strong aggressiveness. If the 
+Delta field is green or red, it is considered normal trading 
+conditions.
+You can adjust the threshold based on the market you are
+trading. You can also adjust the colors.
+Orderflows Trader 6 – Chart Examples – Bullish Extreme Delta/Volume.
+Orderflows Trader 6 – Chart Examples – Bearish Extreme Delta/Volume.
+Orderflows Trader 6 – Properties Settings - Summary Content.
+Let's you set up the bar data you want to see at the bottom 
+of the chart.
+Extreme Delta Threshold – This will highlight the Delta field 
+either CYAN for extreme bullish delta or Magenta for extreme
+bearish delta. This is the relationship between Max and Min 
+Delta and Delta. If Delta is within 95% of the Max Delta, the 
+Delta field will be colored CYAN. If Delta is within 95% of the 
+Min Delta, the Delta field will be colored Magenta.
+You can adjust the threshold based on the market you are
+trading. You can also adjust the colors.
+Orderflows Trader 6 – Chart Examples – Bullish Extreme Delta Threshold.
+Orderflows Trader 6 – Chart Examples – Bearish Extreme Delta Threshold.
+Orderflows Trader 6 – Properties Settings - Summary Content.
+Let's you set up the bar data you want to see at the bottom 
+of the chart.
+Extreme Min/Max Delta Threshold. When the Min or Max 
+Delta is between 0 and 3 (3 is the default setting, which you 
+can adjust) meaning there is very small Max Delta or very 
+small Min Delta in a bar, the Max or Min Delta field will be 
+colors. Max Delta indicates how strong positive delta was in 
+a bar and Min Delta indicates how strong negative delta was 
+in a bar. When a bar has very little Max Delta that means 
+aggressive buyers never had control of the bar. When a bar 
+has very little or no Min Delta that means sellers never had 
+control of the bar.
+You can adjust the threshold based on the market you 
+are trading. You can also adjust the color.
+Orderflows Trader 6 – Chart Examples - Extreme Min/Max Delta Threshold.
+Orderflows Trader 6 – Properties Settings - Unfinished 
+Business Plot when unfinished business in a bar appears.
+By default his setting is disabled. If you want to enable it, you must click on the box to the right of Detect
+Unfinished Business.
+Orderflows Trader 6 – Chart Examples – Detect Unfinished Business.
+Orderflows Trader 6 – Chart Examples – Detect Unfinished Business – Draw Broken Levels. 
+This setting will result in many more signals.
+Imbalance At Ask Text Color – Set to 
+Blue. Imbalance At Bid Text Color – Set to
+Red.
+This settings colors the volume in the footprint 
+chart when there is an imbalance. This is the text 
+color.
+You can also adjust the font and size of the font by
+clicking the sideways arrow to expand the selection.
+Remember the default setting for the Imbalance
+Threshold is in the Global Settings.
+Orderflows Trader 6 – Properties Settings – Volume
+Orderflows Trader 6 – Chart Examples – Volume Imbalance.
+This is the text of the volume IN the footprint. Buying imbalances are blue and selling imbalances are red. 
+Here are some example. For regular balanced order flow volume, the text is black.
+Selling imbalance
+Buying imbalance
+Buying imbalance
+Selling imbalance
+Multiple Imbalance – draws an OliveDrab colored box around 
+the bar when there is multiple buying imbalances in a green-up
+candle.
+Draws a Chocolate colored box around the bar when 
+there is multiple selling imbalances in a bar.
+You can adjust the color and amount of imbalances
+in a bar.
+You can now draw zones from the Multiple 
+Imbalance bars. Note that the zones will be drawn 
+from the top of a green up candle or the bottom of a
+red down candle.
+Orderflows Trader 6 – Properties Settings – Volume
+Orderflows Trader 6 – Chart Examples – Multiple Imbalances In A Bar.
+Multiple Buying Imbalances In A Bar have a green box around the bar and the top price level is colored green. 
+Multiple Selling Imbalances In A Bar have a chocolate box around the bar and the bottom price level is
+colored chocolate.
+Multiple Selling Imbalances In A Bar.
+Multiple Buying Imbalances In A Bar.
+Multiple Buying Imbalances In A Bar.
+Orderflows Trader 6 – Properties Settings – Volume Profile.
+Display the day’s volume profile. By default this is disabled. If you want to enable the volume profile, check the
+box to the right of Display Volume Profile. You can also choose to display the profile on the right or left of the 
+chart.
+Orderflows Trader 6 – Chart Examples – Volume Profile.
+Orderflows Trader 6 is a very robust order flow analysis platform. It was designed to help traders comprehend 
+what is happening in the market and make better trading decisions.
+Trading is not easy and reading order flow is simple as some people would lead you to believe. However, when
+you have the proper tools.
+This is the end of the Orderflows Trader User Guide.

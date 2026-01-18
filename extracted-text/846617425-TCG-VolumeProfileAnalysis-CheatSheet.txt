@@ -1,0 +1,119 @@
+The Chart Guys
+www.chartguys.com
+1
+VOLUME PROFILE 
+ANALYSIS:  
+CHEAT SHEET
+VOLUME PROFILE  CHE AT  SHEE T
+Fixed Range Volume Profiles (FRVP) are 
+powerful tools for traders looking to identify 
+key price levels and market structures by 
+incorporating volume, price, and value into their 
+analysis. Volume profile analysis emphasizes 
+value in addition to price and volume, defining 
+areas of supply and demand based on how 
+price has spent time within a range. By 
+identifying these key areas and assessing their 
+significance, traders can establish trade setups 
+for breakouts, breakdowns, or responsive trades 
+within a range. 
+This cheat sheet provides a structured approach 
+to drawing and utilizing Fixed Range Profiles, 
+offering insights into the core concepts of 
+volume profile analysis, including the point of 
+control—where the most volume was traded—
+and the value area, which captures 70% of 
+traded volume within a range. Additionally, it 
+outlines best practices for extending key levels 
+into the future, allowing traders to develop 
+straightforward trade zones based on pure 
+market-generated information.
+I N T R O D U C T I O N
+Lamont Paung 
+TCG Analyst
+The Chart Guys
+www.chartguys.com
+2
+F I X E D  R A N G E  P R O F I L E S
+Fixed range profiles are helpful tools to mark 
+up key areas to base trade off of. Momentum 
+style trades can be set up based on a prior 
+area of balance once price has broken out or 
+down from it. Responsive/balance style trades 
+within a range can be set up based on the fixed 
+ranges that have been containing all of the 
+balance.
+Fixed Range Profile   Trade zone for momentum style trade following breakdown
+Fixed Range Profile   Trade zone for momentum style trade following breakout
+The Chart Guys
+www.chartguys.com
+3
+F I X E D  R A N G E  P R O F I L E S  ( C O N T I N U E D )
+D R AW I N G  F I X E D  R A N G E  P R O F I L E S
+Fixed Range Profile   Trade zone for responsive style trade
+1.	
+Identify area of balance. Balance is lack of 
+trend commonly referred to by other terms 
+such as Darvas box, rectangle, two-way 
+trade, orderblock etc. 
+2.	 Identify the highest and lowest close within 
+balance.
+3.	 Start a fixed range profile at first candle 
+with a close between the highest and 
+lowest close of balance.
+4.	 End fixed range profile at last candle with a 
+close between the highest and lowest close 
+of balance.
+If drawn correctly, the FRVP tool should show 
+the value area as a histogram, the value area 
+high and low which are blue lines by default, 
+and the point of control which is a purple line 
+by default. The value area is where 70% of the 
+volume was traded within the specified range 
+and the point of control is where the most 
+volume was traded. 
+A structure is being affirmed as demand as 
+long as current price is above its point of control 
+and is being affirmed as supply as long as 
+current price is below its point of control. In 
+order for value to move higher relative to a prior 
+structure, price must find acceptance above the 
+value area high. For value to move lower relative 
+to a prior structure, price must find acceptance 
+below the value area low.
+The Chart Guys
+www.chartguys.com
+4
+If you're looking for deeper knowledge 
+about specific trading topics, 
+remember we have a ton of articles, 
+e-books and videos available online...
+CHARTGUYS.COM
+E X T E N D I N G  F I X E D  R A N G E  P R O F I L E S
+Fixed Range Profile Levels can be extended  
+for use in future:
+1.	
+Select rectangle tool and place upper and 
+lower side on the value area high and low.
+2.	 Right click on rectangle and go to settings.
+3.	 Navigate to style tab and select  
+“extend right”.
+4.	 Select ray tool and place on point of control.
+If done correctly, the key levels of the structure 
+should now be projected across the x-axis for 
+reference in the future. 
+In general, buys are appropriate off of a demand 
+zone so long as price is above its point of control 
+and sells are appropriate off of a supply zone so 
+long as price is below its point of control. Stops 
+should be no further than the opposite side of 
+the structure 
+F U R T H E R  I N F O R M AT I O N
+Video Link  Click to go to video
+Video Link  Click to go to video
+Tutorial
+How To Draw a Volume Profile
+Tutorial
+Trading with Volume Profile
+󰁙
+󰁙

@@ -1,0 +1,141 @@
+📘✨ MANUAL COMPLETO DE MARKET PROFILE  
+📌 ¿Qué es el Market Profile? 
+El Market Profile es una manera de mirar el mercado que muestra dónde le gusta estar al precio y dónde no le gusta.​
+En lugar de ver solo velas, vemos cuánto tiempo pasó el precio en cada nivel.​
+Esto nos ayuda a descubrir zonas importantes. 
+🧱 1. La estructura básica del Market Profile 
+ 
+ 
+Explicación en español: 
+●​ POC: Línea roja central → Es el precio donde estuvo más tiempo. El más importante.​
+ 
+●​ VAH (Value Area High): Línea superior del área de valor → Zona donde el precio suele encontrar resistencia.​
+ 
+●​ VAL (Value Area Low): Línea inferior del área de valor → Zona donde el precio suele encontrar soporte.​
+ 
+●​ Perfiles de letras (TPO): Cada letra representa tiempo. Mientras más letras, más tiempo pasó el precio allí.​
+ 
+ 
+ 
+🏰 2. Qué significan las zonas del Market Profile 
+🟥 El POC — "El columpio más popular del parque" 
+Es el precio donde más tiempo jugó el precio.​
+ 📌 Es una zona donde el precio suele volver porque es su lugar favorito. 
+🟧 El Área de Valor (VA) — "La parte del parque donde juegan la mayoría" 
+Incluye VAH y VAL, que forman un “rectángulo”.​
+ 📌 Aquí el mercado pasa el 70% del tiempo. 
+🟩 VAH — “El techo del parque” 
+Aquí el precio a veces se frena y baja. 
+🟦 VAL — “El piso del parque” 
+Aquí el precio a veces rebota y sube. 
+🌪️ 3. Las zonas especiales: Single Prints 
+ 
+ 
+Explicación en español: 
+●​ Los single prints son filas del perfil donde solo hay UNA letra, lo que significa que el precio pasó tan rápido que ni quiso quedarse.​
+ 
+●​ Estas zonas suelen indicar:​
+ 
+○​ rechazo fuerte​
+ 
+○​ posibles zonas donde el precio podría volver para “rellenar”​
+ 
+○​ lugares donde el precio cambia de dirección rápidamente​
+ 
+ 
+🎯 4. ¿Dónde son las mejores zonas para esperar el precio? 
+🟦 1. VAL (piso de valor) 
+→ buenas zonas para pensar en rebotes. 
+🟥 2. VAH (techo de valor) 
+→ buenas zonas para observar posibles rechazos. 
+🟩 3. POC 
+→ zona imán; el precio suele regresar. 
+🟧 4. Single Prints 
+→ zonas rápidas y delicadas; si el precio entra, suele cruzarlas rápido. 
+🟨 5. Zonas semanales 
+→ son MUCHÍSIMO más fuertes que las diarias. 
+⏳ 5. ¿Qué temporalidades usar? 
+Temporalidad 
+Para qué sirve 
+Semanal (W1) 
+marcar zonas “grandes” e importantes 
+Diaria (D1) 
+ver el comportamiento día por día 
+H4 / H1 
+ver cómo llega el precio a las zonas 
+marcadas 
+M30 / M15 
+afinar entradas (si haces intradía) 
+🏛️ 6. ¿Qué marcar en semanal y diario? 
+📆 SEMANAL (muy importante) 
+Marca: 
+●​ POC semanal​
+ 
+●​ VAH semanal​
+ 
+●​ VAL semanal​
+ 
+●​ Zonas de singles grandes​
+ 
+●​ Imbalances o zonas donde el precio no pasó tiempo​
+ 
+●​ Estas zonas actúan como muros grandes. 
+ 
+📅 DIARIO 
+Marca: 
+●​ POC del día​
+ 
+●​ VAH y VAL del día​
+ 
+●​ Singles diarios​
+ 
+●​ Inicio y fin del rango del día​
+ 
+Estas zonas son más rápidas y menos fuertes que las semanales. 
+🚦 7. Cómo marcar las zonas paso a paso (Guía sencilla) 
+📍 Paso 1 — Activa el Market Profile en tu plataforma 
+(Según el broker, se llama: TPO Profile, Market Profile, Volume Profile TPO, etc.) 
+📍 Paso 2 — Marca el POC (línea roja o gruesa) 
+Es tu referencia principal. 
+📍 Paso 3 — Marca VAH y VAL 
+Dibujas líneas horizontales en ambos. 
+📍 Paso 4 — Encuentra los single prints 
+Marca un rectángulo desde el inicio hasta el fin del hueco de letras. 
+📍 Paso 5 — Repite el proceso en semanal 
+Estas líneas las harás de otro color (por ejemplo: amarillo). 
+📍 Paso 6 — Usa H1 o H4 para ver cómo el precio respeta las zonas 
+Si llega con fuerza → posible ruptura​
+ Si llega lento → posible rebote 
+📒 GUÍA RÁPIDA PARA RECORDAR (Resumen) 
+🔵 ZONAS IMPORTANTES 
+●​ POC​
+ 
+●​ VAH​
+ 
+●​ VAL​
+ 
+●​ Singles​
+ 
+●​ Zonas semanales​
+ 
+●​ Zonas del día previo​
+ 
+ 
+ 
+🟢 ¿DÓNDE ESPERAR EL PRECIO? 
+●​ En VAH → buscar rechazo​
+ 
+●​ En VAL → buscar rebote​
+ 
+●​ En POC → mercado en equilibrio​
+ 
+●​ En singles → movimientos rápidos​
+ 
+🔴 ¿QUÉ NO DEBES HACER? 
+●​ Entrar sin que el precio toque una zona​
+ 
+●​ Operar en la mitad del perfil (zona de confusión)​
+ 
+●​ Ignorar el perfil semanal​
+ 
+ 

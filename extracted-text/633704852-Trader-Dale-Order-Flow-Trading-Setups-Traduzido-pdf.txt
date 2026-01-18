@@ -1,0 +1,1952 @@
+Traduzido do Inglês para o Português - www.onlinedoctranslator.com
+Divulgação de Risco
+A negociação de futuros e Forex contém riscos substanciais e não é para todos os investidores. Um investidor
+potencialmente perder todo ou mais do que seu investimento inicial. Capital de risco é dinheiro que pode
+ser perdido sem pôr em risco a segurança financeira ou o estilo de vida. Apenas o capital de risco deve ser
+usado para negociação e apenas aqueles com capital de risco suficiente devem considerar a negociação. Passado
+desempenho não é necessariamente indicativo de resultados futuros.
+Divulgação de desempenho hipotético
+Resultados de desempenho hipotéticos têm muitas limitações inerentes, algumas das quais são
+Descrito abaixo. Nenhuma declaração está sendo feita de que qualquer conta alcançará ou provavelmente alcançará
+lucros ou prejuízos semelhantes aos apresentados; na verdade, há diferenças frequentemente acentuadas
+entre os resultados de desempenho hipotéticos e os resultados reais posteriormente alcançados por
+qualquer programa de negociação específico. Uma das limitações dos resultados de desempenho hipotéticos é
+que eles são geralmente preparados com o benefício de retrospectiva. Além disso, hipotéticos
+negociação não envolve risco financeiro, e nenhum registro hipotético de negociação pode
+contabilizar o impacto do risco financeiro da negociação real. Por exemplo, a capacidade de resistir
+perdas ou aderir a um programa de negociação específico apesar das perdas comerciais é um ponto importante
+que também pode afetar negativamente os resultados reais da negociação. Existem muitos outros fatores relacionados
+aos mercados em geral ou à implementação de qualquer programa de negociação específico que
+não podem ser totalmente contabilizados na preparação de resultados de desempenho hipotéticos e todos
+dos quais podem afetar adversamente os resultados da negociação. Este livro é apenas para fins educacionais e
+as opiniões expressas são apenas do autor. Todos os negócios apresentados devem ser
+considerado hipotético. Nenhuma das negociações são negociadas em uma conta real.
+Depoimentos
+Depoimentos que aparecem nesta publicação podem não ser representativos de outros clientes ou
+clientes e não são garantia de desempenho ou sucesso futuro.
+Conteúdo
+Download do e-book ............................................. .................................................. ....................... 7
+Minha história ................................................ .................................................. ................................... 8
+Por que comecei a usar o fluxo de pedidos ............................................. .................................................. 10
+O que você vai aprender? .................................................. .................................................. ..........11
+Notícia importante ................................................ .................................................. ................... 12
+Configurando o fluxo de pedidos ............................................. .................................................. .............. 13
+Plataforma de Negociação NinjaTrader 8 ............................................. ............................................. 13
+Outras Plataformas de Negociação ............................................. .................................................. .....13
+Feed de dados para fluxo de pedidos ............................................. .................................................. .....14
+CQG – Feed de Dados Futuros............................................. .................................................. ..14
+Onde obter o fluxo de pedidos ............................................. .................................................. .....15
+Quais instrumentos você pode negociar com o fluxo de pedidos? ........................................ ..................16
+Com qual instrumento de negociação você deve começar? .................................................. ..........16
+Fluxo de Ordens: Forex vs. Futuros ............................................. .................................................. .16
+Transferindo Níveis de Negociação de Futuros de Moedas para Forex ............................................. ....18
+Fluxo de Ordens – Participantes do Mercado............................................. .............................................. 19
+Participantes de mercado passivos vs. ativos (agressivos) ........................................ ................... 19
+Participantes passivos do mercado ............................................. .................................................. 20
+Participantes Ativos do Mercado ........................................ .................................................. .21
+Ativo e passivo em um gráfico .................................................. .............................................22
+Perspectiva Maior (BÔNUS) ............................................. .................................................. .23
+Fluxo de Pedidos - Descrição do Gráfico Básico .................................................. .......................................... 24
+Pegadas .................................................. .................................................. ..............................24
+Células verdes/vermelhas ............................................. .................................................. ................... 25
+Nós de alto volume (HVN)......................................... .................................................. .....25
+Delta................................................. .................................................. .................................. 26
+EXEMPLO: Preço e Divergência Delta ............................................. ..............................27
+Resumo da Pegada ................................................. .................................................. ............29
+Perfil de volume ................................................. .................................................. ...................31
+Fluxo de Pedidos TD – Recursos Especiais......................................... ........................................32
+Fluxo de pedidos para Forex ............................................. .................................................. ..............32
+Agrupamentos de Volume ......................................................... .................................................. ..................33
+Vários nós de alto volume (HVN) ............................................. .........................................34
+Desequilíbrios .................................................... .................................................. ....................... 35
+Desequilíbrios empilhados ............................................. .................................................. ..............36
+Negócios inacabados .................................................. .................................................. ........... 37
+EXEMPLO: Negócios inacabados ............................................. .......................................... 38
+Filtro de Negociações ....................................... .................................................. ....................... 40
+Delta Cumulativo ........................................ .................................................. ................41
+EXEMPLO: Delta Cumulativo ............................................. ............................................. 42
+Fluxo de Pedidos – Área de Trabalho de Negociação ............................................. ............................................. 43
+Fluxo de Ordens – Configurações de Negociação ............................................. .................................................. ....45
+Configuração de Negociação nº 1: Clusters de Volume............................................. .......................................... 45
+Clusters de Volume (dentro de uma TREND)................................................ ....................................... 45
+EXEMPLOS: Clusters de Volume (dentro de uma TENDÊNCIA) ........................................ ....................... 48
+Cluster de Volume (dentro de uma REJEIÇÃO)................................................ ................................... 50
+EXEMPLOS: Agrupamentos de Volume (dentro de uma REJEIÇÃO)......................................... ................52
+Configuração de negociação nº 2: vários nós ............................................. ......................................... 54
+EXEMPLOS: Vários nós ............................................. .............................................. 56
+Configuração de negociação nº 3: Filtro de negociações ............................................. ......................................... 59
+EXEMPLOS: Filtro de Negociações ............................................. .................................................. ..61
+Configuração de negociação nº 4: Desequilíbrios empilhados ............................................. ........................................64
+EXEMPLOS: Desequilíbrios empilhados ............................................. ........................................67
+Configuração de negociação nº 5: negócios inacabados ............................................. ....................................... 70
+Obter lucros ................................................ .................................................. ....................... 71
+Parar a perda de ................................................ .................................................. ....................... 72
+Confirmação ................................................. .................................................. .................. 72
+Advertência contra a entrada em uma negociação ruim .................................................. ....................... 73
+EXEMPLOS: Negócios inacabados ............................................. ....................................... 75
+Fluxo de Pedidos - Confirmações ............................................. .................................................. .....79
+Configuração de confirmação nº 1: ordens de limite grande ............................................. ................................... 80
+EXEMPLOS: Ordens Big Limit ............................................. ............................................. 83
+Configuração de confirmação nº 2: Absorção................................................. ....................................... 86
+EXEMPLOS: Absorção .............................................. .................................................. ...88
+Configuração de confirmação nº 3: pedidos agressivos e delta ........................................ ........ 91
+EXEMPLOS: Ordens Agressivas e Delta ............................................. ......................... 95
+Configuração de confirmação nº 4: Divergência Delta Cumulativa ............................................. .............. 98
+EXEMPLOS: Divergência Delta Cumulativa ............................................. ....................... 102
+Obter lucro com fluxo de pedidos ............................................. .................................................. ....104
+Take Profit Baseado em Volume ............................................. .................................................. ..104
+EXEMPLOS: Take Profit Baseado em Volume ............................................. .............................. 106
+Take Profit – Trailing ............................................. .................................................. .......... 109
+Trailing TP - Sinais de Aviso............................................. ............................................. 110
+EXEMPLOS: Take Profit - Trailing................................................ ....................................... 112
+Stop Loss com fluxo de pedidos ............................................. .................................................. ......114
+EXEMPLOS: Stop Loss com Fluxo de Pedidos................................................. .............................. 116
+Como Encontrar Suportes e Resistências com o Perfil de Volume........................................ ........120
+Introdução ao Perfil de Volume ............................................. .............................................. 120
+Qual é a aparência do perfil de volume? ............................................. ................................... 121
+Como o Perfil de Volume é Diferente dos Indicadores de Volume Padrão no MT4?........................ 121
+O que o Perfil de Volume nos diz? .................................................. ......................... 122
+Diferentes formas de perfil de volume ............................................. ....................................... 124
+Perfil em forma de D ............................................. .................................................. ............ 124
+Perfil em forma de P.............................................. .................................................. .......... 125
+Perfil em forma de b.............................................. .................................................. ............. 126
+Perfil fino ............................................. .................................................. ................... 127
+O que torna o perfil de volume diferente de outros indicadores de negociação?........................ 128
+Por que se importar com volumes e o que as grandes instituições estão fazendo? .............................. 128
+Perfil de Volume – Configurações de Negociação ............................................. .............................................. 129
+Configuração de perfil de volume nº 1: Configuração de acúmulo de volume ............................................. ........... 130
+A lógica por trás da configuração do acúmulo de volume ............................................. ......... 131
+EXEMPLOS: Configuração de Acumulação de Volume ............................................. ....................... 134
+Configuração de perfil de volume nº 2: Configuração de tendência ............................................. ................................... 136
+A lógica por trás da configuração de tendências: ............................................. ....................................... 137
+EXEMPLOS: Configuração de tendências ............................................. .................................................. 138
+Configuração de perfil de volume nº 3: Configuração de rejeição............................................. .............................. 140
+EXEMPLOS: Configuração de rejeição ............................................. ............................................. 143
+Onde obter mais informações sobre o perfil de volume............................................. .......................... 145
+Exemplos de negociação ao vivo - Link ............................................. .................................................. ...145
+O que fazer a seguir .............................................. .................................................. ................... 146
+Acelere seu aprendizado! ............................................. .................................................. ......146
+O Pacote Elite .................................................. .................................................. ................... 147
+O pacote de fluxo de pedidos ............................................. .................................................. .......... 149
+Apenas alguns depoimentos sobre meus cursos de negociação ........................................... ....................... 151
+Glossário................................................. .................................................. .............................. 155
+Obrigado! .................................................. .................................................. ......................... 159
+Baixar e-book
+Uma nota rápida antes de começarmos: Se você comprou uma versão impressa em preto e branco deste livro,
+então eu espero que você encontre alguns detalhes nas fotos um pouco desafiadores para ver e algum texto ou
+números muito pequenos e difíceis de ler.
+Por esse motivo, fiz o upload de uma versão eletrônica do livro (juntamente com alguns
+vídeos) em uma página especial. Desta forma, você poderá conferir as fotos em cores e
+alta resolução. Se necessário, você também pode ampliar para ver melhor as imagens.
+Link:https://www.trader-dale.com/of-book/
+Senha:negociação feliz
+7
+Minha história
+Olá, meu nome é Dale e sou trader em tempo integral desde 2008. Sempre fui muito
+apaixonado por economia, finanças e comércio. Eu tenho meu diploma universitário em finanças antes
+tornando-me um gestor de carteira certificado e um gestor de investimentos, bem como
+certificação de derivativos financeiros. Ao contrário da maioria dos outros "gurus" de negociação, tenho orgulho de dizer
+que eu tenho uma educação adequada e certificações comerciais. Claro, isso é graças ao meu
+pais, que me apoiaram enormemente nos meus estudos e no início da minha carreira.
+Recém-formado, comecei a trabalhar como analista de mercado em uma grande corretora. A maioria faria
+ser grato por ter essa posição logo após a faculdade, mas eu realmente não me sentia assim. eu tinha dois
+problemas com este trabalho. A primeira era que eu não gostava de ter um chefe que me dizia o que fazer.
+Faz. Eu sempre estudei muito para ser independente, não um empregado. A segunda razão foi que eu
+não apreciava particularmente como a empresa tratava seus clientes. Eu acho que isso é um problema
+com a maioria dos corretores de Forex. Eles realmente não se importam se seus clientes ganham dinheiro ou não. Eles estão
+egoístas e se concentram principalmente em seus honorários. Eles não sentem nenhuma responsabilidade, e eles não se importam com
+os melhores interesses de seus clientes. Eu não gostava de ser uma ferramenta em uma empresa assim, então saí.
+Depois que deixei meu emprego, concentrei todos os meus esforços na negociação. Comecei testando inúmeras negociações
+estratégias, tentando diferentes abordagens de negociação, testando vários padrões e qualquer coisa
+mais você pode pensar por 12 a 15 horas todos os dias.
+Eu estava negociando vários instrumentos e usando muitos estilos de negociação diferentes. Eu estava negociando ações,
+certificados de investimento e sistemas de negociação automatizados. Atualmente, meu foco principal é
+negociação manual de moedas.
+Quando comecei a negociar moedas, tive a impressão de que precisava encontrar um Holy
+Graal, o que me faria uma grande pilha de dinheiro rapidamente. Eu estava procurando por este Santo Graal
+entre vários indicadores de negociação. Eu tentei a maioria dos indicadores padrão com muitos
+configurações, mas nada funcionou, pelo menos não a longo prazo.
+Meu primeiro sucesso tangível foi quando finalmente me livrei de todos os indicadores e comecei de novo com
+Ação de preço simples. Pela primeira vez, senti que estava chegando a algum lugar! A grande "eureca
+momento" veio quando combinei Price Action com Volume Profile.
+8
+No início, eu estava negociando apenas swing trades. Eu estava trabalhando principalmente em um período de tempo diário e, como
+você pode imaginar, eu não tinha muitos negócios. Ainda assim, esta foi a primeira vez que me senti confiante sobre
+minha negociação. Também fiquei emocionado por finalmente ter encontrado meu caminho e que minha negociação se tornou
+consistente.
+Para muitas pessoas isso seria suficiente, mas eu queria aprender mais e ir mais longe. eu comecei
+ir muito mais fundo, e comecei a procurar um método ou uma ferramenta adequada para day trading em
+prazos muito mais rápidos.
+9
+Por que comecei a usar o fluxo de pedidos
+No começo, eu estava usando Price Action e Volume Profile, mas eu queria mais, então entrei em fita
+leitura usando DOM (Profundidade de Mercado). DOM é um recurso que mostra todos os pedidos que aparecem
+no mercado - incluindo os "pedidos pendentes".
+DOM (profundidade de mercado):
+Este parecia ser o caminho certo a seguir até que percebi que a maioria dos pedidos pendentes nunca são preenchidos.
+Essas ordens são colocadas no mercado apenas para mover o preço na direção desejada. Quando
+o preço se aproxima deles, eles são, na maioria dos casos, retirados. Mais ou menos como uma cenoura na frente
+de um burro, ele permanece em constante perseguição, mas nunca o consegue.
+Para mim, o DOM estava cheio de ruído e muito difícil de ler. Eu sabia que havia muitas informações úteis
+lá, mas eu precisava de algo para me ajudar a ler aquela matriz maluca. É aqui que o fluxo de pedidos
+entrou em jogo.
+A grande vantagem de usar o Order Flow é que ele imprime pedidos que importam - pedidos que
+realmente foi preenchido (não os pedidos pendentes, que muitas vezes nunca são preenchidos). O Order Flow também imprime
+10
+essas ordens de uma forma que é muito mais fácil de ler, bem como backtest. Exatamente a coisa que eu
+necessário!
+No começo, comecei a usar um software de fluxo de pedidos de terceiros. Depois de algum tempo, cheguei a um
+algumas ideias de como o Fluxo de Pedidos pode ser melhorado adicionando algumas informações específicas e úteis
+recursos. Para encurtar a história - eu tinha um fluxo de pedidos personalizado desenvolvido com o adicional
+recursos integrados!
+Agora eu uso meu fluxo de pedidos todos os dias para minha negociação intradiária. Eu prefiro usá-lo com Price Action
+e Volume Profile, pois esses me mostram a imagem maior. Ainda assim, há outros que preferem
+use o Order Flow como um indicador autônomo em torno do qual você constrói sua negociação.
+O que você vai aprender?
+Este livro tem como objetivo fornecer informações precisas e imediatamente acionáveis, sem perder seu tempo com
+enchimento desnecessário e cotão. É o tipo de livro que eu adoraria ter quando comecei a
+aprenda a negociar com o Order Flow. Aqui está o que você pode esperar para aprender:
+•
+Escolhendo a plataforma de negociação certa para negociação de fluxo de pedidos
+•
+Plataforma NinjaTrader 8 – introdução
+•
+Escolhendo o software de fluxo de pedidos certo
+•
+Onde obter dados para o fluxo de pedidos
+•
+Os melhores instrumentos para negociar com o Order Flow
+•
+Fluxo de pedidos – o que nos diz
+•
+Fluxo de pedidos – recursos especiais
+•
+Como configurar o espaço de trabalho do Fluxo de pedidos
+•
+Fluxo de pedidos - configurações de negociação
+•
+Fluxo de pedidos - configurações de confirmação
+•
+Como usar o Order Flow para determinar seu Take Profit e Stop Loss
+•
+Como usar o Order Flow para gerenciamento de negociações
+•
+Como encontrar fortes suportes e resistências institucionais usando o Volume Profile
+•
+Como combinar o fluxo de pedidos com o perfil de volume
+Tudo isso de forma direta com muitas fotos e exemplos.
+11
+Notícia importante
+Antes de irmos direto ao assunto, preciso lhe dizer que este não é um guia mágico de “fique rico rapidamente”.
+O Order Flow é uma ferramenta fantástica, e as estratégias que vou mostrar a você são as melhores-
+estratégias comprovadas que eu conheço. MAS isso por si só não fará de você um grande trader. Assim como obter um
+nova Ferrari não faz de você um piloto melhor. Você precisa praticar e você precisa de mãos na massa
+experiência. Você deve gastar tempo e energia aprendendo a negociar com o Order Flow!
+A experiência prática não pode ser aprendida a partir de um livro!
+Então, se você não se importa que eu não vou te dar uma “pílula mágica” (já que ela não existe), vamos embora
+vamos ao primeiro capítulo!
+12
+Configurando o fluxo de pedidos
+Plataforma de negociação NinjaTrader 8
+A plataforma de negociação que uso para executar o Order Flow é a NinjaTrader 8. Tenho usado
+NinjaTrader 8 por muitos anos, e eu recomendo.
+Uma vantagem significativa do NinjaTrader 8 é que é uma plataforma gratuita. Sim com certeza. tem uma gratuidade
+modo, que não tem nenhuma restrição e tem todas as suas funções habilitadas. eu nunca tive um
+motivo para mudar para a versão paga, que mostra o quão legal é a versão gratuita.
+Além disso, todos os indicadores que desenvolvi para a plataforma NinjaTrader 8 (Perfil de Volume, VWAP,
+e Order Flow) funcionam com a versão gratuita.
+A maneira que eu faço é que eu faço minha análise na plataforma NinjaTrader 8, mas quando se trata de
+execução da negociação, faço em outra plataforma com minha corretora.
+Há uma lista de corretores que você pode conectar ao NinjaTrader 8 e negociar diretamente de
+esta plataforma, mas, na minha opinião, existem corretoras melhores e mais baratas do que aquelas
+que são suportados pelo NinjaTrader 8. Por esta razão, eu uso o NT8 apenas para gráficos, e eu
+executar os negócios em outro lugar. Isso pode parecer uma desvantagem, mas acredito que poder
+escolher seu próprio corretor vale a pena.
+Aqui estão alguns links úteis para você:
+Download da plataforma NinjaTrader 8:https://ninjatrader.com
+Meu corretor preferido:https://www.trader-dale.com/forex-brokers
+Outras plataformas de negociação
+Uma pergunta persistente que recebo é se o Order Flow pode ser executado na plataforma Metatrader 4. Enquanto
+pode ser possível, há muitas limitações e problemas. MT4 tem mais de 15 anos
+software, e tentar executar o Order Flow seria como colocar um motor de uma Ferrari
+em um carro velho e barato pensando que você começaria a ganhar corridas com ele.
+13
+Muitas pessoas também gostam de usar o TradingView para seus gráficos. É uma boa plataforma, mas,
+infelizmente, você não pode executar o Order Flow lá.
+Existem também algumas outras plataformas de gráficos; um dos mais famosos (além de
+NinjaTrader) é Sierra. Esta plataforma não é gratuita; você precisa pagar taxas mensais para usar
+isto.
+Feed de dados para fluxo de pedidos
+O Fluxo de Ordens mostra todas as ordens de Compra e Venda executadas e negociadas na bolsa. Para ver aqueles
+pedidos, você precisa de um excelente feed de dados que forneça dados de compra e venda. Tais dados são muitas vezes
+referidos como dados de “Nível 1”.
+Há também dados de “Nível 2”, mas você não precisará disso. Os dados de nível 2 incluem profundidade de mercado,
+que o Order Flow não usa (isso só é útil, por exemplo, na leitura de fita).
+Como o Order Flow é melhor usado com mercados centralizados, sugiro que você o use com dados de futuros.
+Meu provedor de dados recomendado é CQG.
+CQG - Feed de Dados de Futuros
+Você pode obter uma conexão de feed de dados de avaliação gratuita aqui:https://ninjatrader.com/FreeLiveData
+Essa conexão CQG de teste expirará após algum tempo e você terá duas opções. O
+a primeira opção será criar uma nova avaliação usando um endereço de e-mail diferente. A segunda opção será
+ser começar a pagar mensalidades pelo feed de dados.
+Eu não acho que haja uma maneira melhor de obter dados de futuros gratuitos em qualquer lugar sem limitações.
+Se você precisar de uma conexão para qualquer instrumento de negociação específico, a melhor maneira é enviar um e-mail
+Suporte NinjaTrader diretamente e diga a eles o que você precisa. Eles vão ajudar com qualquer dúvida
+e fornecer uma cotação para essa conexão de feed de dados específica.
+Eles geralmente respondem rapidamente e são muito úteis em geral. Você pode contatá-los por e-mail
+aqui:platformsupport@ninjatrader.com
+14
+Onde obter o fluxo de pedidos
+Se você pesquisar na internet, descobrirá muitas opções de software Order Flow disponíveis. O
+o preço varia de cerca de US $ 100 a US $ 5.000, com alguns custando ainda mais!
+Vamos primeiro falar sobre os mais baratos. Tal como acontece com muitas coisas neste mundo, aqui também se aplica: “Vocês
+compre barato, você sai barato.” Se você conseguir comprar o Order Flow por US$ 100 em algum lugar no
+a internet, não espere que a funcionalidade seja boa. Você também não pode esperar qualquer ajuda ou
+serviço do fornecedor de software também.
+O outro extremo é o software Order Flow por milhares de dólares. Na minha experiência, aqueles
+estão cheios de muitos ajustes e recursos que um trader real não precisa. Eles estão lá apenas
+para justificar o alto preço. Além disso, na minha experiência, esse software é frequentemente desenvolvido por codificadores
+que não são comerciantes reais. Eles não sabem o que um trader de fluxo de pedidos realmente precisa. Esses caras
+geralmente codificam qualquer recurso em que possam pensar (útil ou não) e o adicionam ao software.
+Dessa forma, o Order Flow deles parece cheio de recursos interessantes para justificar o preço mais alto.
+A solução ideal é obter o seu software Order Flow de um trader real que o desenvolveu por
+trabalhando lado a lado com o desenvolvedor de software.
+Quando eu estava trabalhando no meu software Order Flow, eu me certifiquei de duas coisas: Primeiro, o núcleo do
+o Order Flow estava 100% funcionando, foi bem otimizado e funcionou com várias negociações
+instrumentos. Em segundo lugar, os recursos exclusivos que meu fluxo de pedidos tinha foram úteis e úteis em
+verdadeira negociação. Meu software não possui recursos redundantes ou indicadores de caixa preta adicionados, dos quais
+ninguém sabe realmente o que fazem ou como são calculados. Estou muito orgulhoso do especial
+recursos que incluímos no software, e mal posso esperar para mostrar a você mais adiante neste livro!
+Se você decidir obter meu software Order Flow personalizado (junto com mais
+treinamento), você pode obtê-lo aqui:
+https://www.trader-dale.com/order-flow-indicator-and-video-course/
+15
+Quais instrumentos você pode negociar com o Order Flow?
+O Order Flow é melhor usado para day trading. Os mercados mais populares são:
+•
+Futuros de moedas / Forex
+•
+Índices Futuros (S&P 500, Nasdaq, Dow Jones, DAX…)
+•
+Petróleo, Metais (Ouro…)
+•
+Ações
+Eu uso o Order Flow principalmente para futuros de moeda. Como mencionei antes, faço minha análise sobre
+NinjaTrader 8 usando futuros de moeda. Eu então executo as negociações com meu corretor Forex no
+mercado Forex à vista.
+Com qual instrumento de negociação você deve começar?
+Eu recomendo começar com apenas um instrumento de negociação, por exemplo 6E (EUR Futures), e
+focando apenas nisso. A razão é que cada instrumento de negociação se comporta de maneira diferente. Cada
+instrumento ou mercado tem um volume médio negociado diferente, diferentes momentos em que é mais
+ativa, reações diferentes, etc. Leva muito tempo para dominar apenas um instrumento!
+Os day traders profissionais geralmente se concentram apenas em um instrumento de negociação que dominam e
+que comercializam. Ao começar, não vejo vantagem em escolher muitos mercados, pois
+apenas complicar o processo de aprendizagem.
+Concentro-me principalmente no 6E (EUR Futures). É aqui que me sinto mais confortável e onde
+tenho de longe os meus melhores resultados comerciais.
+Fluxo de pedidos: Forex vs. Futuros
+“Por que precisamos usar Futuros em vez de Forex?”Essa é uma boa pergunta que recebo com bastante frequência.
+A distinção entre estes dois é esta:
+16
+Futuros:É centralizado, o que significa que todos no planeta veem o mesmo preço e
+volumes negociados. Mais importante, os Futuros nos permitem ver quanto volume foi negociado em
+o Bid, bem como o Ask.
+Forex:É descentralizado, o que significa que apenas pessoas que usam o mesmo provedor de feed de dados
+ver o mesmo preço e volumes. Os dados de cada provedor de dados podem diferir um pouco. Não muito,
+mas a diferença está aí. A principal desvantagem dos Futuros é que os provedores de Forex são
+incapazes de distinguir Bid e Ask (ou se o fazem, fazem-no muito mal). Então, o melhor que você pode
+get é o volume total (= soma de Bid + Ask).
+17
+Transferindo Níveis de Negociação de Futuros de Moedas para Forex
+Porque eu faço minha análise em futuros de moeda, mas depois executo minhas negociações no mercado Forex,
+Preciso transferir meus níveis de Suporte/Resistência de Futuros para Forex.
+Transferir níveis de EUR e AUD Futuros para EUR/USD e AUD/USD (Forex) é bastante
+simples. Você coloca os dois gráficos um ao lado do outro, compara visualmente e, em seguida, transfere o
+nível da esquerda para a direita. É muito simples encontrar o nível porque a correlação é praticamente
+100% (os gráficos parecem iguais).
+A transferência de níveis fica mais desafiadora com os Futuros de CAD, JPY e CHF porque o
+correlação é -100%, o que significa que os gráficos são inversos. Além disso, um pip em Futuros não
+igual a um pip no Forex. Com futuros de CAD, JPY e CHF, ainda transfiro os níveis "visualmente",
+mas você precisa imaginar que o gráfico Forex está invertido. Leva algum tempo e esforço para fazer isso
+algumas vezes por dia, mas com alguma prática, você será capaz de fazê-lo rapidamente. É muito parecido com
+aprender a andar de bicicleta; uma vez que seu cérebro entende, ele entende!
+18
+Fluxo de Pedidos - Participantes do Mercado
+A maioria das pessoas fica confusa quando abre um fluxograma de pedidos pela primeira vez. Lá
+não tem vergonha disso. O Order Flow mostra tantas informações que é fácil ficar sobrecarregado
+se você não sabe o que procurar! Não se preocupe; no momento em que você terminar isso
+livro, você poderá ler Order Flow sem ter dor de cabeça :)
+Vamos começar analisando o básico, como o que o Order Flow mostra e como lê-lo.
+Participantes do mercado passivos vs. ativos (agressivos)
+Para saber o que está acontecendo no fluxograma de pedidos, primeiro você precisa entender um
+fundamental: a distinção entrepassiva eativo participantes do mercado. Isso pode
+soa como teoria demais, mas esta informação é vital. Se você não tiver certeza de que recebeu
+pela primeira vez, passe por isso novamente. Se você não conseguir este ponto agora, você estará perdido mais tarde.
+Preparar? Aqui vamos nós!
+19
+Participantes passivos do mercado
+Os participantes passivos do mercado são traders que entram em suas negociações com uma ordem limitada (pendente).
+Eles não perseguem o mercado. Eles esperam que o preço chegue até eles e então entram
+seus negócios apenas pelo preço que eles querem (ou melhor).
+Cada sujeito no mercado pode ser um participante passivo. Não importa se é um banco, um
+fundo de pensão, um fundo de hedge ou um operador privado como você ou eu. É apenas todo mundo que
+entra em uma negociação com uma ordem de limite. Se você colocar uma ordem de limite em sua plataforma de negociação, você é um
+participante passivo do mercado.
+Quando o preço atinge a ordem limite que você colocou no mercado, a ordem é preenchida e você
+entrar na negociação (você acabou de abrir uma posição de negociação). Esta posição de negociação mostrará
+na pegada do Fluxo de Pedidos.
+Se você abrir uma posição LONG com uma ordem de limite, ela aparecerá no lado BID da
+pegada (à esquerda).
+Se você abriu uma posição SHORT com uma ordem limitada, ela aparecerá no lado ASK da
+pegada (à direita).
+Até agora tudo bem? Isso tornará as coisas um pouco mais complicadas:
+20
+Participantes ativos do mercado
+Os participantes ativos do mercado são traders que entram em suas negociações com ordens de mercado. Se você pressionar
+uma compra ou venda no mercado, então você é um participante ativo do mercado. Sua vaga será preenchida
+imediatamente.
+Não importa onde o preço esteja atualmente, não importa onde exatamente a negociação será preenchida,
+participantes agressivos só querem entrar. Agora! Mesmo que isso signifique arriscar uma derrapagem (o comércio
+não abrirá exatamente no preço em que eles pressionaram o Buy/Sell).
+Uma ordem de mercado é útil em situações em que não há tempo para esperar para obter toda a sua posição
+preenchido exatamente no preço que você queria. Por exemplo, pode ser quando há um preço rápido
+movimento que você não quer perder.
+Se você abrir uma posição LONG com uma ordem de mercado, ela aparecerá no lado ASK do
+pegada (à direita).
+Se você abrir uma posição SHORT com uma ordem de mercado, ela aparecerá no lado BID do
+pegada (à esquerda).
+21
+Ativo e passivo em um gráfico
+A distinção entre participantes de mercado passivos e agressivos é o que torna tantos
+pessoas confusas. É a principal razão pela qual eles não podem usar o Order Flow corretamente e lutam para
+ganhar dinheiro com isso, por isso ressalto a importância deste ponto!
+Deixe-me dar-lhe mais duas fotos que resumem isso. Se você não está 100% confiante sobre onde
+os comerciantes passivos e agressivos aparecem na pegada, então sugiro que você imprima esses
+fotos onde você pode vê-los durante a negociação.
+A figura abaixo mostra duas pegadas idênticas e as duas maneiras de interpretá-las.
+Deixe-me colocar tudo isso em uma pegada que resume tudo isso:
+22
+O que a imagem acima diz é isso:
+•
+OFERTA:ProgramasVendedores agressivos eCompradores passivos .
+•
+PERGUNTAR(Oferta): ShowsCompradores agressivos eVendedores passivos .
+Se você entendeu isso, então sua primeira pergunta provavelmente será:“Como eu vou saber
+se o número que acabou de aparecer no ASK for de um vendedor passivo ou de um comprador agressivo?”
+Receio que você não goste da resposta, pois não há como saber com certeza absoluta!
+A boa notícia é que, neste livro, vou ensiná-lo a fazer uma estimativa razoável,
+o que permitirá que você faça a suposição correta na maioria dos casos. Não em todos os casos - eu não
+ensine magia como eu já avisei.
+Perspectiva Maior (BÔNUS)
+Para colocar as coisas em uma perspectiva maior, deixe-me mostrar mais uma coisa. Talvez você tenha
+vi alguns indicadores de Perfil de Volume com duas cores e os desenvolvedores lhe disseram que um
+a cor mostra os Vendedores e a outra cor mostra os Compradores. Como esse, por exemplo:
+Se alguém lhe diz uma coisa dessas, então claramente não sabe do que está falando.
+23
+Com base no que acabei de ensinar, agora você sabe que quando os volumes aparecem no BID, eles podem
+sejam vendedores agressivos ou compradores passivos. E quando os volumes aparecem no ASK, eles podem
+sejam Compradores agressivos ou Vendedores passivos! Se alguém lhe disser que “verde” significa Compradores
+e "vermelho" significa Vendedores, eles estão dizendo uma meia verdade.
+Fluxo de Pedidos - Descrição do Gráfico Básico
+Neste capítulo, descreverei o software padrão Order Flow e descreverei seus principais
+interface. Você pode aplicar isso à maioria dos softwares de fluxo de pedidos comuns, pois o núcleo deve
+ser o mesmo para cada um deles.
+Pegadas
+O Order Flow não mostra velas padrão, mas mostra FOOTPRINTS.
+Uma pegada mostra não apenas Open, High, Low, Close como as velas padrão, mas também mostra
+ordens que foram negociadas dentro dessa vela.
+Os pedidos são feitos no Bid ou no Ask. Quando um COMPRADOR entra em uma negociação Longa (com uma ordem de mercado),
+então sua posição é mostrada no lado ASK da pegada. Quando um VENDEDOR entra em uma negociação curta
+(com uma ordem de mercado), sua posição aparece no BID.
+É assim que o gráfico de fluxo de pedidos é desenhado:
+24
+Células verdes/vermelhas
+Dentro de cada pegada há células verdes ou vermelhas.
+A célula fica VERDE se o número no Ask for maior que o número no Bid.
+Fica VERMELHO quando o Bid é maior que o Ask.
+Simplificando, isso representa a força dos compradores versus vendedores.
+No entanto, como você aprendeu no capítulo anterior, isso nem sempre é verdade, e há muito
+mais a isso. Mas para manter esta parte simples, vamos deixar por isso mesmo e revisitá-la quando
+falamos sobre estratégias de fluxo de pedidos.
+Normalmente (nem sempre), as pegadas de alta são principalmente verdes (compradores mais fortes) e as
+as pegadas de baixa são principalmente vermelhas (vendedores mais fortes).
+Nós de alto volume (HVN)
+Possivelmente, o local mais importante em qualquer footprint é o High Volume Node. Ele representa
+o local onde foram negociados os maiores volumes, um local onde as instituições foram as
+mais ativo. É marcado por um contorno preto, tornando-o facilmente visível à primeira vista.
+Se houver mais Heavy Volume Nodes com o mesmo preço, em dois ou mais
+pegadas, então meu software proprietário Order Flow o tornará em amarelo. Níveis de preços como
+estes representam zonas de suporte/resistência.
+25
+Delta
+Abaixo de cada footprint (o local pode variar dependendo do software que você usa) há um
+número que é verde ou vermelho.
+É VERDE (positivo) quando mais volume é executado no Ask (nesse espaço total).
+É VERMELHO (negativo) quando mais volume é executado no Bid (nessa pegada inteira).
+Isso essencialmente diz quem é mais forte nessa pegada - compradores ou vendedores. Pegadas de alta
+tem um Delta positivo (VERDE). Pegadas de baixa normalmente têm um delta negativo (VERMELHO). este
+é verdade principalmente em mercados de tendências.
+Se houver uma rotação, você não pode confiar tanto nisso. A razão é que em uma rotação,
+as grandes instituições costumam entrar em seus negócios tanto com ordens de mercado quanto com ordens pendentes. Eles combinam
+esses dois tipos de ordens em um esforço para mascarar suas verdadeiras intenções.
+26
+O que deve chamar sua atenção é quando você vê uma pegada de alta com um Delta negativo ou
+uma pegada de baixa com um Delta positivo.
+Uma pegada de alta com um Delta negativo diz o seguinte: o preço está subindo, mas os vendedores estão
+entrando em seus Shorts e eles são mais fortes que os Compradores.
+Uma pegada de baixa com um Delta positivo diz o seguinte: o preço está caindo, mas os compradores estão
+entrando em seus Longs e eles são mais fortes que os vendedores.
+Ambos os cenários representam um aviso de que uma reversão de preço pode acontecer (o preço reverte
+seguir Delta).
+EXEMPLO: Preço e Divergência Delta
+Deixe-me dar um exemplo de uma negociação que tive alguns dias atrás no EUR Futures:
+1. Identifiquei um forte nível de Resistência no EUR/USD usando o Perfil de Volume. eu
+publiquei este nível de resistência há uma semana publicamente no meu site.
+2. Esperei quase uma semana até que o preço atingisse essa Resistência.
+27
+3. Quando isso aconteceu, houve uma forte tendência de alta durante todo o dia. Seria arriscado entrar em um
+Negociação curta da Resistance contra esta forte tendência de alta. Por isso, usei meu
+Software Order Flow para identificar precisamente quando os vendedores começaram a aparecer por aí
+Resistência.
+4. No fluxo de pedidos, observei o instrumento 6E 12-20, que é o futuro do EUR. É 100%
+correlaciona com EUR/USD (Forex), onde eu coloco meus negócios. A razão pela qual eu olhei
+Futuros era que eu precisava ver os volumes Bid x Ask e Delta separados (que
+Forex não aparece).
+5. Quando o preço atingiu a Resistência baseada em volume, houve um aumento significativo
+divergência entre preço e Delta. O preço estava subindo, mas a Delta estava caindo! Isso significava
+que embora o preço estivesse subindo, vendedores fortes e agressivos estavam pulando
+em cada vez mais! Esta é uma das minhas confirmações de negociação favoritas, então eu pulei no
+Comércio curto.
+6. Peguei um Take Profit de 10 pip com bastante facilidade. Eu não queria tentar tirar mais disso
+porque o euro estava em forte tendência de alta. Negociar Shorts contra uma forte tendência de alta é
+arriscado, então era melhor ter um lucro menor e desistir do negócio.
+Isto é o que eu vi quando entrei na operação curta (preço subindo, Delta negativo).
+* POR FALAR NISSO. Esta imagem mostra as pegadas com os Volumes Totais (soma de Bid + Ask).
+28
+Essa foi a reação:
+Havia um pouco mais nesse comércio, que não vou mencionar aqui por uma questão de simplicidade.
+O que eu quero que você se concentre é na divergência entre o aumento dos preços e a queda do Delta. que
+foi o que previu a virada do preço.
+Se você gostaria de ver todo o comércio e como foi em tempo real, então você pode assistir ao
+vídeo onde gravei tudo. Está no meu site, e você pode acessá-lo usando o link e
+senha que lhe dei no início deste livro. Aproveitar!
+Resumo da Pegada
+O painel na parte inferior do gráfico de fluxo de pedidos mostra um resumo de cada área de cobertura.
+Você pode configurá-lo da maneira que quiser para mostrar apenas as informações necessárias para sua estratégia.
+É melhor não ter muitas informações resumidas e focar apenas no mais importante
+coisas.
+Aqui está uma imagem que mostra todo o painel de resumo:
+29
+Esse painel é bastante padrão para muitos softwares de fluxo de pedidos. Os desenvolvedores gostam de se gabar de como
+muitas coisas úteis que ele mostra. A verdade é que você não precisará de todos esses recursos, pois eles distraem
+dos aspectos mais críticos. Eu pessoalmente só uso Delta, Delta Cumulativo e Volume. Isto
+me dá esta informação de visão geral rápida:
+Delta:Mostra se havia compradores ou vendedores mais fortes.
+Delta cumulativo:Mostra as alterações do Delta ao longo do dia.
+Volume:Mostra o volume acumulado de cada footprint.
+A captura de tela abaixo mostra minhas configurações de resumo:
+30
+Perfil do volume
+O software My Order Flow tem seu próprio Perfil de Volume. É um Perfil de Volume Diário que mostra
+a distribuição de volume ao longo de todo o dia.
+Este é um recurso significativo porque mostra a você a imagem maior, o que é crítico quando
+negociando com o Order Flow!
+A cor AZUL/VERDE no Perfil de Volume representa as ordens negociadas no Ask, e
+a cor VERMELHA representa as ordens negociadas no Bid.
+Combinar o perfil de volume com o fluxo de pedidos é minha abordagem de negociação intradiária favorita. eu falarei
+mais sobre isso mais adiante neste livro.
+31
+Fluxo de pedidos TD - Recursos especiais
+Aqui continuarei descrevendo recursos mais úteis do Order Flow. Mas desta vez, as características
+não será padrão; em vez disso, eles são exclusivos do meu software Order Flow.
+Fluxo de pedidos para Forex
+Um dos recursos mais exclusivos do meu software Order Flow é que você pode usá-lo para negociar Forex.
+Isso não é muito comum porque o Order Flow é usado principalmente com dados centralizados (Futures).
+Ainda assim, o NinjaTrader tem um bom feed de dados Forex com informações de volume confiáveis. Nós fomos capazes
+para usar isso e ajustar o fluxo de pedidos para funcionar mesmo com Forex!
+Os dados Forex que eles provam não dão volume de Bid e Ask, apenas Volume Total (= soma de Bid
+e pergunta). Por esse motivo, você não pode usar todas as funções de fluxo de pedidos ao negociar Forex
+(funciona usando Bid e Ask). Ainda assim, os dados do Volume são extremamente úteis, e o Order Flow
+dá a você uma tremenda vantagem, mesmo sem volumes separados de Bid e Ask.
+O fluxo de pedidos usado com dados de volume Forex se parece com isso:
+Cada célula mostra os volumes que foram negociados no nível de preço determinado; quanto mais pesado o volume em
+um determinado ponto de preço, mais escura a sombra.
+32
+Grupos de Volume
+Ao negociar com o Order Flow, é muito importante prestar atenção às áreas de grande volume
+bem como áreas de baixo volume. Isso seria quase impossível se você apenas olhasse para os números
+em cada célula sem qualquer ajuda visual.
+Por esse motivo, projetei meu software para reconhecer volumes pesados   e usar cores mais escuras para
+destacar as áreas de grande volume. Dessa forma, você pode identificar imediatamente o volume pesado
+áreas em um piscar de olhos.
+Quando há uma área muito mais escura do que as áreas ao redor, ela marca um lugar onde
+as grandes instituições de negociação e seus algoritmos provavelmente estavam negociando ativamente.
+Essas são áreas críticas para acompanhar, pois geralmente representam forte suporte e resistência
+zonas.
+Esses tons mais escuros e claros também são usados   na visualização Bid x Ask, como você pode ver em
+o quadro que segue.
+33
+Quanto mais pesados   os volumes, mais escura a cor:
+Vários nós de alto volume (HVN)
+Um lugar muito importante em cada footprint é o High Volume Node. É o lugar onde mais
+dos volumes negociados (Bid e Ask combinados).
+Um nível extremamente forte é formado quando dois ou mais nós de alto volume se encontram ao mesmo tempo.
+preço em pegadas consecutivas. Quando dois nós se encontram, eu chamo de Double Node, quando são três
+nós, então um nó triplo, etc…
+Meu software detecta automaticamente esses múltiplos HVNs e os destaca em amarelo. este
+forma, você pode identificá-los rapidamente à primeira vista.
+Esses múltiplos HVNs são muito significativos na minha análise de fluxo de pedidos porque geralmente
+representam fortes zonas de Suporte e Resistência.
+34
+Desequilíbrios
+Os desequilíbrios são uma ótima maneira de rastrear o sentimento do mercado. Somente com o Order Flow você será
+capaz de ver este tipo de detalhe do mercado!
+Um desequilíbrio é quando os compradores são muito mais agressivos do que os vendedores ou quando os vendedores são mais
+agressivos do que os compradores.
+Se os Compradores forem muito mais agressivos que os Vendedores (Ask é 300% ou maior que o Bid), então o
+número no Ask é impresso em AZUL.
+Se os Vendedores forem mais agressivos que os Compradores (o lance for 300% ou maior que o Ask), então o
+número na Proposta é impresso em AZUL.
+Bid x Ask Order Flow é comparado diagonalmente, o que significa que os Desequilíbrios são comparados como
+mostrado abaixo (é também assim que você lê a área de cobertura do fluxo de pedidos - diagonalmente):
+35
+A imagem acima mostra dois desequilíbrios. Um Desequilíbrio está na segunda linha e o outro
+um está no terceiro. A razão é: 13 é 300% ou mais que 2, e 61 é 300% ou mais que 14.
+Muitas vezes você verá desequilíbrios no início de uma tendência forte e agressiva e dentro do
+tendência em si.
+Desequilíbrios empilhados
+Desequilíbrios empilhados são três ou mais células com desequilíbrios umas sobre as outras. Aprendendo a
+identificar essas áreas é extremamente importante para nós, traders, porque muitas vezes representam fortes
+Zonas de suporte e resistência.
+36
+Desequilíbrios empilhados são um sinal de que um lado do mercado (compradores ou vendedores) está dominando
+e no controle. Esses compradores ou vendedores são realmente fortes, agressivos e determinados a empurrar
+o preço à sua maneira.
+O software My Order Flow destaca automaticamente as áreas com desequilíbrios empilhados. Essas áreas
+representam fortes zonas de Suporte e Resistência.
+Negócios inacabados
+Outro recurso exclusivo do meu software Order Flow é que ele detecta automaticamente
+Negócios (Leilões Reprovados).
+Unfinished Business representa uma imperfeição do mercado. Mostra que o alto ou baixo, que
+foi formado, não foi formado corretamente.
+O que quero dizer com “formado corretamente”?
+Cada pegada representa um processo de leilão. Esse processo precisa terminar de uma certa maneira. UMA
+Alta corretamente formada precisa ter 0 contratos negociados no Bid, e uma Baixa corretamente formada
+precisa ter 0 contratos negociados no Ask.
+37
+Quando o mercado passa de uma nova baixa ou alta sem que isso aconteça, é chamado de Inacabado
+Negócios (ou um Leilão Reprovado).
+É uma imperfeição que o mercado tende a corrigir. O preço tende a revisitar tais
+lugares e “terminar o negócio”. Você pode pensar nessas áreas como uma espécie de ímã para o preço.
+O My Order Flow detecta automaticamente essas áreas e desenha uma linha nelas. Esta linha é deixada em
+lugar até que o preço o revisite e corrija essa imperfeição do mercado.
+Deixe-me dar-lhe um exemplo de negociação ao vivo de uma das minhas negociações recentes em EUR Futures.
+EXEMPLO: Negócios inacabados
+Eu estava em uma negociação curta e estava decidindo se teria um lucro de 10 pips ou metade do lucro
+em 10 e 20 pips. Porque havia Negócios Inacabados onde o gráfico havia anteriormente
+virou, eu decidi ter apenas o lucro de 10 pips. Teria sido arriscado tentar ir para mais
+porque o negócio inacabado pode funcionar como um ímã e aumentar o preço
+(contra meu Curta).
+38
+Aqui está uma captura de tela do vídeo da sessão ao vivo:
+A imagem mostra o Negócio Inacabado (a linha pontilhada verde) e uma seta vermelha, que eu
+desenhou para demonstrar o que poderia acontecer ali.
+Mais tarde, o Negócio Inacabado acabou funcionando como um imã, e o preço subiu
+para testá-lo como mostrado aqui:
+Isso me permitiu sair da negociação com lucro antes que o preço se voltasse contra
+mim.
+39
+A primeira coisa que muitas pessoas pensam quando ouvem falar de Negócios Inacabados é que este é o
+Cálice Sagrado. Infelizmente, não funciona assim. A razão é que o preço pode se mover
+uma distância bastante significativa do Negócio Inacabado sem realmente testá-lo.
+Na minha negociação, não confio muito no indicador Unfinished Business. Em vez de um santo
+Graal, considero um pequeno ajudante ao tomar decisões de negociação, como no comércio ilustrado
+acima de.
+Filtro de Negociações
+Este recurso exclusivo filtra todo o ruído do mercado e deixa apenas os maiores negócios
+(trocas dos grandes caras que queremos rastrear).
+Isso torna o fluxo de pedidos fácil de ler e você pode ter certeza de que não perderá nenhum
+ação de mercado! Quando os caras GRANDES estiverem presentes, ele aparecerá no Filtro de Negociações.
+Você pode definir o filtro da maneira que quiser - dependendo de quanto "ruído" você deseja filtrar
+Fora. Eu pessoalmente prefiro configurá-lo de uma maneira que apenas as ordens de negociação mais significativas mostrem.
+Isso significa que no EUR Futures (meu instrumento favorito de day trading) eu tenho o Filtro de Negociações
+definido como 25. Isso significa que ele mostra apenas as negociações executadas com mais de 25 contratos.
+Você pode dizer que 25 contratos não são muito e você está certo. Mas você precisa considerar
+isto: As instituições preferem entrar em suas posições de negociação usando ordens Iceberg. Isso significa que
+eles abrem posições com vários pedidos em vez de um único pedido como um comerciante de varejo.
+Mas quando não há muito tempo e as instituições precisam entrar rapidamente no seu negócio,
+eles não têm o luxo de ordens Iceberg e precisam entrar em seus negócios usando maiores
+tamanhos de posição. Esses pedidos maiores são os que rastreamos com o Filtro de Negociações.
+Mais adiante neste livro, mostrarei a você uma excelente estratégia de negociação baseada exclusivamente nos Trades
+Filtro.
+40
+Delta Cumulativo
+Este é um indicador separado, que geralmente não faz parte do software Order Flow. Mas funciona assim
+muito bem com o Order Flow que seria uma pena não usar esses dois juntos! Por esta
+motivo, decidi adicionar este indicador autônomo ao meu software Order Flow para que você possa usar
+eles juntos.
+O Delta Cumulativo imprime a diferença entre Bid e Ask. Você pode pensar nisso
+forma (mesmo que não seja 100% correto, como você já aprendeu): Delta Cumulativo
+identifica a diferença entre Compradores e Vendedores.
+Se houver compradores mais agressivos entrando, o Delta Cumulativo está aumentando. Se lá
+são Vendedores mais agressivos do que Compradores, então está caindo.
+É melhor observar o Delta Cumulativo em torno de fortes zonas de Suporte e Resistência. Se forte
+Compradores ou Vendedores começam a inserir suas posições de negociação lá, então a Delta mostrará a você!
+O que eu realmente gosto é de procurar divergências entre preço e Delta no gráfico de 1 minuto.
+41
+EXEMPLO: Delta Cumulativo
+O preço está caindo, mas o Delta Cumulativo está subindo. Isso me diz que mesmo
+embora o preço esteja caindo, há compradores entrando em posições longas e o preço provavelmente
+inverta e vire para cima.
+É melhor procurar divergências de preço x Delta em torno das zonas de Suporte e Resistência.
+42
+Fluxo de Pedidos - Área de Trabalho de Negociação
+Como agora você sabe o que o Order Flow mostra e conhece seus principais recursos,
+deixe-me mostrar como é o meu espaço de trabalho de negociação. Você pode configurar o seu exatamente da mesma forma
+do jeito que eu tenho. Se você me enviar um e-mail ( contact@trader-dale.com ) eu também posso enviar meu
+espaços de trabalho para que você não precise configurá-los sozinho.
+Deixe-me mostrar agora como é a minha tela de fluxo de pedidos:
+A tela Meu fluxo de pedidos mostra quatro gráficos. Esses gráficos estão ligados entre si para que eles sempre
+mostrar o mesmo instrumento de negociação.
+Gráfico superior esquerdo: Este mostra a imagem maior. Ele mostra a pegada de 30 minutos. As células
+em cada footprint mostram “volume total de células” (Bid + Ask). Abaixo de cada pegada (o verde ou vermelho
+número) é o Delta da pegada.
+No lado esquerdo, há o Perfil de Volume Diário. No resumo abaixo, tenho Delta,
+Delta cumulativo e volume.
+Gráfico superior direito: Este é um gráfico mais detalhado para identificar os pedidos à medida que são preenchidos
+o mercado. Eu uso para entradas e saídas comerciais. É um gráfico de 5 minutos, que mostra o Bid e
+43
+Pergunte em cada célula. Cada pegada também tem Delta impresso abaixo. O resumo do comércio no
+a parte inferior mostra Delta, Delta Cumulativo e Volume.
+Gráfico inferior esquerdo: Gráfico de fluxo de pedidos de 30 minutos com filtro de negociações e perfil de volume diário ativado
+a esquerda. Eu uso este gráfico para filtrar o ruído e procurar as grandes ordens de negociação.
+Gráfico inferior direito: Mostra o gráfico de preços de 1 minuto na parte superior e o delta cumulativo de 1 minuto
+gráfico na parte inferior.
+Este espaço de trabalho me permite ver todas as coisas importantes que estão acontecendo no mercado.
+Eu posso ver o quadro geral com o gráfico de Volume de 30 Minutos e o Filtro de Negociações, bem como o
+detalhes mais granulares no gráfico 5 Minute Bid x Ask e no gráfico Cumulative Delta.
+44
+Fluxo de pedidos - configurações de negociação
+Nesta seção, mostrarei cinco das minhas configurações favoritas de negociação de fluxo de pedidos. Você pode
+troque-os como configurações independentes, o que significa que eles são fortes por conta própria. Lá
+não há necessidade de combiná-los com qualquer outra configuração, nem você precisa procurar por qualquer
+confirmação de negociação (você pode fazer isso, mas não é obrigatório). Vamos a isso então!
+Configuração de negociação nº 1: clusters de volume
+Esta configuração é baseada na negociação de áreas significativas de grande volume (Clusters de Volume), que
+ocorreu ou em umtendência ou em forterejeição de preços mais altos/mais baixos.
+Essas áreas de grande volume são lugares onde os grandes caras (instituições) e seus negócios
+algoritmos colocaram uma grande parte de seus pedidos.
+Vamos primeiro falar sobre a situação em que o Cluster de Volume ocorreu dentro de uma tendência.
+* Esta estratégia não usa Bid x Ask, apenas a configuração de Volume. Por isso, você pode negociar
+também em Forex (ainda assim, recomendo fazer sua análise em Futuros).
+Clusters de volume (dentro de uma TREND)
+Os passos exatos a seguir são:
+1. Configure seu software Order Flow para mostrar Volumes (não Bid x Ask). Isso vai dar um jeito
+mais fácil identificar zonas de grande volume. Desta forma, o Order Flow mostrará tons de
+cinza e as áreas de grande volume se destacarão mais.
+2. Encontre uma tendência e procure áreas em cinza escuro (grupos de volumes pesados) que se destacam.
+Essas áreas representam grandes volumes (atividade institucional).
+3. Você precisa ver o preço se afastar do Cluster de Volume, fazendo pelo menos um ou
+duas pegadas inteiras (velas) acima ou abaixo da área de volume pesado. eu gosto de usar
+o gráfico de pegada de 30 minutos para isso.
+4. Então você precisa esperar por um recuo. Quando o preço voltar a este pesado
+área de volume, você entra em sua negociação.
+45
+5. Sua entrada de negociação deve estar no início do Cluster de Volume ou no local
+onde os volumes eram os mais pesados   (dentro desse Cluster de Volume).
+6. Se a área de volume pesado foi formada em uma tendência de alta, então você vai Long. se ele fosse formado
+em uma tendência de baixa, você procuraria ir Short.
+LÓGICA POR TRÁS DESSA
+Deixe-me descrever a lógica por trás dessa configuração com a imagem acima. Primeiro, houve uma
+tendência de alta, e os compradores estavam empurrando o preço para cima. Então eles começaram a adicionar massivamente
+para suas posições Longas (em torno de 1,0880). Podemos ver este lugar bem com a Ordem
+Fluxo — esse é o Cluster de Volume. A partir deste lugar, o preço continuou a subir.
+Os compradores ainda dominavam o mercado e empurravam o preço para cima. Quando
+o preço voltou a este Cluster de Volume novamente, esses Compradores queriam defender seus
+46
+Posição longa, que eles inseriram no Cluster de Volume. Como resultado, os Compradores começaram
+comprando agressivamente novamente (com ordens de mercado) para empurrar o preço para longe desse ponto crítico
+nível.
+Outro aspecto que ajudou a elevar o preço do Cluster de Volume foram os Vendedores
+fechando suas negociações curtas. Quando o preço fez o pullback para o Volume Cluster,
+foram os Vendedores que o levaram até lá. Provavelmente, esses vendedores sabiam sobre o forte volume
+Cluster em torno de 1,0880. Eles sabiam que compradores fortes estavam aumentando seus Longs massivamente
+lá e que era um nível importante para eles. Então, em vez de arriscar uma luta com fortes
+Compradores, os Vendedores encerraram suas negociações curtas quando o preço atingiu o Cluster de Volume. Isso é
+importante entender que quando os Vendedores fecham suas negociações a descoberto, eles precisam fechar
+-los com uma ordem longa. Nesse caso, isso somado aos Longs dos Compradores agressivos que
+estavam defendendo o Volume Cluster.
+DOIS FATORES
+No final, dois fatores elevaram o preço do Cluster de Volume de 1,0880:
+Fator nº 1: Compradores defendendo sua posição comprada
+# 2 fator: Vendedores desistindo ou fechando sua posição curta
+Não podemos dizer qual desses fatores desempenhou um papel maior (porque tanto Compradores quanto
+Os vendedores usavam ordens de compra de mercado - as mesmas ordens). O importante é que ambos
+fatores estavam empurrando o preço da mesma forma - para cima.
+Esse tipo de lógica também é usado em minhas outras configurações de negociação de fluxo de pedidos. Não se aplica apenas
+para a configuração do Cluster de Volume.
+47
+EXEMPLOS: Clusters de Volume (dentro de uma TENDÊNCIA)
+Deixe-me seguir com alguns exemplos da configuração do Cluster de Volume:
+Exemplo #1: Cluster de Volume (dentro de uma tendência)
+Exemplo #2: Cluster de Volume (dentro de uma tendência)
+48
+Exemplo #3: Cluster de Volume (dentro de uma tendência)
+Exemplo #4: Cluster de Volume (dentro de uma tendência)
+49
+Cluster de Volume (dentro de uma REJEIÇÃO)
+Isso é muito semelhante à configuração de negociação anterior. A única diferença é que (no passo 2) você
+procure o Cluster de Volume significativo em uma forte rejeição de preços mais baixos ou mais altos (não em um
+tendência).
+Uma forte rejeição de preços mais altos é quando o preço sobe agressivamente e, em seguida,
+de repente se transforma e entra em uma rápida liquidação (= preços mais altos foram rejeitados). Uma rejeição de menor
+os preços são os mesmos, apenas invertidos.
+A imagem abaixo mostra uma forte rejeição de preços mais altos:
+Aqui está o guia completo passo a passo:
+1. Configure seu software Order Flow para mostrar Volumes (não Bid x Ask). Isso vai dar um jeito
+mais fácil identificar zonas de grande volume. Dessa forma, o Order Flow será exibido em tons
+de cinza e as áreas de grande volume se destacarão mais.
+2. Encontre uma forte rejeição de preços mais altos ou mais baixos e procure áreas em cinza escuro (volume
+Clusters) que se destacam. Aqueles apresentam grandes volumes (atividade institucional).
+3. Você precisa ver o preço se afastar do Cluster de Volume fazendo pelo menos um ou
+duas pegadas inteiras (velas) acima ou abaixo desta área. Eu gosto de usar o 30 Minute
+gráfico de pegada para isso.
+4. Então você precisa esperar por um recuo. Quando o preço retornar ao Volume
+Cluster, você insere seu comércio.
+50
+Traduzido do Inglês para o Português - www.onlinedoctranslator.com
+5. Se o Cluster de Volume foi formado em uma rejeição de preços mais baixos, você procura ir Long (em
+direção da rejeição). Se houve uma rejeição de preços mais altos, você procura
+fazer uma negociação curta.
+A lógica por trás dessa configuração é a mesma dos Clusters de Volume em uma tendência mencionada
+mais cedo. Nesse caso, os Compradores fortes inseriram grande parte de sua posição no Cluster de Volume
+criado durante a rejeição inicial. Como o preço mais tarde testou novamente esta área, esses Compradores foram
+defendendo seus Longs e Sellers abandonaram seus Shorts.
+51
+EXEMPLOS: Clusters de Volume (dentro de uma REJEIÇÃO)
+Exemplo #1: Cluster de Volume (dentro de uma rejeição)
+Exemplo nº 2: Cluster de Volume (dentro de uma rejeição)
+52
+Exemplo nº 3: Cluster de Volume (dentro de uma rejeição)
+Exemplo #4: Cluster de Volume (dentro de uma rejeição)
+53
+Configuração de negociação nº 2: vários nós
+Esta configuração foi projetada para rastrear a atividade de negociação institucional usando os nós de alto volume
+(HVN). O HVN mostra onde os volumes mais pesados   foram negociados dentro de uma pegada por
+criando um contorno preto ao redor dessa célula.
+Esta configuração se concentra em encontrar dois footprints consecutivos que tenham seus HVNs ao mesmo
+nível de preço - isso é o que eu chamo de "Múltiplo Nó". Isso nos diz que em ambas as pegadas
+o nível de preços mais importante era o mesmo. Portanto, podemos supor que este nível é
+importante.
+Nesta configuração, o número mínimo de footprints com HVNs próximos uns dos outros é dois. Se lá
+são mais, então o nível é ainda mais forte.
+Eu procuro os nós múltiplos nestas áreas significativas:
+•
+Dentro de uma tendência
+•
+Antes de uma tendência
+•
+Em uma forte rejeição de preços mais altos/mais baixos
+Esta configuração de negociação não usa Bid x Ask, então você pode aplicá-la para detectar Forex também (eu ainda
+recomendo Futuros embora).
+As etapas concretas para negociar a configuração de vários nós são:
+1. Defina seu Fluxo de Pedidos para que ele mostre Volumes (esta é apenas minha preferência. Você também pode usar
+configuração de lance x pedir). Meu período de tempo preferido é o gráfico de 30 minutos.
+54
+2. Identifique um local onde existam mais HVNs próximos uns dos outros (= Multiple Node). este
+lugar precisa se formar antes do início da tendência, dentro de uma tendência ou em um forte
+rejeição de preços mais altos/mais baixos.
+3. Deve haver pelo menos duas pegadas inteiras formadas APÓS o Nó Múltiplo ter sido
+formado. Essas pegadas precisam estar completamente acima ou abaixo do Multiple Node.
+4. Aguarde um pullback para o Multiple Node.
+5. Insira uma negociação. Se o preço atingir o Nó Múltiplo de cima, vá Long. Se o preço
+atinge o Multiple Node de baixo, então vá Short. Negocie apenas o primeiro toque (primeiro teste).
+55
+EXEMPLOS: Vários nós
+Exemplo nº 1: vários nós (em uma tendência)
+Exemplo nº 2: vários nós (em uma tendência)
+56
+Exemplo nº 3: vários nós (antes de uma tendência)
+Exemplo nº 4: vários nós (antes de uma tendência)
+57
+Exemplo #5: Múltiplos nós (em uma forte rejeição de preços mais altos/mais baixos)
+Exemplo #6: Vários nós (em uma forte rejeição de preços mais altos/mais baixos)
+58
+Configuração de negociação nº 3: Filtro de negociações
+A configuração do Filtro de Negociações é um recurso exclusivo do meu software Order Flow. Ele permite que você filtre
+eliminar o ruído do mercado e exibir apenas as maiores ordens de negociação (os GRANDES). Este simples
+estratégia é baseada em seguir essas grandes ordens.
+Você pode definir o Filtro de Negociações nas configurações do indicador para mostrar apenas negociações maiores que X lotes.
+Na imagem abaixo, coloquei o filtro para 25, o que significa que ele só mostrará negociações com mais
+de 25 lotes executados com UMA ordem (como mencionei anteriormente, não pegará o Iceberg
+pedidos).
+Atualmente, uso essa configuração com futuros de moeda (principalmente futuros de EUR – 6E):
+Cada instrumento de negociação tem suas próprias especificidades e volumes diferentes. Os ternos de configuração de 25 lotes
+moeda Futuros, mas não funciona, por exemplo, no ES (S&P 500 futuros). Há o
+número precisa ser significativamente maior - cerca de 300 ou mais. Além disso, grandes volumes são
+negociado apenas na sessão dos EUA, então você não receberá nenhum sinal durante a sessão da UE ou da Ásia.
+Você precisa ajustar esse número ao instrumento que está negociando e, em alguns casos, o tempo
+do dia você está negociando também. Uma regra prática aqui é configurá-lo para um número que lhe dê
+cerca de 5 a 10 sinais de negociação por dia.
+Vamos agora falar sobre a configuração para que tudo isso fique mais claro.
+59
+A configuração é muito semelhante à Configuração nº 1: Clusters de Volume. Aqui estão os passos:
+1. Defina seu fluxo de pedidos para mostrar Bid x Ask. Em seguida, ative o Filtro de Negociações no Indicador
+configurações e definir o tamanho mínimo de negociação (para futuros de EUR, eu uso 25 lotes).
+2. Procure os valores destacados (vermelho/verde) no Filtro de Negociações — valores que não sejam 0.
+Essas são grandes ordens de negociação que funcionam como fortes zonas de Suporte e Resistência.
+3. Você precisa ver o preço se afastar dessa área primeiro, fazendo pelo menos um ou
+duas pegadas inteiras (velas) acima ou abaixo desta área. Eu gosto de usar o 30 Minute
+pegada para isso.
+4. Então você precisa esperar por um recuo. Quando o preço retornar a essa grande área de pedidos,
+você entra no seu comércio.
+5. Se o preço atingir esta área por cima, você insere Long. Se fizer um recuo de
+abaixo, então você vai Short. Verde não significa que você vai Longo e vermelho não significa
+você vai Curto!
+6. Negocie apenas o primeiro acerto (primeiro teste). Não tente negociar um nível de negociação a mais de
+uma vez, como a probabilidade de um 2ndreação bem sucedida ao mesmo nível é menor.
+Você pode trocar essa configuração como uma configuração autônoma ou pode decidir trocá-la depois de ver o
+O ponto de entrada é confirmado por qualquer uma das configurações de “confirmação de negociação” ensinadas neste livro.
+* BTW – Se você decidir usar meu software Order Flow, você também receberá minhas negociações
+espaços de trabalho. Dessa forma, você não precisará definir o Filtro de Negociações sozinho.
+60
+EXEMPLOS: Filtro de Negociações
+Exemplo #1: Filtro de Negociações
+Exemplo #2: Filtro de Negociações
+61
+Exemplo #3: Filtro de Negociações
+Exemplo #4: Filtro de Negociações
+62
+Exemplo #5: Filtro de Negociações
+Exemplo #6: Filtro de Negociações
+63
+Configuração de negociação nº 4: desequilíbrios empilhados
+Um desequilíbrio significa que um lado do mercado é muito mais forte que o outro. Ou o
+Os compradores são muito mais fortes do que os vendedores ou os vendedores são muito mais fortes do que os compradores.
+Essa “força” é medida comparando o Bid e Ask. A configuração padrão do meu software
+é que se o Bid for 300% ou mais que o Ask, ele é marcado (na cor azul) como Selling Desbalance. Se
+o Ask for 300% ou mais que o Bid, é um Desequilíbrio de Compra (também em azul).
+Os Desequilíbrios de Venda geralmente ocorrem em uma tendência de baixa e os Desequilíbrios de Compra geralmente aparecem em um
+tendência de alta.
+Ocorrem Desequilíbrios de Venda no Bid; Os desequilíbrios de compra ocorrem no Ask.
+Você tem a opção de ligar/desligar os desequilíbrios, bem como alterar a porcentagem de acionamento
+nas configurações do meu software Order Flow.
+64
+Se houver vários desequilíbrios empilhados uns sobre os outros, isso representa um forte
+Zona de suporte/resistência. Indica que Compradores ou Vendedores estavam realmente ativos e
+forte neste lugar. Também implica que quando o preço voltar a esta área novamente, é
+provável que esses Fortes Compradores/Vendedores se tornem ativos novamente. Podemos esperar que haverá
+ser uma reação.
+A maneira de negociar isso é muito semelhante às configurações anteriores:
+1. Defina seu fluxo de pedidos para mostrar Bid x Ask. Certifique-se de ter os Desequilíbrios ativados
+“ligado” nas configurações do Indicador.
+2. Se houver mais de três Desequilíbrios de Compra ou Venda empilhados uns sobre os outros
+(configuração padrão, que você pode alterar), então representa um desequilíbrio empilhado e
+esta zona será automaticamente realçada. Uma zona de suporte criada pelo Stacked Buying
+Os desequilíbrios são destacados em verde. Uma zona de resistência criada pela venda empilhada
+Os desequilíbrios são destacados em vermelho.
+3. Você precisa ver o preço se afastar dessas áreas destacadas primeiro, fazendo pelo menos
+menos uma ou duas pegadas inteiras (velas) acima ou abaixo dela. Eu gosto de usar 30
+Gráfico de pegada por minuto para isso.
+65
+4. Então você precisa esperar por um recuo. Quando o preço retornar a este Stacked
+Zona de desequilíbrio, então você entra no seu comércio.
+5. Se o preço atingir esta zona de cima, você insere Long. Se fizer um recuo de
+abaixo, então você vai Short. Uma área destacada em vermelho = Resistência. Uma área destacada
+em verde = Suporte.
+6. Negocie apenas o primeiro acerto (primeiro teste). Não tente negociar um nível de negociação a mais de
+uma vez, pois a probabilidade de uma segunda reação bem-sucedida no mesmo nível é muito menor.
+7. É melhor procurar desequilíbrios empilhados dentro de uma tendência ou antes do início de uma tendência.
+Além disso, não precisa ser uma tendência forte; um forte movimento de preço unidirecional
+vai fazer.
+66
+EXEMPLOS: Desequilíbrios empilhados
+Exemplo nº 1: Desequilíbrios empilhados
+Exemplo #2: Desequilíbrios empilhados
+67
+Exemplo #3: Desequilíbrios empilhados
+Exemplo #4: Desequilíbrios empilhados
+68
+Exemplo nº 5: Desequilíbrios empilhados
+Exemplo #6: Desequilíbrios empilhados
+69
+Configuração de negociação nº 5: negócios inacabados
+Unfinished Business representa uma imperfeição do mercado. Mostra que quando o preço mudou
+sua direção, o alto ou baixo que ele criou não se formou adequadamente.
+Existe um processo de Leilão quando uma nova alta/baixa é formada, e esse processo precisa terminar em
+uma certa maneira. Uma alta devidamente formada precisa ter 0 contratos negociados no Bid e uma alta
+Low formado precisa ter 0 contratos negociados no Ask.
+Quando o mercado passa de uma nova baixa ou alta sem que isso aconteça (Bid E Ask são ambos
+mais de 0), é chamado de Negócio Inacabado (ou Leilão Reprovado).
+Meu software torna isso fácil de identificar desenhando uma linha pontilhada verde ou vermelha lá:
+Agora vou mostrar algumas dicas de como você pode usar o Unfinished Business. eu não tenho
+uma configuração de negociação baseada exclusivamente na negociação de Negócios Inacabados; em vez disso, eu o uso principalmente para
+apoiar outras configurações de comércio.
+A principal coisa a lembrar sobre Negócios Inacabados é que ele funciona como um ímã. O
+o preço é atraído para ele e, se chegar perto, provavelmente passará por ele.
+70
+Então, se Unfinished Business funciona como um imã, como usamos essa informação? tem
+várias formas:
+•
+Obter lucros
+•
+Parar a perda de
+•
+Confirmação
+•
+Aviso contra negociações ruins
+Obter lucros
+Se você estiver em uma negociação lucrativa e estiver pensando em obter seu lucro, verifique se
+o preço está se movendo para negócios inacabados. Se for, então você pode permanecer em seu
+posição um pouco mais até que o preço teste o Negócio Inacabado - porque deve
+funcionar como um ímã. Isso pode ajudá-lo a esticar seu Take Profit em alguns pips. Tome cuidado,
+no entanto, como não há garantia de que o mercado testará os Negócios Inacabados se estiver muito longe
+um jeito. Esta técnica para estender o seu take profit funciona melhor se o preço já estiver próximo de
+o Negócio Inacabado.
+Eu estava usando esse método em um vídeo de negociação ao vivo, que você pode encontrar na página da Web que fiz para
+tu (https://www.trader-dale.com/of-book/ )
+71
+Este vídeo em particular é chamado “LIVE: Trading JPY Futures - Trailing Position and Delta
+Divergência."
+Parar a perda de
+Quando você estiver decidindo onde colocar seu Stop Loss, tenha em mente que Negócios Inacabados
+funciona como um ímã. Se você colocar seu SL de uma forma que o Negócio Inacabado esteja por trás dele,
+então, se o preço chegar perto do seu SL, ele provavelmente passará por ele - para testar o Inacabado
+O negócio.
+Não estou dizendo que sempre sigo essas regras em relação aos Negócios Inacabados, pois isso não é
+minha principal estratégia de negociação. Eu uso Unfinished Business principalmente para ler os gráficos, sentir o que é
+acontecendo, e fazer a melhor imagem do que eu espero que ocorra. Nenhum comércio é perfeito, e há
+sempre será algo que você não vai gostar. Mas você precisa pesar os prós e contras e decidir
+no final, se o comércio vale a pena correr o risco.
+Confirmação
+Tendo em conta que Unfinished Business funciona como um íman, também pode utilizá-lo para confirmar uma
+tendência. Imagine que você está em uma posição longa e o preço sobe, mas depois inverte e
+72
+começa a ir contra você. Unfinished Business pode ajudá-lo a identificar se isso é mais
+provavelmente apenas um recuo ou se isso for uma mudança de tendência. Se você vir Negócios inacabados na parte superior
+da reversão, então o preço provavelmente girou temporariamente. Provavelmente continuará em alta
+novamente para testar o Negócio Inacabado (ímã).
+Também usei essa abordagem no vídeo da sessão de negociação ao vivo chamado “LIVE: Trading JPY Futures -
+Posição de fuga e divergência delta.” (https://www.trader-dale.com/of-book/ )
+Aviso contra entrar em um comércio ruim
+O Negócio Inacabado também pode avisá-lo contra entrar em uma negociação ruim. Novamente, a lógica é
+que Unfinished Business funciona como um ímã e, se o preço chegar perto, provavelmente
+teste-o.
+Simplificando, você não deseja entrar em uma negociação longa quando houver o negócio inacabado abaixo
+e você não deseja entrar em uma negociação a descoberto quando há um negócio inacabado acima do seu
+entrada.
+Por quê? Porque Unfinished Business funciona como um imã, e ao entrar em tal negociação você
+arriscaria o preço disparar além de sua entrada comercial para testar o Negócio Inacabado.
+73
+Abaixo estão mais alguns exemplos de Negócios Inacabados. Observe como o preço tem o
+tendência de atingir essas áreas e corrigir a imperfeição do mercado que Unfinished Business
+representa.
+74
+EXEMPLOS: Negócios inacabados
+Exemplo nº 1: negócios inacabados
+Exemplo nº 2: negócios inacabados
+75
+Exemplo nº 3: negócios inacabados
+Exemplo #4: Negócios Inacabados
+76
+Exemplo nº 5: negócios inacabados
+Exemplo #6: Negócios Inacabados
+77
+Exemplo #7: Negócios Inacabados
+Embora eu tenha passado bastante espaço falando sobre vários usos de Unfinished Business, eu
+ainda aconselharia você a se concentrar nas outras configurações primeiro. Esses são independentes e comprovados
+configurações de negociação. Unfinished Business é algo extra – um bônus. É uma abordagem que só
+ajuda você a ler o mercado e ajuda na sua tomada de decisão. Sua negociação deve ser baseada
+em outras estratégias, e Negócios Inacabados devem ser usados   como complemento.
+78
+Fluxo de pedidos - confirmações
+As configurações de confirmação não são configurações de negociação padrão. Você não deve basear sua negociação
+estratégia apenas sobre eles. Sua força está em dar uma dica quando o mercado está começando a
+reagir a uma zona de Suporte/Resistência que você encontrou usando uma de suas principais configurações de negociação. que
+seria uma configuração baseada no Perfil de Volume ou uma das configurações que mostrei no anterior
+capítulo.
+É assim que funciona:
+Primeiro, percorra o gráfico e identifique as zonas de Suporte e Resistência. Você consegue fazer isso
+com perfil de volume, configurações principais de fluxo de pedidos ou identificar zonas S/R de outra maneira
+familiar com.
+Depois disso, marque essas zonas S/R em seu gráfico. Então espere até que o preço chegue lá. Quando
+sim, mude para Order Flow e aguarde uma confirmação.
+É importante notar que Suporte e Resistência são ZONAS, NÃO níveis EXATOS. Quando o
+preço atinge essa zona, você deseja ver uma confirmação lá, em algum lugar dentro dessa zona.
+Tal confirmação lhe diz que os grandes caras (instituições) estão começando a reagir lá.
+Há quatro confirmações que gosto de usar. Estes podem dar-lhe o empurrão final para entrar no seu
+troca.
+Também gosto de usar essas confirmações quando não tenho certeza se devo ou não fazer uma negociação. este
+pode ser, por exemplo, porque o preço se move muito rápido e agressivamente contra minha negociação
+ou o nível de negociação não está realmente claro (não está claro onde exatamente colocá-lo). eu também uso
+confirmações quando meu nível de negociação não é particularmente forte e não tenho certeza se devo
+trocá-lo ou não.
+Em todas essas situações, a confirmação do fluxo de pedidos pode ajudá-lo a decidir se deve aceitar a negociação
+ou pule-o.
+Há quatro confirmações que procuro quando o preço atinge um Suporte significativo ou
+Zona de resistência. Procuro: Ordens de Grande Limite, Absorção, um sinal de Compradores/Vendedores Agressivos,
+e confirmação no Delta Cumulativo.
+79
+Configuração de confirmação nº 1: pedidos de grande limite
+Quando o preço atinge uma zona de suporte/resistência forte, você precisa ver um sinal de reação
+primeiro. Este sinal pode ser uma GRANDE instituição entrando no mercado.
+Você quer ver alguém grande que está esperando na zona S/R (como você)
+para saltar no comércio.
+Traders passivos que esperam que o preço chegue até eles usam ordens Limit. Eles não perseguem o
+mercado com ordens de mercado agressivas. Uma ordem Limit é mais adequada porque ela é preenchida
+pelo preço que eles querem.
+A Estratégia de Confirmação de Limite é bastante simples. Primeiro, você identifica uma zona S/R significativa (por
+exemplo, com Perfil de Volume). Então você espera e procura alguém grande para entrar em um comércio
+lá.
+•
+Para obter uma zona de resistência confirmada, você precisa ver uma ordem de venda limitada aparecer.
+•
+Para obter uma zona de suporte confirmada, você precisa ver um pedido de compra limitada aparecer.
+Importante:um Limit Sell é exibido no Ask e um Limit Buy é exibido no Bid.
+80
+Etapas para limitar a configuração da confirmação de pedidos:
+1. Identifique uma zona de suporte/resistência forte usando sua estratégia principal (isso pode ser
+Perfil de Volume, Fluxo de Pedidos, Ação de Preço, etc.).
+2. Quando o preço chegar a essa zona, abra seu fluxo de pedidos e aguarde um grande pedido de limite
+(volumes excepcionalmente grandes) apareçam. Para uma confirmação de negociação curta, você deseja ver
+um grande número no Ask. Para uma confirmação de negociação longa, ela precisa aparecer no
+Oferta.
+3. Prefiro procurar essas confirmações em um gráfico de fluxo de lance de 5 minutos x pedido de compra.
+4. Um fato importante a ser lembrado é que o volume excepcionalmente grande é diferente para cada
+instrumento de negociação e cada sessão de negociação! É por isso que é essencial começar a negociar
+com apenas um instrumento de negociação. Depois de dominá-lo, só então você deve
+procure adicionar outro.
+5. Insira sua negociação assim que identificar a grande ordem Limite. Às vezes não
+aparecem todos de uma vez, e pode levar alguns minutos até que todo o pedido seja feito.
+Abaixo está um gráfico EUR Futuros, 5 Minutos mostrando uma confirmação de negociação Longa. Se isso ocorreu em
+uma zona de suporte, seria uma confirmação para entrar em uma negociação longa imediatamente.
+81
+Abaixo está um gráfico EUR Futuros, 5 Minutos mostrando uma confirmação de negociação curta. Se isso ocorreu
+em uma zona de Resistência, seria uma confirmação para entrar imediatamente em uma negociação Short.
+Mais exemplos de confirmação de ordem de limite estão abaixo. Para reiterar a ênfase, o
+a confirmação deve aparecer em torno de uma zona de Suporte/Resistência, NÃO apenas em qualquer lugar! eu vou mostrar
+como identificar zonas S/R usando o Perfil de Volume mais adiante neste livro.
+82
+EXEMPLOS: Ordens de Grande Limite
+Exemplo #1: Ordens de Grande Limite
+Exemplo #2: Ordens de Grande Limite
+83
+Exemplo #3: Ordens de Grande Limite
+Exemplo #4: Ordens de Grande Limite
+84
+Exemplo #5: Ordens de Grande Limite
+Exemplo #6: Ordens de Grande Limite
+85
+Configuração de confirmação nº 2: absorção
+Essa configuração de confirmação é semelhante à configuração de ordem limitada, apenas um pouco mais simples.
+Nesse caso, a confirmação que você deseja ver em uma zona de Suporte/Resistência é Compradores ou Vendedores
+que absorvem todo o impulso do mercado.
+Imagine, por exemplo, que os Sellers estão empurrando o preço para baixo usando o Market agressivo
+Vender encomendas. Mas então aparecem compradores fortes, e eles absorvem toda a pressão de venda - toda a
+impulso de venda. Eles compram tudo o que os Vendedores estão vendendo. O preço não baixa
+mais, e volumes pesados   começam a aparecer. Esses volumes pesados   aparecem no BID
+(vendedores agressivos) e ASK (compradores agressivos).
+Então, quando você vê grandes volumes negociados no Bid e Ask (ambos!) em torno de alguma zona S/R,
+então é mais provável que a Absorção esteja ocorrendo. O que está acontecendo lá é que o Selling
+ou A pressão de compra (momentum) está sendo absorvida, tornando provável uma reversão de preço. Esse é o
+confirmação que você quer ver!
+Também é difícil fornecer uma definição exata do termo “volumes excepcionalmente grandes”, pois são
+diferente para cada instrumento de negociação e sessão de negociação. Dito isso, uma técnica simples
+que você pode usar é observar as pegadas recentes do Fluxo de Pedidos e determinar um volume médio de células.
+Um volume “extraordinariamente grande” ou “enorme” seria um volume muito acima dessa média.
+86
+Uma coisa importante a ter em mente é que esse grande volume não aparece de uma só vez. Pode
+demore um pouco antes que você possa dizer com segurança que os volumes que você vê pulando são extraordinariamente grandes
+comparado com a média.
+Etapas da configuração de absorção:
+1. Identifique uma zona de Suporte/Resistência forte usando sua estratégia principal (isso pode ser
+Estratégias de perfil de volume, estratégia de ação de preço, etc.).
+2. Quando o preço se aproximar dessa zona S/R, abra seu gráfico de fluxo de pedidos e aguarde
+volumes extraordinariamente pesados   para aparecer em Bid e Ask (ambos!). A absorção precisa
+aparecem ao redor da zona S/R. Se isso acontecer, a zona S/R é confirmada.
+3. Insira sua negociação assim que identificar a Absorção. Pode demorar alguns minutos
+até que todas as ordens em Bid e Ask sejam colocadas antes que você possa dizer com segurança que o mercado
+está absorvendo a pressão de compra/venda.
+Prefiro procurar a Absorção no gráfico de 5 minutos ou no gráfico de 30 minutos.
+87
+EXEMPLOS: Absorção
+Exemplo #1: Absorção
+Exemplo #2: Absorção
+88
+Exemplo #3: Absorção
+Exemplo #4: Absorção
+89
+Exemplo #5: Absorção
+Exemplo #6: Absorção
+90
+Configuração de confirmação nº 3: pedidos agressivos e delta
+Uma confirmação muito boa é quando você vê participantes agressivos do mercado se juntando à festa
+em torno de uma forte zona de Suporte/Resistência.
+Por exemplo, imagine o preço subindo, entrando em uma zona de resistência e, em seguida,
+Vendedores agressivos começam a aparecer. Esta é uma indicação típica de que o preço provavelmente mudará
+para baixo.
+Se o preço entrar em uma zona de resistência e você vir grandes volumes começando a aparecer no Bid, então
+é uma confirmação de que vendedores agressivos estão entrando.
+Se o preço entrar em uma zona de suporte e você vir grandes volumes começando a aparecer no Ask, então
+é a confirmação de que compradores agressivos estão entrando.
+Compradores agressivos aparecem no Ask e vendedores agressivos no Bid.
+Se parece com isso:
+Esses compradores/vendedores agressivos revelam a você que veem o Suporte/Resistência, bem como
+você faz e que eles querem negociá-lo. Eles não querem perder esta oportunidade de negociação. Dentro
+para não perdê-la, eles precisam entrar em sua negociação com uma ordem de mercado. Com uma ordem de mercado
+eles podem ter 100% de certeza de que sua ordem de negociação será preenchida.
+91
+Você pode procurar compradores ou vendedores agressivos lendo células individuais dentro de cada footprint
+(para isso, prefiro pegadas de 5 minutos). Outra maneira de obter uma imagem rápida do que está acontecendo
+na pegada é o Delta.
+Delta
+Delta mostra uma soma de Bid e Ask para cada footprint.
+Se o Delta abaixo da pegada for negativo, mais volumes foram negociados no Bid. este
+significa que os vendedores agressivos dominaram naquela determinada pegada. O contrário vale para um
+Delta positivo. Um Delta positivo nos diz que houve mais volumes negociados no Ask e
+que os compradores agressivos dominaram essa pegada.
+Delta mostra abaixo de cada pegada com meu indicador de fluxo de pedidos como um vermelho negativo
+número ou como um número verde positivo.
+92
+Etapas para pedidos agressivos + configuração delta:
+1. Identifique uma zona forte de Suporte/Resistência usando sua estratégia principal (isso pode ser um
+Estratégia de Perfil de Volume, Price Action, etc.).
+2. Quando o preço se aproximar dessa zona S/R, abra seu gráfico de fluxo de pedidos (com Bid x Ask
+conteúdo da célula e prazo de 5 minutos) e procure por ordens agressivas.
+Se o preço entrou em uma zona de resistência, você deseja ver ordens de venda agressivas (maneira
+volumes maiores no Bid do que no Ask). Se o preço chegou ao Suporte, você quer ver
+ordens de compra agressivas (volumes muito maiores no Ask em comparação com o Bid).
+Se o Bid for maior que o Ask ou o contrário, ele também será exibido no Delta. Isto
+significa que compradores ou vendedores agressivos começaram a entrar.
+Para uma confirmação de negociação curta, você deseja ver um Delta negativo. Para um longo comércio
+confirmação, você deseja ver um Delta positivo.
+3. Quando você reconhece que compradores ou vendedores agressivos começaram a entrar e
+confirmou sua zona de Suporte/Resistência, você pode entrar imediatamente em sua negociação.
+93
+BÔNUS: Confirmação nº 1 ou nº 2 combinada com a confirmação nº 3
+O melhor cenário que você pode pedir é quando há uma combinação de duas confirmações. O
+a primeira confirmação que você verá é a confirmação nº 1 (pedido limitado) ou a confirmação nº 2
+(Absorção). A confirmação que vem depois é a que acabei de mostrar a você - a
+Confirmação de “pedidos agressivos”.
+Isso basicamente significa que algum grande participante passivo do mercado estava esperando o
+Suporte/Resistência a ser atingido. Então esse grandalhão pulou (Ordem Limite ou Absorção), o que
+causou um efeito de bola de neve e mais pessoas começaram a aderir, desta vez de forma mais agressiva (com
+Ordens de mercado), pois não queriam perder a oportunidade.
+Aqui está um exemplo:
+94
+EXEMPLOS: Ordens Agressivas e Delta
+Exemplo nº 1: pedidos agressivos e delta
+Exemplo nº 2: pedidos agressivos e delta
+95
+Exemplo nº 3: pedidos agressivos e delta
+Exemplo nº 4: pedidos agressivos e delta
+96
+Exemplo nº 5: pedidos agressivos e delta
+97
+Configuração de confirmação nº 4: Divergência Delta Cumulativa
+Antes de descrever esta estratégia, deixe-me primeiro dizer-lhe a distinção entre Delta e
+Delta Cumulativo.
+Delta = Pedir – Licitar.
+Simplificando, a Delta é a diferença entre Compradores e Vendedores em cada pegada.
+O Delta Cumulativo é uma soma de todos os Deltas desde o início do dia. Por exemplo, se o 1rua
+pegada tem Delta = 30, o 2ndpegada tem Delta = 100, e o 3rdpegada tem Delta = -
+50, então quando o 3rdpegada terminar de imprimir, o Delta Cumulativo será +80
+(30+100-50).
+Aqui está um exemplo:
+Como você pode ver na imagem acima, o software Order Flow calcula automaticamente o
+Delta cumulativo no painel de resumo abaixo do gráfico. Este é um recurso padrão incluído
+com a maioria dos softwares Order Flow.
+98
+No entanto, há uma maneira mais fácil de exibir o Delta Cumulativo. No meu software Order Flow,
+você pode imprimir o Delta Cumulativo em um gráfico de linhas de 1 minuto, e é assim que fica:
+Eu recomendo abrir um gráfico de preço simples (período de tempo de 1 minuto) no topo do Delta Cumulativo
+gráfico de linha. Desta forma, você pode facilmente comparar preço e movimento Delta Cumulativo, permitindo
+você detectar divergências entre os dois com muito mais facilidade. Se parece com isso:
+99
+Vamos agora falar sobre a estratégia que gosto de usar com o Delta Cumulativo!
+Descrição da estratégia
+Esta estratégia é uma estratégia de confirmação - eu a uso apenas em zonas fortes de Suporte/Resistência
+para confirmar minhas entradas comerciais. Eu não o uso como uma estratégia independente (mesmo sabendo
+pessoas que o usam com bastante sucesso dessa maneira).
+Uma vantagem significativa dessa estratégia é que ela é simples de interpretar e, portanto,
+muito fácil de usar. Sua simplicidade e confiabilidade é a razão pela qual é tão popular entre meus
+alunos.
+Etapas para a configuração da confirmação do delta cumulativo:
+1. Identifique uma zona de suporte/resistência forte usando sua estratégia principal (isso pode ser um
+Estratégia de Perfil de Volume, Price Action, etc.).
+2. Quando o preço se aproximar dessa zona S/R, abra seu gráfico de linhas Delta Cumulativo (é um
+indicador separado na plataforma NinjaTrader 8). Use-o junto com o gráfico de preço de 1 minuto.
+3. Aguarde uma divergência entre Price e Cum. Delta para aparecer e, em seguida, digite seu comércio.
+Para uma confirmação de negociação curta, você deseja ver o preço subindo enquanto Cumulative
+Delta está descendo. Isso lhe diz que, mesmo que o preço esteja subindo, há mais
+atividade no Bid (possivelmente Vendedores) e que o preço deve cair eventualmente—
+para corresponder com a queda do Delta Cumulativo.
+100
+Traduzido do Inglês para o Português - www.onlinedoctranslator.com
+Para uma confirmação de negociação longa, você deseja ver o preço caindo enquanto
+O Delta Cumulativo está subindo. Isso lhe diz que, mesmo que o preço esteja caindo, há
+é mais atividade no Ask (possivelmente Compradores) e que o preço deve subir eventualmente—
+para corresponder com o Delta Cumulativo crescente.
+Aqui estão mais alguns exemplos de divergência de preço e delta cumulativo. Se algo como
+isso aparece em torno de uma zona S/R, é uma confirmação para entrar em sua negociação.
+101
+EXEMPLOS: Divergência Delta Cumulativa
+Exemplo #1: Divergência Delta Cumulativa
+Exemplo #2: Divergência Delta Cumulativa
+102
+Exemplo #3: Divergência Delta Cumulativa
+Exemplo #4: Divergência Delta Cumulativa
+103
+Obtenha lucro com o fluxo de pedidos
+Neste capítulo, falarei sobre como usar o Order Flow para determinar quando e onde
+saia do seu comércio vencedor. O Order Flow é uma ferramenta muito útil, pois permite identificar um bom
+Take Profit, ajuda você a maximizar seu ganho e auxilia no rastreamento de sua posição. Também pode avisar
+você com antecedência se houver um risco iminente de que o mercado possa se voltar contra você.
+Lucro baseado em volume
+Deixe-me começar apontando a mensagem mais importante que você deve se lembrar deste
+capítulo:Obtenha seu lucro em uma área de grande volume.
+A razão para isso é que as áreas de grande volume geralmente funcionam como zonas de Suporte e Resistência.
+Sempre que o preço atinge uma zona de Suporte ou Resistência, existe o risco de que ele reaja
+e vire na direção oposta. Esta é a razão pela qual você deve ter seu lucro antes
+surge tal risco.
+Dica nº 1: É mais seguro obter seu lucro um pouco mais cedo - um pouco antes do grande volume
+área. Isso reduz o risco de que o mercado se volte contra você no último momento, causando
+você perder o seu Take Profit. Isso porque, na minha experiência, o preço às vezes reage
+pouco antes de realmente atingir a área de volume pesado.
+Dica nº 2: Se a área de volume pesado mais próxima estiver muito próxima de sua entrada comercial e o risco não
+valer a pena (relação risco/recompensa muito pequena), então você tem duas opções. A primeira opção não é
+para tomar o comércio. A segunda opção é mais ousada - você aceita a negociação, mas não a abandona quando
+atinge a área de volume pesado mais próxima. Em vez disso, você a fecha pouco antes de atingir a próxima.
+Eu uso pegadas de 30 minutos para determinar quais zonas de volume pesado devo usar para fechar meu
+posição. Esse período de tempo mais alto me permite ver a imagem maior, o que ajuda a identificar
+zonas de volume pesado mais fácil.
+Como você não precisa de dados Bid x Ask, você pode usar esta estratégia de colocação Take Profit para Forex
+negociação também.
+104
+Aqui está um exemplo de como determinar um Take Profit para uma negociação curta:
+Na imagem acima, você pode ver que o Take Profit baseado em volume ideal seria em 1,0800.
+Este é o lugar onde grandes volumes foram negociados antes; portanto, esta área poderia funcionar como um Suporte.
+Quando você está em uma negociação curta, você não quer correr o risco de que o preço reaja a esse suporte.
+A melhor coisa a fazer é tirar seu lucro um pouco antes que o preço atinja esse nível. Como você
+pode ver, o preço reagiu a este Suporte e virou para cima. Se você não fechou seu Short
+comércio quando atingiu a área de grande volume, isso teria arruinado.
+105
+EXEMPLOS: Take Profit Baseado em Volume
+Exemplo nº 1: lucro baseado em volume
+Exemplo nº 2: lucro baseado em volume
+106
+Exemplo nº 3: lucro baseado em volume
+Exemplo #4: Take Profit Baseado em Volume
+107
+Exemplo nº 5: Take Profit Baseado em Volume
+Exemplo #6: Take Profit Baseado em Volume
+108
+Obter lucro - Trailing
+Para aqueles que gostam de trilhar seu Stop Loss, esta seção é para você. Ser ganancioso não costuma
+compensa na negociação, mas se você aprender esta técnica de fluxo de pedidos, isso o ajudará a reconhecer quando
+você pode se dar ao luxo de ser ganancioso.
+A principal ideia por trás de rastrear seu Stop Loss usando o Fluxo de Ordem é acompanhá-lo apenas quando você vê
+participantes agressivos do mercado ao seu lado.
+Então, para seguir sua posição Longa, você quer ver Compradores agressivos. Por que desistir de uma negociação longa quando
+Compradores agressivos estão empurrando o preço cada vez mais alto, certo?
+O mesmo, só que invertido, vale para uma posição curta: você pode seguir seu curto se houver
+Vendedores agressivos empurrando ativamente o preço para baixo.
+Como você pode dizer se um lado do mercado é muito mais agressivo que o outro? O mais fácil
+maneira é procurar por Desequilíbrios. Quando você está Long, você quer ver Desequilíbrios de Compra. Quando
+você é Short, você quer ver Desequilíbrios de Venda.
+Se o preço continuar a se mover rapidamente e criar um desequilíbrio no caminho, você poderá
+rastrear sua posição um pouco mais.
+Desequilíbrio = Sinal de Compradores/Vendedores agressivos.
+* Só para refrescar a memória: Se o Bid for 300% ou maior que o Ask, então é um Selling
+Desequilíbrio. Está marcado em azul e aparece no Bid. Se o Ask for 300% ou maior que o Bid,
+então é um Desequilíbrio de Compra. Isso também seria marcado em azul e aparece no Ask.
+109
+Eu gosto de rastrear meus negócios usando 5 Minute Bid x Ask footprints:
+Eu também uso esse método de rastreamento em um vídeo de negociação ao vivo, que você pode encontrar na página da Web que eu
+feito para você (https://www.trader-dale.com/of-book/ ).
+Este vídeo em particular é chamado “LIVE: Trading JPY Futures - Trailing Position and Delta
+Divergência."
+Trailing TP - Sinais de aviso
+Quando você deve parar de seguir sua posição? É melhor parar de seguir sua posição quando você
+ver um sinal de alerta que diz que o momento do mercado pode ter mudado. Qual é exatamente o
+sinal de aviso? É essencialmente um sinal de negociação que vai contra sua posição. Como um exemplo,
+imagine que você está em uma posição longa, mas uma das configurações do fluxo de pedidos diz que você deve ir agora
+Curto.
+Esses sinais são: Ordens Limitadas, Absorção, Ordens Agressivas contra você ou uma
+divergência entre Price e Delta. Soa familiar? Sim, essas são as configurações do fluxo de pedidos
+Eu te mostrei antes. Se você detectar qualquer uma dessas configurações indo contra sua posição, é alto
+110
+hora de sair do seu comércio. Isto é especialmente verdade se você vir algum deles aparecer em torno de um forte
+nível de Suporte/Resistência ou em uma zona de alto volume.
+111
+EXEMPLOS: Take Profit - Trailing
+Exemplo nº 1: obter lucro - à direita
+Exemplo nº 2: obter lucro - à direita
+112
+Exemplo nº 3: obter lucro - à direita
+Exemplo nº 4: obter lucro - à direita
+113
+Stop Loss com fluxo de pedidos
+Existem três métodos para determinar a localização do seu Stop Loss.
+1.SL Fixo:Esta é a maneira mais simples de colocar seu Stop Loss. É o mais simples porque
+seu SL é sempre o mesmo (por exemplo, 10 pips). Para todos os seus negócios, você apenas usa o
+mesmo SL. Uma vantagem disso é que você não precisa pensar em cada trade e seu
+SL separadamente. Uma desvantagem é que este método não se ajusta às mudanças de mercado.
+condições. Você pode alterar este SL Fixo de tempos em tempos quando as condições do mercado
+mudar drasticamente. Mas ainda assim, não é tão flexível e não reflete a atual
+condições de mercado, bem como as outras duas abordagens.
+2.Alto/baixo da área de Suporte/Resistência:Isso significa colocar seu SL no alto/baixo
+da área de resistência S/R que você está negociando. Eu explico melhor isso usando os exemplos abaixo.
+3.Área de baixo volume:Isso significa colocar seu SL em uma área de baixo volume, localizada
+atrás de uma área de grande volume. A razão por trás disso é que as áreas de grande volume trabalham
+como zonas de Suporte/Resistência. O preço não deve passar deles. Se for passado
+uma área de grande volume, então é um sinal de forte impulso do mercado e não há
+razão para permanecer em um comércio que iria contra esse momento. Se um volume pesado
+zona não consegue segurar o preço e passa para a área de baixo volume, é hora de
+saia do seu comércio. Para essa abordagem, uso o gráfico de 30 minutos com o conteúdo da célula: Volume.
+Não preciso ver Bid x Ask. Neste ponto, não é importante se os volumes
+foram colocados em Bid ou Ask. O que importa aqui é o volume total.
+Meu período de tempo preferido para todas essas três abordagens é o TF de 30 minutos.
+Qual das três abordagens escolher? Eu sugiro que você fique com o primeiro
+(SL Fixo) ou para cada negociação você escolhe um dos dois restantes - o segundo ou terceiro dependendo
+sobre a situação do mercado (pois haverá cenários em que você não poderá usar um dos
+eles).
+Você sempre deve ter uma ideia aproximada de quão amplo seu SL deve ser. Com cada um desses
+abordagens, sugiro usar seu SL em algum lugar (aproximadamente) dentro de 10 a 20% da média diária
+volatilidade do instrumento que você negocia. Você pode medir a volatilidade média pelo indicador ATR
+(um indicador gratuito está disponível em todas as plataformas de negociação).
+114
+Por exemplo, se a volatilidade média diária de EUR/USD for de 100 pips, então você quer que seu SL
+em algum lugar (aproximadamente) entre 10 e 20 pips. Eu não estou falando apenas sobre a primeira abordagem
+aqui (SL Fixo), mas também sobre os outros dois. O lugar que o segundo ou terceiro se aproxima
+pontos que você também deve estar em algum lugar aproximadamente dentro do intervalo de 10 a 20 pip. Se o seu SL
+O método aponta para um SL que estaria fora desse intervalo (muito apertado ou muito amplo),
+então é melhor pular a negociação ou usar um SL fixo em algum lugar dentro do intervalo de 10 a 20%.
+A razão para isso é que seria uma loucura ter um SL muito largo (isso diminuiria seu RRR
+significativamente) ou muito apertado (alto risco de SL ser atingido).
+O que você deve almejar é ter um SL em um lugar que faça sentido lógico e que também seja
+dentro de 10-20% do intervalo médio diário.
+115
+EXEMPLOS: Stop Loss com fluxo de pedidos
+Aqui estão mais alguns exemplos de colocação de SL (todos baseados na segunda e terceira abordagem)
+Exemplo nº 1: Colocação de SL
+Exemplo #2: Colocação de SL
+116
+Exemplo nº 3: Colocação de SL
+Exemplo #4: Colocação de SL
+117
+Exemplo nº 5: Colocação de SL
+Exemplo #6: Colocação de SL
+118
+Exemplo #7: Colocação de SL
+Exemplo #8: Colocação de SL
+119
+Como encontrar suportes e resistências com o 
+perfil de volume
+Introdução ao Perfil de Volume
+O Order Flow é uma ferramenta fantástica que funciona muito bem se você a usar em torno de um forte suporte e
+Zonas de resistência. Você pode usar as estratégias de confirmação do fluxo de pedidos para saber se o preço
+está realmente reagindo à zona S/R ou se é mais provável que a zona S/R falhe.
+Nesta seção, gostaria de mostrar a você como identificar suporte e resistência tão fortes
+zonas usando minha ferramenta favorita—Perfil de Volume.
+Volume Profile é minha ferramenta favorita para identificar zonas S/R fortes porque pode mostrar a você
+a imagem maior do que está acontecendo no gráfico. Isso complementa o Fluxo de Pedidos, que
+mostra mais detalhes granulares.
+Nos próximos capítulos, ensinarei o básico do Perfil de Volume e mostrarei minha
+configurações de perfil de volume favoritas. Essas são configurações que você pode usar para identificar zonas S/R fortes
+a partir do qual você pode negociar posteriormente usando as configurações de confirmação do fluxo de pedidos.
+DEFINIÇÃO DO PERFIL DE VOLUME:O Perfil de Volume é um indicador de negociação que mostra o Volume em
+Preço. Ajuda a identificar onde as grandes instituições financeiras colocam seu dinheiro e ajuda a
+revelar suas intenções.
+120
+Como é o perfil de volume?
+O Perfil de Volume pode ter muitas formas dependendo de como os volumes são distribuídos
+ao longo do dia. Ele é criado usando linhas horizontais (é um histograma). Quanto mais grosso o
+perfil é quanto mais volume foi negociado em determinado nível. Se um perfil for fino em alguns lugares,
+significa que não houve muito volume negociado lá.
+Aqui está um exemplo de como o Perfil de Volume pode se parecer:
+Como o perfil de volume é diferente do volume padrão
+Indicadores no MT4?
+O Perfil de Volume mostra o volume a preço. Indicadores de volume padrão do MT4 (ou qualquer outro
+software) mostram o volume durante um período de tempo específico.
+Isso é uma grande diferença!
+121
+O Perfil de Volume mostra quais níveis de preços são importantes para as grandes instituições comerciais.
+Portanto, ele aponta para fortes zonas de Suporte e Resistência.
+Os indicadores de volume padrão mostram apenas QUANDO houve grandes volumes negociados. Isso lhe diz
+nada sobre níveis de preços essenciais (zonas de suporte/resistência).
+Aqui está uma imagem que compara volume a preço (Perfil de Volume) e volume em um determinado
+período de tempo (indicador de volume padrão).
+O que o Perfil de Volume nos diz?
+Volume Profile nos diz como o volume foi distribuído em uma determinada faixa de preço. Isto é muito
+informação útil. Deixe-me demonstrar com um exemplo.
+122
+Você pode ver duas zonas de volume pesado na imagem abaixo e uma zona onde o Volume
+O perfil é fino.
+O que essa imagem em particular nos diz? Diz-nos que as grandes instituições financeiras foram
+interessados   em negociar nessas duas zonas de grande volume. Por outro lado, eles realmente não
+cuidado para negociar demais na zona intermediária, onde os volumes eram fracos.
+Esse cenário pode ser um sinal de que as grandes instituições foram:
+1. Construindo suas enormes posições de vendas na zona de grande volume (1,1230 –1,1240).
+2. Manipular o preço para entrar em uma liquidação (esse é o perfil fino).
+3. E, finalmente, deixando suas posições (ou adicionando a elas) na zona de volume pesado
+por volta de 1,1205-1,1215.
+123
+Diferentes formas de perfil de volume
+Há muitas formas que um histograma de perfil de volume pode imprimir e muitas histórias diferentes que ele pode
+contar. No entanto, as formas e as histórias por trás delas tendem a se repetir, e no
+No final, tudo se resume a algumas formas básicas que o Perfil de Volume pode assumir:
+Perfil em forma de D
+Corresponde à letra “D” e esta é a forma mais comum. Diz-nos que existe
+um equilíbrio temporário no mercado. Grandes instituições financeiras estão construindo seus negócios
+posições e eles estão se preparando para uma grande mudança.
+124
+Perfil em forma de P
+Corresponde à letra “P” e isso é um sinal de tendência de alta. Institucional agressivo
+os compradores estavam empurrando o preço para cima; então o preço encontrou o valor justo e uma rotação começou.
+Nessa rotação, grandes volumes foram negociados e o mercado se preparava para o próximo
+grande movimento. Os perfis em forma de P geralmente são vistos em uma tendência de alta ou no final de uma tendência de baixa.
+125
+Perfil em forma de b
+Corresponde à letra “b” e é exatamente o oposto do perfil em forma de P.
+perfis em forma de b são geralmente vistos em uma tendência de baixa ou no final de uma tendência de alta.
+126
+Perfil fino
+Corresponde à letra “I” (com pequenas saliências).
+Um perfil fino significa uma forte tendência. Não há muito tempo para construir posições de negociação
+em um movimento agressivo de preços. Apenas pequenos Clusters de Volume (uma espécie de “solavancos”) são criados
+neste tipo de perfil.
+Uma das minhas estratégias de negociação favoritas é baseada nesses Clusters de Volume!
+127
+O que torna o perfil de volume diferente de outras negociações
+Indicadores?
+Nenhum outro indicador (além do Fluxo de Pedidos, é claro) pode mostrar onde as grandes negociações
+instituições provavelmente estavam comprando/vendendo! Por quê? Porque 99% de todos os indicadores padrão são
+calculado apenas a partir de duas variáveis: Preço e Tempo. O Perfil de Volume é calculado usando três
+variáveis—Preço, Tempo e Volume.
+Em outras palavras, 99% dos indicadores de negociação padrão mostram apenas como o preço estava se movendo
+no passado. A única diferença entre esses milhares de indicadores é como eles visualizam
+isto. Não importa se é EMA, bandas de Bollinger, RSI, MACD ou qualquer outro indicador…
+Todos eles mostram apenas uma visualização diferente de um movimento de preços no passado (são
+atrasados   - eles visualizam algo que já aconteceu).
+SIM – eles são bastante inúteis, razão pela qual os comerciantes continuam pulando de um para o outro
+sem ter nenhum sucesso real.
+Por outro lado, Volume Profile aponta para zonas que foram e serão importantes para
+grandes instituições comerciais. Simplificando - Volume Profile pode mostrar o que vai acontecer no
+futuro!
+Por que se importar com volumes e o que são as grandes instituições
+Fazendo?
+Há uma razão direta pela qual precisamos saber o que as grandes instituições financeiras estão
+fazendo. A razão é que eles dominam, movimentam e manipulam os mercados. São eles que
+decidir onde o preço irá, não você ou eu. Somos muito pequenos.
+Dê uma olhada na imagem a seguir. Mostra os 10 maiores bancos e quanto volume eles
+ao controle. Juntos, são quase 65% do mercado. Apenas 10 bancos!
+São esses caras que possuem este jogo. Esses são os caras que precisamos rastrear e seguir. E como
+nós os seguimos? Usando o Perfil de Volume para rastrear seus volumes.
+128
+Perfil de Volume - Configurações de Negociação
+Neste capítulo, mostrarei minhas configurações de perfil de volume favoritas. Você pode usar esses
+configurações para identificar fortes zonas de Suporte e Resistência. Quando o preço atinge essas zonas
+em algum momento no futuro, você pode usar o Order Flow para ajudá-lo a negociar lá!
+O que você achará mais útil para isso serão as estratégias de confirmação de fluxo de pedidos.
+Isso ajudará você a saber se os grandes participantes do mercado estão ativos nessas zonas e se estão
+vai negociá-los. Se os grandes começarem a se juntar à festa em torno de um forte Perfil de Volume-
+baseada na zona S/R, então será um forte sinal de confirmação para você. Tal sinal indica
+que o S/R provavelmente funcionará!
+Essas configurações de perfil de volume podem ser usadas em qualquer período de tempo. No entanto, este livro concentra-se em
+negociação intradiária e, para isso, sugiro que você use essas configurações com prazo de 30 minutos. Vocês
+também pode ir para 15 minutos ou 1 hora, mas eu não aconselharia passar disso.
+129
+Configuração de perfil de volume nº 1: configuração de acúmulo de volume
+Esta é a minha configuração de negociação favorita. Baseia-se no fato de que as grandes instituições comerciais precisam primeiro
+para entrar em suas enormes posições de negociação antes de manipular o mercado em uma nova tendência. Elas
+entrar em suas posições enormes em uma rotação. Este é o único lugar onde eles podem acumular tais
+grande volume sem serem vistos e sem que suas intenções sejam reconhecidas.
+Você pode trocá-lo em três etapas:
+1. Procure uma rotação de preços/canal estreito que seja seguido por uma forte tendência de alta (ou um
+tendência de baixa). O que acontece em tal formação é que as grandes instituições são
+acumulando suas posições de negociação (na rotação) e então eles iniciam a tendência. UMA
+O cenário longo se parece com isso:
+2. Use o Perfil de volume na área de rotação para identificar onde estavam os volumes mais pesados.
+A área onde os volumes mais pesados   foram negociados é um forte Suporte (Long trade
+cenário).
+3. Quando o preço entrar nessa zona de suporte no futuro, abra seu fluxo de pedidos e aguarde
+para que qualquer uma das configurações de confirmação apareça lá. Salte no comércio assim que chegar
+confirmado no fluxo de pedidos.
+130
+A lógica por trás da configuração do acúmulo de volume
+Deixe-me agora explicar a lógica por trás dessa configuração. Existem duas razões (fatores) pelas quais o preço
+reage a essas zonas de volume tão bem. Este raciocínio também se aplica a todos os outros volumes
+configurações que vou mostrar mais tarde.
+Razão #1:Compradores/vendedores fortes que estavam acumulando suas posições provavelmente defenderão
+suas posições. Como resultado disso, quando o preço retornar à área de acumulação de volume,
+Compradores/Vendedores fortes defendem ativamente suas posições.
+Compradores fortes começam a comprar agressivamente para elevar o preço novamente para defender o nível
+onde acumularam seus Longs. Vendedores fortes defendem suas posições vendidas
+venda agressiva, o que move o preço para baixo novamente. Aqui está uma imagem para demonstrar isso
+(um cenário de negociação longa):
+131
+Razão #2:Ninguém quer arriscar uma briga com Compradores/Vendedores fortes e agressivos.
+Deixe-me demonstrar isso usando um exemplo: Primeiro, compradores fortes acumularam suas posições
+em rotação lateral. Então eles empurraram o preço agressivamente para cima (este é o Longo
+cenário da Configuração #1). Depois disso, os compradores pararam de empurrar o preço para cima por um tempo,
+e Sellers assumiu. Eles estavam empurrando o preço cada vez mais para baixo, mas quando eles
+aproximaram-se da forte rotação onde os agressivos Compradores acumularam seus massivos
+posições, os Vendedores pararam sua atividade de venda e fecharam suas posições. Por quê? Porque
+eles não queriam arriscar uma briga com compradores fortes e agressivos.
+Quando alguém que está em uma posição curta quer fechar sua posição, ele compra. Então quando
+esses Vendedores começam a comprar para se livrar de suas posições curtas, eles realmente ajudam a impulsionar o
+preço para cima.
+132
+Deixe-me esclarecer isso com uma imagem:
+É a combinação desses dois fatores que afasta o preço do mercado.
+Zonas de suporte/resistência.
+133
+EXEMPLOS: Configuração de Acumulação de Volume
+Exemplo #1: Configuração de Acumulação de Volume
+Exemplo #2: Configuração de Acumulação de Volume
+134
+Exemplo #3: Configuração de Acumulação de Volume
+Exemplo #4: Configuração de Acumulação de Volume
+135
+Configuração de perfil de volume nº 2: configuração de tendência
+Esta também é uma das minhas configurações favoritas de perfil de volume. Baseia-se no fato de que não há
+muito tempo para acumular grandes posições de negociação quando há uma tendência. Às vezes, a tendência
+o movimento pára um pouco e alguns volumes novos e relativamente grandes são acumulados. Aqueles
+os volumes são exibidos como um pequeno “saliência” no perfil de volume, de outra forma fino. Esses “golpes” são
+chamados de Clusters de Volume. Esses clusters de volume geralmente funcionam como forte suporte e resistência
+zonas quando o preço voltar a eles no futuro. Aqui estão os passos exatos sobre como negociar
+esta:
+1. Negocie esta configuração quando houver uma forte tendência. Se houver uma tendência de alta, você desejará
+comércio de Longos. Se for uma tendência de baixa, então é Shorts.
+2. Quando você encontrar uma tendência (neste caso, uma tendência de alta), use o Perfil de volume para ver como
+o volume foi distribuído ao longo do movimento de tendência.
+3. Procure por Clusters de Volume significativos que foram criados dentro da tendência. Na foto
+abaixo, há um cluster de volume significativo. A área onde os volumes foram os
+mais pesado é um Suporte.
+136
+4. Quando o preço entrar nesta área de Suporte, abra seu Fluxo de Pedidos e aguarde algum dos
+as configurações de confirmação apareçam lá. Você pula no comércio assim que fica
+confirmado no OF.
+A lógica por trás da configuração de tendências:
+A lógica por trás dessa configuração é que os compradores estavam empurrando o preço para cima e estavam
+adicionando às suas posições longas no local onde agora vemos o Cluster de Volume. Quando o
+o preço atingir o Cluster de Volume novamente, esses Compradores provavelmente se tornarão ativos novamente e começarão
+para defender suas posições longas que eles colocaram lá anteriormente. Isso vai empurrar o preço para cima a partir deste
+Cluster de Volume novamente.
+Os mesmos dois fatores que ajudam a mover o preço e que mencionei com o Volume
+A configuração de acumulação também se aplica aqui.
+137
+EXEMPLOS: Configuração de tendências
+Exemplo nº 1: configuração de tendências
+Exemplo nº 2: configuração de tendências
+138
+Exemplo nº 3: configuração de tendências
+Exemplo nº 4: configuração de tendências
+139
+Configuração de perfil de volume nº 3: configuração de rejeição
+Essa configuração é baseada em encontrar uma rejeição muito forte de preços mais altos ou mais baixos e
+aplicando o perfil de volume flexível a ele para identificar clusters de volume fortes.
+A chave para negociar essa configuração com sucesso é identificar a forte rejeição no gráfico.
+Às vezes, a forte rejeição parece uma barra de pinos forte criada em um ponto de oscilação. No entanto,
+às vezes não é tão claro e há um padrão de vela diferente. Eu não me importo com o padrão
+existe porque geralmente o padrão muda com o período de tempo (e eu não gosto de ficar preso
+por um período de tempo). O que mais importa é que a rejeição seja forte e que o
+a agressividade dentro dele é evidente.
+Em um cenário de negociação longa, procuro atividade de venda seguida por uma reversão repentina de preço e
+forte atividade de compra. Por exemplo, assim:
+140
+Em um cenário de negociação curta, procuro atividade de compra seguida de reversão repentina de preço e
+forte atividade de vendas. Por exemplo, assim:
+Quando há uma forte reversão de preços, obtemos a informação de que um lado do mercado
+tornou-se muito agressivo e rejeitou fortemente algum nível de preço. Quando isso acontece, eu sou
+interessados   em saber como os volumes foram distribuídos dentro da rejeição. Em outras palavras, estou
+interessados   no local onde os volumes mais pesados   dentro da rejeição foram adicionados ao
+mercado. A razão para isso é que o local com os volumes mais pesados   marca o local onde
+a contraparte era a mais agressiva — o lugar onde acontecia a maior briga.
+Aqui está como negociar isso:
+1. Use o perfil de volume flexível para examinar uma área de forte rejeição para ver onde o
+volumes foram os mais pesados. É preciso haver um cluster de volume bom e forte lá.
+2. A área onde se formou o Cluster de Volume é uma zona de S/R. Espere até o preço
+volta lá novamente. Quando isso acontecer, abra o software Order Flow para procurar um
+confirmação de negociação.
+3. Se houver uma rejeição de preços mais altos, você deseja inserir uma posição curta.
+141
+Se houver uma rejeição de preços mais baixos, você deseja inserir uma posição Longa. Veja o
+exemplo abaixo:
+A configuração de perfil de volume nº 3 é a configuração mais difícil de negociar porque às vezes é difícil
+para dizer quando a rejeição foi realmente forte e agressiva. Às vezes a rejeição é bonita
+forte, mas a distribuição de volumes dentro da rejeição não é fácil de ler - principalmente quando
+existem áreas de volume mais fortes dentro da própria rejeição. Por causa disso, leva algum tempo
+e pratique para dominar esta configuração
+142
+EXEMPLOS: Configuração de rejeição
+Aqui estão mais alguns exemplos da configuração de rejeição.
+Exemplo nº 1: configuração de rejeição
+Exemplo nº 2: configuração de rejeição
+143
+Exemplo nº 3: Configuração de rejeição
+Exemplo nº 4: Configuração de rejeição
+144
+Onde obter mais informações sobre o perfil de volume
+Volume Profile é uma ferramenta fantástica que definitivamente merece mais atenção. Como isso
+O objetivo principal do livro é ensinar a você a negociação de fluxo de pedidos, não vou me aprofundar mais no volume
+Perfil. No entanto, você pode aprender mais sobre isso no meu sitewww.trader-dale.com . O que
+você descobrirá que há uma cópia gratuita do meu livroPERFIL DE VOLUME: O Guia do Insider para Negociação
+disponível para download.
+Se você quiser ir ainda mais fundo, sugiro que você pegue meuPacote de fluxo de pedidos(disponivel aqui:
+https://www.trader-dale.com/order-flow-indicator-and-video-course/ ). Este pacote inclui:
+•
+Software de fluxo de pedidos
+•
+Software de perfil de volume
+•
+Extenso treinamento em vídeo de fluxo de pedidos e perfil de volume
+Se você gostaria apenas de obter o software Volume Profile, você pode obtê-lo no meu site aqui:
+(https://www.trader-dale.com/volume-profile-forex-trading-course/ )
+Exemplos de negociação ao vivo - Link
+Primeiro, planejei comentar algumas das minhas negociações ao vivo de Fluxo de Pedidos + Perfil de Volume aqui, mas
+o formato escrito torna bastante difícil e não tão eficaz. Por isso, montei um
+página da web especial para você, onde enviei alguns vídeos de negociação ao vivo. Você pode me ver
+negociando com Order Flow e Volume Profile nesses vídeos usando todas as dicas e abordagens
+Eu te mostrei neste livro. Aqui está o link:
+Link:https://www.trader-dale.com/of-book/
+Senha:negociação feliz
+145
+O que fazer a seguir
+Neste livro, eu tentei o meu melhor para explicar minhas estratégias de negociação e dar a você um bom ponto de partida
+para usá-los de forma independente. Espero que você tenha gostado e que encontre a maneira de negociar
+ao lado das grandes instituições de trading usando Order Flow e Volume Profile tão atraentes quanto eu
+Faz. Este livro deve fornecer o básico que você precisa para começar a explorar mais e, mais
+importante, obter alguma experiência em primeira mão.
+Negociar usando o Order Flow é como dirigir um carro. Toda a teoria sobre dirigir é uma coisa, mas
+realmente dirigir um carro é uma experiência que você não poderá aprender em um livro. Você realmente
+precisa sentar no carro e dirigir. Isso é o que fará de você um bom motorista, não ler livros
+sobre dirigir.
+O processo real de dirigir (ou negociar) também se tornará muito mais natural quando você começar
+Fazendo. Espero que depois de ler este livro Order Flow, sua cabeça possa sentir um pouco
+tonto com a quantidade de informações, especialmente se o Order Flow for totalmente novo para você. Lá
+são tantas coisas para assistir, tantas nuances, tantas coisas para lembrar, certo? Nós vamos,
+teoricamente, sim. MAS quando você começa a usar o Order Flow em sua negociação, muitas dessas coisas
+se tornará natural para você. Em pouco tempo, a leitura do Fluxo de Pedidos se tornará
+muito mais fácil, e quando você olhar para ele, você verá uma imagem clara, não apenas uma soma de células,
+números e diferentes tonalidades de cores.
+O que você precisa agora é praticar as coisas que aprendeu. Você precisa de prática e mãos-
+na experiência!
+Acelere seu aprendizado!
+Para acelerar seu aprendizado e fornecer o máximo de informações possível, criei um
+número de cursos de formação especial. Há dois em particular que eu recomendo
+recebendo. Eles são chamados de The Elite Pack e The Order Flow Pack. Cada um deles se concentra
+coisas diferentes. Deixe-me dizer agora em que consistem esses dois pacotes de treinamento e como eles
+pode te ajudar!
+146
+O Pacote Elite
+O Elite Pack é ideal para você se quiser aperfeiçoar sua negociação com o Volume Profile.
+Este pacote se concentra em negociações intradiárias, swing trading e investimentos de longo prazo com Price
+Ação, Perfil de Volume e VWAP.
+É composto por quatro partes principais:
+1.Curso em vídeo de perfil de volume:um curso em vídeo de 15 horas sobre negociação com Volume
+Perfil, ação de preço e VWAP. Consiste em uma explicação detalhada do meu favorito
+e estratégias de negociação comprovadas e inclui centenas de exemplos reais de negociação.
+2.Níveis de negociação de Dale:Depois de ter passado por todo o curso em vídeo, sugiro
+você começa a me seguir nas minhas negociações diárias. Cada dia eu lhe darei minha
+níveis de negociação intraday e swing, que são baseados nas estratégias que você aprendeu. eu
+explicar todos os meus níveis de negociação em um vídeo diário, que você receberá todos os dias também. este
+forma, você saberá o que e como vou negociar naquele dia e o raciocínio
+por trás das minhas decisões.
+Acho que a melhor maneira de aprender alguma coisa é seguir alguém que tem muito
+experiência. Esta é uma maneira muito eficaz, comprovada e rápida de aprender!
+3.Perfil de Volume + Indicadores VWAP:O Elite Pack inclui uma licença vitalícia para o meu
+Perfil de Volume personalizado e indicadores VWAP. Esses indicadores foram desenvolvidos
+por desenvolvedores especializados exatamente para minhas necessidades. Eles são rápidos, precisos, confiáveis   e
+versáteis (você pode usá-los para todos os instrumentos de negociação) e eles têm todas as funções
+você precisará para uma negociação bem-sucedida.
+4.Suporte da comunidade:Além de tudo isso, você também terá acesso ao meu trading
+comunidade e fórum de negociação, onde você pode discutir sua negociação com outros
+membros. Escusado será dizer que você também receberá meu e-mail pessoal ilimitado
+Apoio, suporte. Tudo o que você precisa para ajudar, envie-me um e-mail e eu farei o meu melhor para
+ajuda.
+BÔNUS:Como um bônus especial para tudo isso, nosso suporte técnico especialmente treinado fará o
+configuração completa para você! Eles instalarão a plataforma de negociação com todos os meus indicadores, criarão
+workspaces (exatamente o mesmo que eu uso) e conectar você a um feed de dados confiável — GRATUITAMENTE.
+Dessa forma, você poderá começar a aprender imediatamente, sem atrasos!
+147
+O pacote de fluxo de pedidos
+O pacote Order Flow é ideal para você se você deseja aperfeiçoar sua negociação de Order Flow. Se
+você terminou este livro e gostou do que aprendeu aqui, eu recomendaria definitivamente
+continuando seu aprendizado com o Order Flow Pack.
+O pacote Order Flow consiste em quatro partes principais:
+1.Curso em vídeo de fluxo de pedidos:Um curso em vídeo aprofundado de 12 horas onde eu ensino a todos vocês
+você precisa saber para negociar com o Order Flow com sucesso. Abrange a negociação de fluxo de pedidos
+estratégias, estratégias de entrada e saída, estratégias de confirmação, negociação ao vivo, fluxo de pedidos
+configurações … simplesmente, tudo o que você precisa para se sentir confiante negociando com o Order Flow!
+O curso em vídeo é um guia muito prático e direto ao ponto. Sem penugem, apenas todos os
+informações úteis, colocadas em uma ordem lógica e tudo em um só lugar.
+2.Fluxo de pedidos e software Delta:Meu software customizado, que desenvolvi para minha
+negociação intradiária própria. É uma ferramenta versátil que você pode usar para todos os instrumentos de negociação
+(Forex incluído) e possui muitos recursos muito úteis e exclusivos e outros softwares OF
+falta. Este software é constantemente atualizado e novos recursos estão sendo adicionados.
+3.Software de perfil de volume:O Order Flow combinado com o Volume Profile é uma ferramenta muito poderosa
+combinação Use meu indicador de perfil de volume personalizado para ver o quadro geral e
+identificar fortes zonas institucionais de Apoio e Resistência. Em seguida, use o fluxo de pedidos para
+confirme sua entrada de negociação, identifique o melhor local para entrar em sua negociação e gerencie
+seu comércio como um comerciante profissional e institucional!
+4.Suporte vitalício:Obtendo o pacote Order Flow você também receberá meu e-mail ilimitado
+Apoio, suporte. Tem dúvidas sobre configurações, configurações, negociações ou se deparou com alguns
+dificuldades técnicas? Eu estou aqui para ajudar!
+BÔNUS:Nosso suporte técnico especialmente treinado fará o fluxo e volume de pedidos completos
+Configuração de perfil para você! Eles instalarão a plataforma de negociação com todos os meus indicadores, criarão
+workspaces (exatamente o mesmo que eu uso) e conectar você a um feed de dados confiável. Sem necessidade de
+ler manuais; basta pular direto para aprender e negociar!
+149
+Traduzido do Inglês para o Português - www.onlinedoctranslator.com
+Apenas alguns depoimentos sobre meus cursos de negociação
+Excelente conteúdo e serviço
+Depois de consumir horas de conteúdo gratuito (tudo ótimo devo acrescentar) decidi comprar o indicador VP
+para MT4 e livro online de Dale. Uma ótima compra, mas logo percebi que queria saber mais sobre
+Ordem Flow e todos os bits e bobs. Dale tinha uma nova abordagem e eu estava ansioso para aprender mais.
+Antes de comprar o Pacote Elite, fiz muitas perguntas. Dale e sua equipe responderam a cada
+único em tempo hábil e com um toque pessoal. Eu me senti em casa. Do nosso primeiro
+interação o suporte tem sido inacreditável e o conteúdo do curso incrivelmente informativo.
+Aprendi mais no último mês do que nos últimos 36. A única coisa que lamento é não encontrar
+ele há três anos.
+Dale é um atirador direto. Não prometendo a você o Santo Graal da negociação e apontará
+sucessos e fracassos. É refrescante!
+Ótimo curso, ótimos indicadores e muito bom valor
+Existem muitos gurus de negociação para escolher. O desafio é encontrar um que seja bom, honesto
+e sabe do que está falando. Trader Dale é um desses. Ele se concentra em volumes
+métodos de negociação em vez dos métodos tradicionais de preço e tempo. É um diferente e muito
+abordagem interessante e que tem um grande potencial para mim. Eu estudei vários
+estilos de negociação e usou vários mercados diferentes. Até agora, nenhum funcionou como esperado e
+isso é porque todos eles estavam faltando alguma coisa. Esse algo é o volume. Comerciante Dale claramente
+explica por que o volume é tão importante e como usá-lo. Seus métodos de ensino são claros e
+conciso e ele explica tudo que você precisa saber. Seus indicadores para MT4 e NT8 são os melhores
+classe. O preço que ele cobra por seu treinamento e indicadores é muito razoável. eu não tenho
+hesitação em recomendá-lo para quem realmente quer entender melhor o mercado
+e para obter a vantagem que irá impulsioná-lo para a frente. Este não é um esquema de enriquecimento rápido. Lá
+é muito para aprender e entender, mas o Trader Dale faz um trabalho fantástico ao explicar tudo.
+Ele lhe dá a teoria e depois mostra exemplos reais de como ela funciona. Ele mostra vencedores como
+bem como perdas e usa diferentes mercados para provar que funciona. Mergulhe e pegue o
+treinamento profissional e suporte que você merece - você não vai se arrepender.
+151
+Treinamento inestimável, muito perspicaz e claro
+Eu não poderia negociar sem o Perfil de Volume Flexível do Trader Dale ou o Fluxo de Pedidos. Suas explicações
+e treinamento parecem cobrir todos os aspectos do perfil de volume ou fluxo de pedidos e são muito claros
+para entender. Fiquei chocado quando ele explicou algo em seu treinamento de Fluxo de Ordem. Para
+anos eu queria entender o Order Flow e assisti horas de vídeo e participei
+inúmeros webinars de indivíduos alegando que iriam ensinar como funciona e nenhum
+alguém já mencionou um ponto simples sobre algo que aparece frequentemente em Ordem
+Fluir ao longo do dia. Dale foi o único que apontou e explicou muito claramente
+e, para mim, tornou o Order Flow imediatamente utilizável. Eu nunca tive a sensação de que ele era
+guardando algo para uma compra futura, acredito que ele compartilha tudo o que sabe e
+sinceramente quer ver os outros terem sucesso. Muito raro.
+Pessoa confiável e prestativa, serviços profissionais e excelentes!
+Encontrei o livro maravilhoso de DalePerfil de Volume - O Guia do Insider para Negociaçãopor acaso. Apenas
+lendo o início de seu livro eu sabia que era o que eu estava procurando. Então o livro levou
+me para seu site e cursos de treinamento. Ele me surpreendeu com sua extrema ajuda e
+gentileza. Sempre que estou confuso, ele está disposto a ajudar com toda a sua bondade e mais do que
+Eu espero. Eu nunca conheci alguém tão bondoso e prestativo como ele. Além disso, não só
+seu indicador de perfil de volume inventado, mas seus métodos de negociação profissionais impressionam absolutamente
+mim. Não sei que palavras dizer, mas gostaria de dizer: Graças a Deus o encontrei como meu
+tutor/treinador/consultor em negociação. Se você está interessado em negociar e gostaria de desenvolver
+sua negociação, junte-se a ele e você nunca ficará desapontado.
+Indivíduo de qualidade que dá excelente treinamento e orientação de mercado
+Descobri o serviço do Trader Dale há pouco mais de seis meses e fiquei absolutamente emocionado
+com o conhecimento que ele compartilhou naquele tempo. Por causa dos incríveis insights de mercado que ele
+compartilha com seus membros, juntamente com os extensos materiais de treinamento que ele fornece,
+tornar-se um comerciante muito melhor.
+152
+E a melhor parte é que agora posso negociar com confiança e não com medo. Por causa do comerciante
+Treinamento e análise de mercado da Dale, que inclui resultados esperados em
+Níveis de perfil de volume, posso negociar com total confiança.
+Sim, há perdas, mas por causa do plano de treinamento "com controle de risco" que ele compartilhou, o
+as perdas são mínimas e raras em comparação com os negócios e lucros bem-sucedidos.
+Estou muito feliz por ter encontrado este serviço.
+Trader Dale - a escola de negociação mais honesta e confiável
+Com base na minha experiência pessoal com o mercado de negociação de links, encontrei o mais confiável,
+idéias de negociação honestas e simples estão localizadas nas páginas da Web do Trader Dale. Realmente pode ser
+considerada uma Trading School especialmente para iniciantes. Ele pode converter iniciantes em rentáveis
+comerciantes em um curto período. Minha experiência começou cedo, mas em três meses estudando
+Cursos Trader Dale – VP, OF & VWAP – converti meu trial da versão Demo para lucrativo
+negociação ao vivo, com a qual estou feliz agora. Eu preciso expressar meus agradecimentos ao Sr. Dale por seus esforços
+e grande apoio dos membros de seu site. Realmente eu recomendo que os iniciantes dependam
+Site do comerciante Dale.
+Estilo único de negociação com dedicação total no ensino
+Dale é um verdadeiro trader que adora negociar e ajudar as pessoas a ter uma vida decente com a negociação. eu
+têm lutado para negociar com uma série de sistemas disponíveis no mercado. eu fui para
+gurus diferentes mesmo, mas não conseguia me disciplinar e minha negociação era uma droga.
+Depois de aprender com Dale sobre o Perfil de Volume, meus resultados de negociação mudaram drasticamente
+e eu poderia literalmente parar de negociar e contar meus lucros. Embora meu progresso seja lento porque
+Já perdi muito dinheiro e meu capital é menor em comparação com outros traders, a gema
+Eu sei que Dale agora pode definitivamente me ajudar a construir uma fortuna mais cedo ou mais tarde. Acredito que.
+Significativamente, os níveis diários são realmente úteis para pessoas ocupadas como eu, o que torna a negociação
+mais fácil e rápido.
+153
+Obrigado, Dale, por seu apoio maravilhoso. Não costumo avaliar mentores em nenhum site de avaliação,
+mas se minha avaliação conta e apoia seu programa de alguma forma, esse é meu pequeno gesto de
+mostrando gratidão por seu trabalho duro me ensinando a lucrar bem.
+Excelente
+Não há hype com esse cara, nenhum. É muito fácil de entender, para mim tenho negociado
+e pesquisando agora há cerca de dois anos e eu já usava o Volume Profile, mas esse cara
+acabei de explicar tudo sobre AT e instituições e como eles negociam e as coisas que
+nos bastidores que eu assumi que eram do jeito que ele explica, então esse cara tem
+basicamente confirmou todas as suspeitas que eu tinha sobre como o mercado realmente se move e por quê. UMA
+muitas pessoas desde que eu aprendi TA vão ao fundo do poço com isso, e elas literalmente começam
+tratando e pensando no mercado como se ele fosse funcionar sozinho, sem ninguém jogando e
+é apenas uma grande máquina funcionando sozinha, ou por que 90% de todos os touros da TA*** por aí
+não funciona e as perguntas que fiz enquanto aprendia essas coisas e por que tanta coisa não funcionou
+realmente apto. De qualquer forma, se alguém está no ponto, não quero trabalhar para uma empresa, mas
+desejando profundamente aprender como e por que os mercados realmente se movem, então siga esse cara. E a
+lado positivo é quando você entende completamente que você literalmente tem que seguir muito dinheiro e parar
+pensando que você vai realmente fazer algo lá fora, você também ficará surpreso com o quão fácil
+negociação realmente é. Obrigado novamente, Dale, estou esperando para encontrar alguém como você há cerca de
+dois anos agora.
+154
+Glossário
+Perguntar:É exibido no lado direito do footprint. Mostra quantos contratos foram negociados
+lá com ordem de Compra de Mercado e também com ordem de Venda Limitada.
+Oferta:É exibido no lado esquerdo do footprint. Mostra quantos contratos foram negociados
+lá com a ordem de Venda a Mercado e também com a ordem de Compra Limitada.
+Delta cumulativo:Soma de todos os Deltas do dia atual. Seu cálculo recomeça a cada dia.
+Delta:Uma diferença entre Bid e Ask. É calculado como: Ask – Bid. Delta positivo indica
+compradores fortes e Delta negativo indicam vendedores fortes.
+155
+Pegada:Uma caixa que representa uma “vela” de preço padrão com os valores Bid e Ask
+exibido.
+Nó de alto volume (HVN):Um contorno preto em cada pegada apontando para o preço onde o
+volumes mais pesados   foram negociados (dentro dessa pegada).
+Ordem do Iceberg:Quando uma grande instituição comercial entra em uma posição, às vezes ela não entra
+tudo de uma vez com um pedido. Em vez disso, seus algoritmos dividem o pedido em muitos pedidos pequenos.
+Por exemplo, em vez de inserir 10 contratos, eles inserem 1+1+1… Eles fazem isso super rápido.
+Desequilíbrio:Se Ask for 300% ou mais do que Bid, então é um Desequilíbrio de Compra = Os compradores estão de acordo
+mais forte do que os Vendedores. Se o Bid for 300% ou mais do que Ask, então é um Desequilíbrio de Venda = Vendedores
+são muito mais fortes do que os compradores. Os desequilíbrios são marcados em azul. Observe que Bid e Ask são
+comparado diagonalmente da esquerda para a direita!
+156
+Nó múltiplo:Dois ou mais nós de alto volume próximos um do outro. Meus destaques de software
+eles em amarelo. Vários nós representam zonas de suporte/resistência.
+Desequilíbrio empilhado:Três ou mais Desequilíbrios de Compra ou Venda em cima uns dos outros.
+Rejeição Forte:O preço vai agressivamente para um lado e, de repente, inverte e vai
+agressivamente para o outro lado.
+Suporte/Resistência:Um nível de preço ou zona no gráfico onde esperamos que o preço
+reagir a (rebater) isso.
+157
+Índice de Recompensa de Risco (RRR):Ganho potencial versus perda potencial de uma negociação. Se você usar Parar
+Perda = 10 pips e Take Profit = 10 pips, então RRR = 1. Se você usar SL = 10 pips e TP = 20 pips,
+então RRR = 2.
+Negócios inacabados:Uma imperfeição do mercado. Quando o mercado foi para um lado, em seguida, virou
+para o outro lado sem ter o alto/baixo formado corretamente. Uma alta necessidade devidamente formada
+ter 0 contratos negociados no Bid, e uma Baixa devidamente formada precisa ter 0 contratos
+negociado no Ask.
+Acumulação de Volume:Uma área (geralmente uma área de rotação de preços) onde grandes volumes foram
+negociado.
+Grupo de Volume:Área em um gráfico onde grandes volumes foram negociados. Muitas vezes aparece em uma tendência
+ou em uma Rejeição.
+158
+Obrigado!
+Neste lugar, gostaria de lhe agradecer por ler meu livro. Espero que tenha gostado e que você
+achei útil. Desejo que ajude você a alcançar seus objetivos e sonhos financeiros, não importa o quão
+grandes são!
+Boa negociação!
+- Vale
+159

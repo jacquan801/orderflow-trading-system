@@ -1,0 +1,398 @@
+THE ULTIMATE SUPPLY AND DEMAND TRADING
+GUIDE
+Understanding and Mastering the Supply and Demand Zones,
+with Price Action and Liquidity Trading Concept
+Kenny Brandon
+Copyright2023 Kenny Brandon
+All rights Reserved
+Without the publisher's prior written consent, no part of this publication may be copied, distributed, or
+communicated in any way, including by photocopying, recording, or other electronic or mechanical processes.
+Chapter 1
+WHAT IS SUPPLY AND DEMAND?
+The foreign currency market is one of many businesses and industries that use the principle of supply and demand.
+A product's shortage would logically increase demand for that product. On the other hand, a lack of demand for an
+item would arise from an abundant supply of the item. Philosopher John Locke described this yin-yang link between
+supply and demand in his 1691 work "Some Considerations of the Consequence of the Lowering of Interest and the
+Raising of the Value of Money."
+The current petrol prices would serve as a practical example. Gas prices in the European region reached ten times
+the average amount as of August 26, 2022. This can be largely attributed to the Russia-Ukraine war, which resulted
+in a decrease in oil supplies, raising demand and, consequently, prices.
+What does supply and demand mean in forex?
+Likewise, the link between supply and demand applies to currencies. In order to predict which currency will
+appreciate in value, investors frequently utilize technical and fundamental analysis. A trader will be better able to
+comprehend the current price action and potential price movement in the foreign currency market by understanding
+the mechanics of supply and demand. 
+How Can Supply and Demand Zones Be Recognized?
+Zones of supply and demand cover a similar ground as the notion of support and resistance. Demand zones function
+as support, while supply zones as resistance. This is equivalent to the notion of buying at demand zones and selling
+at supply zones. 
+Understanding the fundamentals of market structure is necessary before identifying supply and demand zones. A
+market can often go in one of two directions: reversal or continuance. Rally-Consolidation-Drop or Drop-
+Consolidation-Drop structure is a reversal. Rally-Consolidation-Rally or Drop-Consolidation-Drop are covered by a
+continuation.
+Reversal
+Rally Consolidation Drop (RCD)
+Reversal
+Drop Consolidation Rally (DCR)
+Continuation
+Rally Continuation Rally (RCR)
+Continuation
+Drop Continuation Drop (DCD)
+The existence of a consolidation is the factor that links all four market configurations together. Because they act as
+trading zones for either supply or demand, these consolidations are significant. 
+Drawing Supply Zones
+One must first determine the market conditions they are in before drawing a supply zone. A trader would desire to
+sell at a supply zone, as was already mentioned. At the RCD and DCD market structures, supply zones can be found
+and are drawn from the highest wick to the lowest candle body within the consolidation.
+AUDJPY H4, How to Draw Supply Zone (RCD)
+XAUUSD H1, How to Draw Supply Zone DCD
+Drawing Demand Zones
+In market situations that are optimistic, demand zones are employed to find buyers. At the DCR and RCR market
+structures, demand zones are located and are drawn from the lowest candle wick to the highest candle body within
+the consolidation.
+USDCAD H4 “How to Draw Demand Zone DCR ”
+GBPJPY M15, How to Draw Demand Zone RCR
+Laws/Rules of Demand and Supply
+There are a lot of consolidation regions seen on charts, but what gives a zone credibility? It is founded on three
+fundamental principles, which are essentially the rules of supply and demand zones.
+1) Time
+When discussing time, it refers directly to the amount of time the market spent consolidating. A zone has more
+legitimacy the longer the consolidation has lasted. Examples of demand zones and the time the market spends within
+the consolidation are shown in Figures 5 and 6. 
+EURJPY H4 “Long Duration Spent in Consolidation”
+The consolidation lasted 13 days on the H4 time frame with a strong bullish breakout after .  
+EURJPY H4 “Short Duration Spent in Consolidation”
+The consolidation was only sustained for about two days. The subsequent breakout was choppy. 
+Strength
+The strength of the move that occurs after the market has left the consolidation zone should be the main
+consideration when assessing strength. A zone has greater credibility the further it moves away from consolidation. 
+USDJPY H4 “Strong Breakout from Consolidation”
+CADJPY M15 “Weak Breakout from Consolidation”
+Freshness
+The number of times the zone has been retested is what's meant by "freshness." In the case of supply and demand,
+the credibility of the zone is stronger the fewer frequently it has been retested. In contrast to the principles of support
+and resistance, where the more times the market tests a given support or resistance, the stronger it becomes, it is
+important to note that the concept of freshness is different.
+CADJPY H1 “Fresh: First Tap into Zone”
+All three of the laws of supply and demand apply to the supply zone indicated in blue. On the H1 chart, the market
+entered the supply zone for the first time after a roughly 48-hour period of consolidation that ended with a strong
+bearish move away.  
+AUDUSD H1 “Supply Zone Trade Example
+Time
+Strength
+Freshness
+Strong
+Credibility
+Long periods in
+consolidation 
+Strong breakout
+from consolidation 
+Market has not
+retested the zone 
+Weak
+Credibility
+Short periods in
+consolidation 
+Weak breakout
+from consolidation 
+Markets retested the
+zone multiple times 
+Table 2 – Supply & Demand Zone Credibility Criteria
+Chapter 2
+6 SECRET TIPS FOR SUPPLY AND DEMAND TRADING
+Price Action
+The idea of supply and demand trading is always at the foundation of it, regardless of whether we focus on
+significant price turning moments, trends, or support and resistance zones. If you are familiar with our six supply
+and demand forex trading principles, it can truly pay off.
+It should go without saying that a robust rise can only exist if buyers exceed sellers. Price increases during a trend
+until there are enough sellers on the market to cover the buy orders. Strong bullish movements typically start in an
+area known as an accumulation or a demand zone.
+When there are more sellers than buyers, bearish trends are produced. Price drops after that until a new equilibrium
+is reached and buyers resume their interest. A distribution or supply zone is the location of the first wave of a
+bearish trend.
+All pricing developments, from local flea markets to global financial markets, are driven by supply and demand. The
+price of an item will increase when many people want to purchase it but there are only so many of those products to
+go around. On the other side, if nobody is interested in purchasing a specific item, the seller must reduce the price
+until someone does, or there won't be a sale.
+The "accumulation and distribution" hypothesis of Wyckoff explains how trends emerge. Price remains in an
+"accumulation" zone prior to the onset of a trend until the "big players" have built up their positions, at which point
+price rises. They can't simply flood the market with all of their full orders because it would trigger an instant rally
+and make it more difficult for them to acquire a full fill, which would lower their profits.
+It is reasonably safe to infer that open interest remains at that level after price departs an accumulation zone because
+not all buyers received a fill. This information can be used by forex traders to locate price reaction zones with a high
+likelihood. The following six elements make to a good supply zone:
+1) MEDIUM VIOLATILITY
+Typically, a supply zone has narrow price behavior. Strong back and forth and several candle wicks frequently
+cancel out a supply zone for upcoming deals.
+Typically, the chances of a positive reaction the next time are stronger the smaller the supply/demand zone is prior
+to a major breakout.
+2)  TIMELY EXIT
+A supply zone shouldn't be where price spends a lot of time. Long ranges typically don't indicate institutional
+buying, despite the fact that position accumulation does take time. Good supply zones are relatively small and do not
+last very long. In order to locate re-entries during pullbacks that are meant to pick up open interest, a shorter
+accumulation zone is preferable.
+Good supply zones are relatively small and do not last very long. In order to locate re-entries during pullbacks that
+are meant to pick up open interest, a shorter accumulation zone is preferable.
+3) THE "SPRING"
+Wyckoff came up with the word "spring" to characterize a price movement that goes in the opposite direction of the
+breakout that follows. The spring lures traders into making trades in the wrong direction by appearing to be a false
+breakout when it actually occurs (learn more about bull and bear traps). The spring is used by institutional traders to
+fill up on buy orders and then raise the price.
+4) A STRONG FORCED EXIT FROM THE ZONE
+This idea merits emphasis. Price eventually departs the supply zone and begins to trend. Substantial and explosive
+price swings result from a substantial imbalance between buyers and sellers. As a general rule, keep in mind that the
+better the demand zone and the more open interest will typically still exist the greater the breakout, particularly
+when the time spent at the accumulation was relatively brief.
+There must have been a sizable quantity of purchase interest entering the market, absorbing all sell orders AND then
+driving price higher - and vice versa - for price to transition from selling off to a solid bullish trend. Always keep an
+eye out for very significant turning points, which are frequently price levels with high probability.
+5) FRESHNESS
+Make sure the zone is still "fresh"—that is, that the price has not yet returned to it after the zone was initially created
+—if you trade supply areas. More and more previously unfulfilled orders are filled each time price returns to a
+supply zone, thereby weakening the level. The same is true for trading support and resistance, where levels
+deteriorate with each succeeding bounce.
+6) AMATEUR SQUEEZE
+A market top (or swing high) is described by the Rally-Range-Drop scenario, which is followed by a sell-off. The
+market top denotes a point at which the sell interest became so strong that it completely overwhelmed the buy
+demand, even pushing the price lower.
+The amateur squeeze enables patient and skillful traders to profit from the misperception of how persistently losing
+traders behave in the market. Big clusters of orders will likely still be present above and below a significant market
+top; traders that specialize in fake breakouts are well aware of this occurrence.
+The majority of trading ideas are fantastic in principle, but only if you can put them into practice will learning them
+be worthwhile. Three different applications can be made of the supply, demand, and open interest concepts:
+HOW TO USE THE CONCEPT OF SUPPLY AND DEMAND
+1)  REVERSAL TRADING
+My area of expertise is reverse trading, which is also the ideal use for supply and demand zones. Wait for the price
+to return to that place after identifying a previous market shift that was particularly significant. In the event of a false
+breakout, there are excellent chances for a successful reversal.
+Combine the fake breakouts with a momentum divergence and a fake spike through the Bollinger Bands to produce
+trades with even higher probability.
+2)  SUPPORT AND RESISTANCE
+Supply and demand zones are organic levels of support and resistance, and having them on your charts is
+advantageous for a variety of factors. Traders can better comprehend price changes by fusing supply and demand
+with classic support and resistance notions. Supply and demand zones are frequently seen directly below or above
+support and resistance levels. The supply and demand traders are aware of this, whereas the support and resistance
+trader is being forced out of his profession.
+3 STOP LOSS AND TAKE PROFIT
+Zones of supply and demand can also be an excellent instrument for profit placement. Always set your profit goal
+ahead of a zone to avoid the danger of losing all of your gains if the zone's open interest is filled. To prevent
+premature stop runs and squeezes, you should specify your order for stops outside the zones.
+How to Identify the Areas of Value
+Changing the way you think about supply and demand can help you translate the concepts of those two terms into
+spots on your chart where you can take action.
+A rise in demand is ultimately just another technique to draw attention to a support system. The same logic applies
+to thinking of an area of resistance as a source of supply.
+We refer to these as levels of support and resistance. These are the levels that develop on your chart from which you
+should seek for opportunities to purchase and sell.
+A wonderful example of how support and resistance can be used to your advantage is shown in the chart below.
+Observe how the friction between buyers and sellers has caused a key horizontal level to form in the chart above.
+The level first functions as supply (resistance), but after the market breaks to the upside, it starts to function as
+demand (support).
+These layers, or value zones, can also develop diagonally. The diagonal levels are known as trend lines. These can
+also be a terrific tool to spot opportunities for value-based purchasing and selling.
+The chart above demonstrates a significant degree of demand that has been created by the GBPUSD's spectacular
+gain. Observe how buyers step up and push the market even higher every time it reaches this point.
+Areas like the trend line seen above can be an excellent method to spot potential market turning points. These kinds
+of key levels are quite useful for traders and are regarded as the cornerstone of any successful Forex trading strategy.
+Chapter 3
+SUPPLY AND DEMAND WITH PRICE ACTION
+Price Action Supply Levels
+When trading with supply and demand levels, price action is the most important factor.
+In actuality, supply and demand levels and zones support price movement, and vice versa. The greatest technique to
+verify a supply or demand level is to use price action as a second opinion.
+Let's look at an instance where you want to make a short trade and there is a known supply level.
+Which idea will be the first to enter your mind?
+Indicator?
+Trend line?
+Moving average?
+Actually, I would choose price action. Candlesticks are an invaluable tool for determining crucial levels of supply
+and demand.
+That is the USDCAD daily chart. Trading in supply and demand will be based on how the price responds to these
+levels.
+Also on the traders' radar is a price action confirmation. Some of the most common candlestick patterns that traders
+want to see forming around a supply zone include the three candlesticks shown above.
+When price enters that region, it will be fascinating to see how it responds to these levels.
+Price Action Demand Levels
+Demand levels are levels at which supply and demand traders are seeking for a price action confirmation, very
+similar to supply levels.
+You must first have a level in place before you can access the price activity.
+Let's examine another example.
+You can see the EURNZD daily chart in the screenshot up top. Yes, I did discuss it HERE.
+There was a demand level, and when the price surpassed it a few months later, it created a bullish engulfing pattern.
+This demand level is quite potent. Price literally rose at this point.
+As you can see, you might have been stopped if you had made a transaction before the price action confirmation.
+For this reason, it is usually a good idea to wait for price action confirmation (as the screenshot above demonstrates)
+before entering a trade.
+Indicators with Levels of Supply and Demand
+On a regular basis, many traders ask me if I use any indicators with supply and demand levels and zones.
+The quick response is "no"
+I am not one of the traders who combines indicators with supply and demand levels.
+More than anything else, I believe the combination of price action and supply and demand levels to be valuable.
+I'm not saying it won't, but I've personally tested it and it didn't work.
+On the other hand, I find that a combination of price movement and supply and demand levels is effective.
+Timeframes and Supply and Demand Levels
+Timeframes are yet another crucial idea when considering supply and demand levels.
+Different timeframes are employed by supply and demand traders.
+I have also encountered traders that use charts that range from 5 minutes to monthly.
+The ideal timeframes for my trading strategy, however it varies on the approach, are 4H, Daily, Weekly, and
+Monthly.
+I especially like the Daily and 4H charts, so pay attention. I'm using 4H for fine-tuning after utilizing daily for the
+first trigger.
+Various timelines may be employed by traders. One timeframe may be preferred by some traders.
+Although it is entirely up to you what you choose, from my experience, the Daily and 4H charts work best together
+when trading supply and demand levels.
+Candle Size in Relation to Supply and Demand Levels
+The size of the candles around the supply or demand level is another crucial factor in trading with supply and
+demand.
+If the level is really powerful, a large-bodied candle will be shown. That serves as both a good proof in and of itself
+that many market participants are interested in this level.
+Here's an example of a really huge red candle that is close to a supply zone:
+You can see how rapidly the price dropped and then created an inside bar in the image above. The price then briefly
+dipped below the demand zone before rising again.
+That is a great example of a demand zone and price action signal working together.
+A strong supply level is depicted in the picture below with larger-than-normal candles before and after the level was
+retested.
+Despite the fact that the candles are not as large as those in the preceding example, this illustrates once more how
+trading around supply or demand levels is typically surrounded by larger candles.
+Recent Examples of Demand and Supply Levels
+In order to give you the whole picture, I will use this paragraph to share with you some of my most recent trading
+concepts and trades. I won't be able to share my entire trading technique with you because it would take too long,
+but I will offer a few screenshots.
+My supply and demand trading course students will undoubtedly understand what I'm talking about.
+I'll provide a variety of instances from various eras.
+Examples from the daily timeframe
+The EURNZD pair's daily chart is shown above. As you can see, there is a demand zone that pulls the price upward
+like a magnet. I talked about this pair with my fans over here.
+That setup was excellent since it demonstrated a demand zone and then supported it with a price action arrangement.
+The aforementioned example is taken from the XAUUSD daily chart.
+As you can see, there was a significant demand area that a pin bar later validated.
+Again, using price action to execute trades and trading with supply and demand levels and zones may be highly
+rewarding.
+Although some bogus setups are to be expected, a properly designed supply and demand trading strategy should
+generally work to the trader's advantage.
+This time, a supply level or zone is seen on the gold daily chart.
+Once the supply area has been re-tested, you can see how strongly the price is being forced downward.
+Change the time period and examine a few 4H examples:
+Examples for the 4-hour timeframe
+The first example is drawn from the 4H of gold and reads as follows:
+Numerous customers are driving the price up during the ascent till it reaches its highest point.
+When the price reaches this level again, a supply level forms, and the price immediately reverses.
+The supply zone is confirmed by the pin bar at the top.
+The EURUSD 4H chart is seen here. When the supply zone is established and the price moves back toward it, an
+inside bar appears, as seen in the above image.
+This is a strong sign that the decline that had already begun will continue. This was a truly excellent example!
+Lower Timeframes
+I know supply and demand traders that successfully use the lower periods even though I don't really use them
+myself.
+For the purposes of this article, I'll provide a few examples. A supply and demand level or zone from a higher
+timeframe should always correspond with a supply and demand level or zone from a lower timeframe.
+Let's examine an example from the 1H chart.
+Examples from 1 hour timeframe
+That is the German stock index DAX's 1-hour chart. As you can see, after forming an inside bar, the demand zone
+once more served as a potent deterrent for sellers and drove the price upward.
+Demand served as a support level in a few more instances on a lower timeframe, including this chart.
+Let's look at another example:
+The crude oil 1-hour chart is shown above.
+As you can see, a supply level or zone serves as a powerful buyer magnet and a haven for short-sellers.
+After it touched the supply level, the price dropped significantly.
+This is the gold 1-hour chart. Between 1302 and 1304, you can detect a strong demand level, or more accurately, a
+small demand zone.
+An inside bar formed as soon as the price reached this area of demand, and the price then immediately shot upward.
+Again, supply and demand zones and levels can be employed advantageously on the shorter timescales, but they are,
+in my opinion, more elusive.
+In other words, because most significant players will be focusing on greater timeframes, you might see more false
+signals.
+Therefore, I would only see it as a legitimate trading signal if the supply or demand level on a smaller scale aligns
+with the supply or demand level or zone on a bigger period.
+They may or may not work if you are simply searching for the supply and demand levels over a shorter time period.
+Thus, it's possible that you will receive more erroneous trade signals.
+Let's take a look at yet another, far shorter span for comparison's sake.
+The 15-minute chart examples
+The 15-minute GBPUSD chart is used in the aforementioned example.
+As you can see, there is a level of supply (or, more likely, a zone) where sellers and buyers are interacting and
+influencing the price.
+Trading on supply and demand is a very effective strategy that, when applied correctly, can produce long-term
+financial gains.
+Let's examine another example.
+The AUDUSD 15-minute chart is shown below. Look at how precisely the pricing responds to the previously
+defined level of demand:
+As can be seen, the price swiftly breaks through the demand level, creates an inside bar, and then quickly turns back
+upward.
+Despite being a lower timeframe demand level, this zone is for a higher timeframe.
+Another reason why trading with supply and demand levels on lower timeframes is more challenging is because you
+need still begin by investigating a higher timeframe.
+Imagine a huge seashell, where each smaller timeframe wraps around a larger timeframe, and so on indefinitely, to
+help you better understand this notion.
+Chapter 4
+SUPPLY AND DEMAND LIQUIDITY AND ORDER ABSORPTION
+We have all experienced the scenario below countless times. It demonstrates the typical price behavior around a
+support level. The support area gets stronger with each touch of a price level, according to conventional trading
+thinking. The opposite is true, as you can see.
+There is an imbalance between buyers and sellers, and there are more sales than purchases, which drives down the
+price. Every time the price reaches the support level, more buyers than sellers enter the market, causing a bounce.
+The price then climbs until more vendors show interest, outnumber buyers, and cause a decrease in price. This
+viewpoint, however how oversimplified it is, explains how markets function.
+There will, however, be fewer buyers waiting each time the price reaches the support level because, at some point,
+all customers who were interested in buying have closed their trades. We refer to this as order absorption. Since it
+can be seen in the image, since there were no longer any buyers and only the absorbing sellers were left, the price
+bounced less high with each "touch" before finally breaking the support level.
+The support level will break when there are no more buyers after everyone has purchased, and the price will decline
+until it reaches a price where buyers will once again become interested.
+Consider order absorption as a ball that bounces off the floor around a price level. Some of the energy is absorbed
+by the floor each time the ball lands on the ground. As a result, until all energy is used up and the ball comes to a
+stop, each succeeding bounce will be lower than the one before it.
+Supply and Demand is a Leading Tool
+Supply and demand zones are what really move the markets, despite the fact that support and resistance levels are
+more well-known. And as you can see below, the development of support and resistance zones typically results from
+a supply or a demand area.
+Two demand zones are layered on top of one another on the far left. The succeeding positive rebounds that result
+from such demand zones then mark the beginning of a new support/resistance area.
+The trader who is proficient at spotting supply and demand zones will be aware of potential high impact pricing
+locations much before the typical retail dealer does.
+Identifying High Probability Supply and Demand Zones
+Let's look at some charts now and see how we can use what we know to identify trade chances.
+The price levels with the greatest discrepancy between buyers and sellers have the highest chance. Why does that
+matter? There are significant imbalances whenever you observe a rally that abruptly reverses on the spot and drops
+like a stone without any prior notice.
+The price levels with the greatest discrepancy between buyers and sellers have the highest chance.
+Attempt to approach it objectively: What does it indicate about the price when you observe a rise before it abruptly
+reverses in one candle and initiates a significant sell-off? Exactly. Because there were more sellers than buyers at
+that price when it first hit the market, the price couldn't hold and fell right away. To halt and even reverse a trend,
+many sell orders are required.
+However, this goes beyond simple market analysis done in retrospect; you can also use this information to predict
+how prices will move in the future. It is -reasonably - reasonable to presume that not all sellers were able to enter at
+that price on the first sell-off whenever you notice such a supply or demand pricing area. The price simply raced
+away during a high-impact news event, and we were unable to satisfy our orders. This is what happens in runaway
+supply and demand zones as well, as we have all witnessed previously.
+It is also highly likely that more sellers were standing by to sell just above that level in the event of a quick sell-off.
+Who wouldn't want to sell for a greater price if the price dropped from $50.00? Therefore, it is extremely likely that
+other traders were willing to sell at $51 as well. Trading the white space is a notion that helps traders see markets in
+a new way, despite the fact that it might be difficult to comprehend when you first hear about it.
+Trading the white space, means that price picks up unfilled orders and squeezes traders on the wrong side of
+a market.
+Supply and Demand Imbalances Chart Examples
+When determining high probability pricing locations, we pay close attention to three specific factors:
+1) A significant trending movement before the reversal
+2) The sharp turn itself. Price immediately reverses and leaves the level.
+3) A significant tendency going the other way.
+Six price points that meet the criteria for high probability pricing zones are shown in the chart below. All six of
+those locations exhibit significant imbalances between buyers and sellers as well as an abrupt change in trend. Initial
+price disparities between buyers and sellers are indicated by the numbered turning points. When price enters specific
+regions, which are denoted by green checkmarks, trading possibilities arise.
+A significant swing high following a rally was the first point. With just one pin bar, the price reversed, and it then
+fell. The second time it returned to the level, it did not immediately reverse but finally sold off. Even though the
+accumulation may occasionally take some time, it is still valid so long as the price does not go below the level.
+The second point was a downtrend retracement. Three sizable bullish candles were seen during the powerful bullish
+pullback. However, the price sharply reversed and then continued to decline. When the price increased again, it
+began to decline again.
+A price bottom was the third point. After a protracted slump, the price made a big rebound, and the following time it
+came back, it again found purchasing support. And it continues in this manner indefinitely.
+Simply open any price chart and look for the regions when the trend abruptly changed. The likelihood that you will
+witness a new reaction the next time price returns is higher the stronger the level's rejection and the stronger the
+trending moves before and after the reversal.
+A Timeless Market Pattern
+This pattern may be seen in all markets, asset classes, and periods because it is a result of how buyers and sellers
+interact. The pattern won't always work, of course, but it gives traders enough knowledge of order flow to help them
+identify price levels with a high likelihood.
+It takes a substantial imbalance between buyers and sellers to allow a market to reverse swiftly, particularly in the
+case of Forex majors or equities with a huge market capitalization.

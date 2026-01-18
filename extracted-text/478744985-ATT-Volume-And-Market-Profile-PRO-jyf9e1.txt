@@ -1,0 +1,114 @@
+ATT VOLUME AND MARKET PROFILE PRO
+FOR MT4
+CREATED BY TRADERS FOR TRADERS 
+UNIQUE FEATURES
+Buttons On Chart
+Sessions Composite
+Chart Stretching
+Auto Volume Display
+OTHER FEATURES
+Multiple display options
+Naked MP
+VA for VP
+SESSION VOLUME
+Draw Session Volume Profile: True/False 
+Show Volumes: True/False 
+Volumes Color: Volume numbers colors
+Accuracy (max 1000): Price segment for Volume Profile. Smaller number = higher 
+price step
+Volume Type: One color/ Radiant / Rectangles / Lines / Outline
+Volume Pointing Direction: Left/Right 
+Draw VA: True/False
+VA Value: manual input for VA calculation
+Volume Color Session 1: Color selection for specified session
+Volume Color Session 2: Color selection for specified session
+Volume Color Session 3: color selection for specified session
+VA Volume Color Session 1: VA color selection for specified session
+VA Volume Color Session 2: VA color selection for specified session
+VA Volume Color Session 3: VA color selection for specified session
+Volume 2nd Color (for Radiant): 2nd color for Radian VP type if active. 
+Draw POC: True/False
+POC Color: Color customisation
+POC Style: Line type customisation
+POC Thickness: Line type customisation
+LEFT / RIGHT CHART VP
+Draw Left Chart Volume : True/ False
+Input Calculation: Auto/Manual – Auto mode, will calculate  specific number of days every 
+new day. Manual mode will calculate from a specific date.
+Auto Number of Days: - number  of days desired on Auto mode VP
+Manual Date: - Specific date for Manual Mode
+Accuracy (max 1000): Price segment for Volume Profile. Smaller number = higher price step
+Maximum Width ( % of Chart Width): VP width in percentage of chart ratio
+Volume Type: One color/ Radiant / Rectangles / Lines / Outline
+Draw VA: True/False
+VA Value: manual input for VA calculation
+Volume Color Session 1: Color selection for specified session
+Volume Color Session 2: Color selection for specified session
+Volume Color Session 3: color selection for specified session
+VA Volume Color Session 1: VA color selection for specified session
+VA Volume Color Session 2: VA color selection for specified session
+VA Volume Color Session 3: VA color selection for specified session
+Volume 2nd Color (for Radiant): 2nd color for Radian VP type if active. 
+Draw POC: True/False
+POC Color: Color customisation
+POC Style: Line type customisation
+POC Thickness: Line type customisation
+MP SETTINGS
+Draw MP: True/False
+Show Volumes: True/False: Display Volume Numbers from VP
+Volumes Color: Color for Volume numbers
+RADIANT MP Color: Possibility to display MP as Radiant style ( color blending of VA Color Session and Session 
+Letters Color)
+Show Info Panel: True/False – Buton activation on chart for MP info panel
+Info Panel Location: Choose on what side of the chart to be displayed
+Info Panel Background Color: Background color customisation
+Info Panel Front Color: Text color
+MP Style: Dysplay type of MP
+•Clean- No TPO Type
+•Text- Letters Type
+•Square – Squares Type
+•Rectangles – Rectangles Type
+Price Step : Price segment relative to instrument decimals  for MP calculation 
+VA Value: Manual input for VA calculation
+Bold Fonts: True/False
+Font Name: Chose font style for MP Text
+Fontsize: Change size of TPO
+VA Color Session 1/2/3: Color customisation relative to specified session
+Draw POC: True/False
+POC Color Session 1/2/3: Color customisation for POC for specified session
+Session 1 /2/3 Letters Color: Color customisation for TPO outside VA for specified session
+Clean POC Style: Line type
+Clean POC Thickness: Line Type
+Clean POC Color: Line color
+MP SETTINGS
+Settings for Lines Types / Styles/ Colors
+SESSION SETTINGS VP/MP
+Session Open Style: Open price type: Circle -Line -Square - Rectangle - Triangle - X - O
+Session Open Thickness/Size: Line type
+Session Open Color: Line color
+Session Close Style: Closing price type: Circle -Line -Square - Rectangle - Triangle - X - O
+Session Close Thickness/Size: Line type
+Session Close Color: Line color
+Buttons on chart color customisation for MP  Value Area
+VA Filling Color
+VAH Filling Color
+VAH Text
+VAL Filling Color
+VAL Text
+POC Filling Color
+POC Text
+Text size :  text displayed on rectangles for info
+Session Settings 
+Nr of settings:
+Session 1/2/3 time settings
+Note: If you want your session to start from 12:00 to 23:00, than you must change ending time to 22:59. 
+You must set with one minute before ending, or MT4 will consider 23:30. It is the way MT4 is calculating 
+and displaying time for candlesticks.
+CONTROL TAB /CHART BUTTONS : 
+SESSION COMPOSITE      CHART STRETCHING      SESSION HIDE
+CONTROL TAB /CHART BUTTONS AND EXTENSIONS: 
+VA VAH VAL POC
+
+Note: One time click on VAL VA VAH POC buttons will extend areas to same size as MP, 2nd click will extend to end of chart, 3rd click will deactivate drawing.
+THANK YOU
+ADVANCEDTRADINGTOOLS.NET

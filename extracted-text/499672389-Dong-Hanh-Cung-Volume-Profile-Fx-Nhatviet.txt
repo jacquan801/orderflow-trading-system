@@ -1,0 +1,718 @@
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+LỜI NÓI ĐẦU 
+Các bạn đọc sách Volume Profile đến đâu rồi? Volume Profile có làm các bạn thất vọng? Hãy comment cảm nhận của 
+các bạn ở bên dưới nhé! Không để các bạn chờ lâu nữa, từ hôm nay Group sẽ cùng anh em tìm hiểu sâu hơn về Volume 
+Profile, để mọi người có thể hiểu rõ hơn phần nào về VolumeProfile từ lý thuyết trong sách đi đến thực chiến, và tự 
+hoàn thành cho mình một hệ thống giao dịch riêng. Đối tượng ưu tiên lần này là các mem newbie , đội nhóm sẽ cố gắng 
+hướng dẫn từ những điều cơ bản nhất cho các anh em . Các bác có hưởng ứng không ạ? Cho xem cánh tay của các bạn 
+nào !!!  - Aki Chan 
+  
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+Trong serial lần này đi cùng anh chị em newbie mình xin được giới thiệu có sự tham gia góp mặt của một số anh em 
+tâm huyết. 
+ 
+1 . Anh Nguyen Le Anh Tu là thành viên sẽ cùng mình để đưa ra những bài viết chất lượng , hỗ trợ giải đáp thắc mắc 
+của mọi người . 
+ 
+2 . Tổ tư vấn tại chỗ. Hôm trước thông qua buổi khảo sát, đã có một số bác đang giao dịch bằng phương pháp 
+VolumeProfile và sẵn sàng chia sẻ ý kiến, kinh nghiệm giao dịch đó là những bác sau : 
+ 
+- Tlhb Tuilahoangbi 
+- Nguyễn Hoàng Quang 
+- Risker Dang 
+- Quang Hưng 
+- Tạ Quốc Huy 
+- Khanh Nguyen Kieu 
+- Văn Thông 
+- Dao Ngoc Huy 
+- Thanh Trung 
+- Phạm Việt Anh 
+ 
+Đề nghị mọi người cho xin tràng pháo tay để chào mừng tổ tư vấn tại chỗ nào 
+ 
+Các bạn đọc sách có những thắc mắc gì có thể viết ý kiến , câu hỏi xuống dưới đây nhé , để đội ngũ chúng mình có thêm 
+ý tưởng cho những bài viết hay và chất lượng hơn . 
+Chúc cả nhà tuần mới vui vẻ và giao dịch thắng lợi – Aki Chan  (VP) 
+-------------------------------------------------------------------------- 
+Các bạn hãy truy cập link FB group: FX NhatViet Group và gõ #volumprofileaz để vào link gốc của bài viết. 
+Link Nhóm: FX NhatViet Group 
+Link sách: Volume Profile  – pass chống trộm : fxnhatviet2020 
+MẸO: Cuối mỗi Phần của bài viết đều có kí tự VP/VPx/VP(x+1),.. -> Mình đã chèn link bài viết gốc vào đó 
+để ae tiện theo dõi lại khi cần. 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+Hôm nay sẽ tiếp tục chuỗi series "Đồng hành cùng Volume Profile" các bạn nhé. Để hình thành nên một Trader 
+thực thụ thì kiến thức là một yếu tố quan trọng, nhưng những nhận thức lại còn quan trọng hơn. Các bạn thử đọc và suy 
+ngẫm xem mình đã đi tới giai đoạn nào rồi và nếu có thể thì mình có rút ngắn được giai đoạn nào không?  Theo bạn giai 
+đoạn nào là quan trọng nhất? – Nguyen Le Anh Tu 
+PHẦN 1: HIỂU NGHỀ. 
+CÁC GIAI ĐOẠN HÌNH THÀNH CỦA MỘT TRADER 
+ 
+Giai đoạn 1: Không thành thạo một cách vô thức. 
+Đây là giai đoạn đầu tiên khi bạn bước vào thị trường và bắt đầu trade. Bạn nghĩ rằng đây là cách rất tốt để kiếm tiền vì 
+bạn nghe rất nhiều thứ về nó. Thật không may, nó giống như lần đầu tiên khi bạn thử lái một chiếc xe vậy, bạn nghĩ nó 
+thật dễ, thế nhưng nếu bạn đã học và biết lái bạn thấy giai đoạn học hỏi khó như thế nào. Giá cả trong thị trường cứ lên 
+rồi xuống. 
+ 
+Nó giống như việc bạn lần đầu tiên ngồi trước vô lăng, bạn sẽ nhanh chóng nhận ra rằng mình không hề biết mình phải 
+làm gì với nó. Bạn bước vào thị trường, nhìn giá lên xuống và cũng chẳng biết làm gì với nó, bạn giao dịch rất nhiều và 
+nhận về mình vô vàn rủi ro tiềm ẩn mà bạn không hề hay biết. Khi bạn mua thì giá giảm bạn hơi lo rồi bạn đổi lại, khi 
+bán giá lại đi lên … và cứ như thế mãi. Bạn muốn thoát ra khỏi cái vòng thua lỗ ấy bằng cách gia tăng khối lượng giao 
+dịch mỗi khi bạn cảm thấy “chắc ăn”, đôi khi bạn thắng và lấy lại hết số lỗ, thế nhưng rồi cuối cùng bạn lại kết thúc với 
+một đường vốn đi xuống trên bản tóm tắt tài khoản. Giai đoạn 1 bắt đầu như vậy và thường kéo dài khoảng vài tháng 
+đến 1 năm và rồi bạn nhanh chóng chuyển qua giai đoạn thứ hai. 
+ 
+Giai đoạn 2: Không thành thạo một cách có ý thức. 
+Giai đoạn hai chính thức bắt đầu khi bạn thấy rằng mình không thể nào trade với “một cái đầu trống không” như vậy 
+được. Bạn nhận ra rằng bạn là “nai tơ” không hề có chút kiến thức hay kỹ năng gì cả, để có thể trade tốt và có lợi nhuận 
+bạn cần học nhiều thứ hơn. Trong suốt giai đoạn này bạn sẽ mua các hệ thống, sách, đọc vô vàng tài liệu, website từ 
+đông sang tây từ bắc xuống nam. Và bạn bắt đầu công cuộc tìm kiếm “chén thánh” cho mình. Trong suốt khoảng thời 
+gian này bạn là một “tín đồ của hệ thống”bạn sẽ đổi từ phương pháp này tới phương pháp khác, từ hệ thống này sang hệ 
+thống khác, hàng tháng, hàng tuần hay thật chí là hàng ngày,bạn không bao giờ dùng theo một phương pháp hay hệ 
+thống nào đó đủ lâu để xem nó có thật sự mang lại lợi nhuận cho mình hay không. Cứ mỗi lần tiếp xúc với một indicator 
+mới, hệ thống mới, bạn luôn nghĩ lần này với cái này mình sẽ “chiến thắng thị trường” và sẽ tạo nên sự khác biệt, và 
+rằng mình đã tìm thấy bí mật, thấy “chén thánh”. 
+ 
+Bạn dùng đủ loại MA, Fibd, S/R, Pivots, Fractals, Divergence, DMI, ADX… và hàng trăm ngàn thứ khác nữa với hy 
+vọng rằng hệ thống “độc nhất vô nhị” của mình sẽ phát huy tác dụng. Với cái hệ thống “tự chế” đó bạn nghĩ rằng mình 
+sẽ là người bắt đáy, chộp đỉnh tài ba, bạn tin với indicator với những tham số mà bạn nghĩ ra sẽ tìm thấy chính xác nơi 
+mà giá sẽ đảo chiều và thế là bạn cứ ôm lấy những lệnh đang lỗ, hay thậm chí là add them vào vì bạn cho rằng mình 
+đúng.Bạn vào những group mà ở đó các Trader cứ ngày qua ngày khác vẫn kiếm được tiền và bạn tự hỏi tại sao điều đó 
+không xảy đến với mình – bạn hỏi vô số câu hỏi, mà thậm chí có rất nhiều câu khi đọc lại bạn thấy thật ngớ ngẩn. Và 
+sau bao nhiêu câu hỏi đó bạn kết luận rằng, những kẻ ngoài kia đều nói dối – họ không thể kiếm được ngần ấy tiền bởi 
+vì bạn cũng đã học như họ, làm như họ hay thậm chí bạn nghĩ mình còn học nhiều và làm nhiều hơn thế nhưng bạn 
+không kiếm được tiền, điều đó chứng tỏ là họ nói dối. Thế nhưng họ vẫn ở đó tài khoản của học vẫn ngày cứ tăng lên 
+trong khi của bạn thì ngược lại. 
+ 
+Bạn giống như một thiếu niên ở tuổi dậy thì – những trader thành công luôn sẵn lòng cho bạn những lời khuyên nhưng 
+bạn rất cứng đầu vì bạn nghĩ mình biết cái tốt nhất phải làm – bạn không chú ý gì tới lời họ thậm chí còn tăng đòn bẫy 
+lên, họ bảo rằng làm như thế là không nên, nhưng trong đầu bạn nghĩ mình biết điều tốt hơn. 
+Sau bao nhiêu hệ thống và Robot bạn nghĩ đến các dịch vụ cung cấp tín hiệu Realtime, cung cấp “chiến thuật từng phút” 
+từ ai đó mà bạn tin có thể giúp được mình, ấy thế nhưng kết quả vẫn không có gì thay đổi. Và cứ thế từ từ bạn sẽ ra khỏi 
+được giai đoạn này, có thể để kết thúc được nó bạn sẽ mất rất nhiều thời gian thậm chí là 2 hay 3 năm và đương nhiên đi 
+theo đó là các account của bạn. Tuy nhiên rất nhiều người từ bỏ khi không qua nổi giai đoạn này. 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+Giai đoạn 3: Thời kỳ “A HA! Tìm thấy rồi”. 
+ 
+Bạn chỉ có thể thật sự thoát khỏi giai đoạn hai khi mà bạn nhận ra rằng: không một Indicator, system hay robot nào có 
+thể giúp mình tìm thấy lợi nhuận thường xuyên trong thị trường. Rằng điều làm nên sự khác biệt không nằm ở hệ thống 
+mà nằm trong chính con người bạn. Bạn nhận ra rằng thận chí có thể kiếm tiền chỉ với 1 đường MA đơn giản và không 
+cần gì khác nữa NẾU bạn có được một cái đầu suy nghĩ đúng và phương pháp quản lý tiền hiệu quả. 
+ 
+Bạn bắt đầu đọc sách về tâm lý trong trading, và tìm ra cách mà một trader phải suy nghĩ khi họ trade. Và cuối cùng thời 
+khắc “A HA” đến với bạn. Thời khắc này tạo nên một sự kết nối được hình thành trong đầu bạn. Bạn nhận ra rằng, 
+không chỉ là bạn mà cho dù bất kỳ ai cũng không thể đoán biết được thị trường sẽ làm gì trong 10 giây tiếp theo chứ 
+đừng nói chi tới 20 phút. 
+ 
+Bạn bắt đầu gắn kết chặt chẽ với hệ thống mà bạn đã chọn phù hợp với cách trade của mình, bạn bắt đầu cảm thấy vui 
+vẻ và thoải mái hơn trong trading, và luôn xác định ngưỡng rủi ro mà mình có thể chấp nhận trong mỗi trade. Bạn bắt 
+đầu trade tất cả các tìn hiệu mà hệ thống cung cấp, với một xác suất thắng cao. Khi một trade bị lỗ bạn không trở nên 
+giận dữ hay sợ hãi bởi vì bạn biết rằng bạn không thể đoán trước được thị trường sẽ làm gì nên đó không phải là lỗi của 
+bạn – nếu một trade không tốt bạn sẽ thoát ra. Trade tiếp theo sẽ có một xác suất thắng cao hơn vì bạn biết rằng hệ 
+thống đơn giản của mình luôn luôn thắng. 
+ 
+Lúc này bạn nhận ra rằng, trading chỉ là một trờ chơi mà bạn chỉ phải làm một việc và một việc duy nhất – tuân thủ hết 
+tất cả các tín hiệu mà hệ thống cung cấp và trade hết các tín hiệu đó. Lúc này bạn thật sự học về sự ý nghĩa của phương 
+pháp quản lý tiền, tỷ lệ đòn bẩy, và tỷ lệ rủi ro tài khoản… và lúc này bạn thật sự thấy rằng những lời khuyên mà mình 
+nhận được trước kia thật sự có ý nghĩa, dù rằng lúc đó bạn phớt lờ, nhưng bây giờ bạn đã sẵn sàng. 
+Giai đoạn này kết thúc khi bạn thật sự thừa nhận rằng mình không thể nào đoán trước được thị trường. 
+ 
+Giai đoạn 4: Thành thạo một cách ý thức. 
+Bây giờ bạn vào trade bất kể lúc nào tín hiệu hệ thống báo cho bạn, bạn thua lỗ cũng dễ như bạn chiến thắng. Bạn bây 
+giờ để những trade lời cho thị trường đi tới điểm cuối cùng của nó và bạn dễ dàng thoát ra nhanh chóng trong những 
+giao dịch lỗ với sự tổn hại ít nhất cho tài khoản của mình. Bạn có thể hòa vốn phần lớn thời gian trade, có tuần bạn kiếm 
+được vài trăm đô và có tuần bạn lỗ vài trăm đô và nhìn chung bạn không bị mất tiền. 
+Có ngày bạn kiếm được 50 đô rồi lỗ 30 đô thế nhưng bạn không nghĩ rằng đó là thua lỗ bởi vì bạn biết rằng, rồi dần dần 
+số tiền sẽ quay lại với bạn, vì hệ thống của bạn kiếm được nhiều tiền hơn nó mất. 
+Và dần dần bạn sẽ thấy rằng mình kiếm được nhiều tiền hơn và kiếm tiền một cách thường xuyên hơn. 
+Giai đoạn này có thể sẽ kéo dài 6 tháng đến 2 năm và bạn sẽ bước qua giai đoạn 5. 
+ 
+Giai đoạn 5: Thành thạo một cách vô thức. 
+Bạn còn nhớ tôi so sánh trading với lái xe ở trên không? Bây giờ cũng giống như lái xe, khi bạn thành thạo, bạn chỉ việc 
+ngồi vào và trade 
+không chú ý nhiều đến mọi thứ khác và bạn đã thật sự bước vào giai đoạn vô thức. Việc kiếm được 100 pips 1 trade đối 
+với bạn trở nên dễ dàng và bình thường. Bạn làm chủ được cảm xúc của mình và tài khoản của bạn gia tăng nhanh 
+chóng. Bạn bắt đầu một phòng trade và mọi người lắng nghe bạn, họ hỏi bạn vô vàn câu hỏi và bạn cũng nhận ra mình 
+trong những câu hỏi đó cách đây một thời gian khi còn mắc kẹt ở giai đoạn 2, bạn biết rằng một vài người trong số họ sẽ 
+tới được nơi bạn đã tới, một vài người sẽ đi nhanh hơn số khác, nhưng sẽ có rất rất nhiều người sẽ vĩnh viễn kẹt lại ở 
+giai đoạn 2 và/ hoặc từ bỏ. Bây giờ bạn có thể ngẩng cao đầu và nói rằng: “I am a currency trader”. 
+Hãy cố ngảng cao đầu để làm những gì bạn thích và đam mê. (VP1) 
+ 
+Nguồn sưu tầm dựa theo “Đạo Trading”  
+– Nguyen Le Anh Tu 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 2: CHUẨN BỊ. 
+ 
+Sau 2 ngày ngâm nghĩ về các chặng đường để thành 1 trader thực thụ thì các bạn thấy hành trình đó quả là thật 
+nhiều ổ gà, ổ chó phải ko ??? 
+ 
+Để ko khiến các bạn phải đợi lâu hôm nay mình sẽ hướng dẫn mọi người những dụng cụ, hành trang để chuẩn bị trên 
+con đường chinh phục Market nào. 
+ 
+1. Phần mềm MT4, chắc khi biết đến trade thì không ai còn lạ gì MT4 phải không? Để chúng ta có thể vào lệnh chén 
+market. 
+ 
+2. Tradingview là công cụ phân tích và xuất bản các ý tưởng mà các trader hay dùng , và chúng ta cần nâng cấp lên tối 
+thiểu là bản Pro để khai thác được tác dụng tuyệt vời của Volume Profile phải ko nào ? 
+ 
+3. Một quyển sổ để ghi lại những nhật ký giao dịch của chúng ta , phân tích những gì ta nhìn thấy , lý do vào lệnh hay 
+điểm thoát lệnh hợp lý . 
+ 
+4 . Một bảng Exel để theo dõi lợi nhuận hay thiệt hại của chúng ta phải không nào? Mình có lập 1 bảng excel ai cần thì 
+lụm về nhé  
+ 
+Nào mọi người hãy chuẩn bị hành trang để lên đường thôi, tiến lên anh em ơi. (VP2) 
+ – Aki Chan 
+ 
+Để tải file excel này ae vui lòng truy cập link bên trên VP2: 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 3: QUẢN LÝ VỐN. 
+"Trên đời này có một điều chắc chắn là chẳng có gì chắc chắn cả " 
+Vậy nên Giao dịch Forex là một bài toán xác suất mà bản thân mình phải kiểm soát đc tỷ lệ lợi nhuận . 
+Với những bạn mới bước chân vào thị trường thì việc tìm đc một phương pháp là quan trọng, nhưng trước khi học được 
+cách kiếm tiền thì bạn cũng phải học cách giữ tiền để quản lý những đồng tiền mình đang có và kiếm thêm được. 
+ 
+Kể cả những lúc thua hay thắng cần có kỉ luật bản thân và quản lý số tiền của mình, cho dù một cơ hội qua đi nhưng bạn 
+vẫn còn đạn để chờ đợi 1 cơ hội khác cơ mà. Chứ nếu all in tất tay thì tâm lý căng thẳng đêm không thể nào chợp mắt 
+đc vì còn đang bận gồng lệnh, đến lúc có cơ hội thì túi lại rỗng tếch thì còn buồn nào buồn hơn nữa. 
+ 
+Công cuộc giao dịch của chúng ta giống như trò chơi bạn bốc những hòn ngẫu hứng giữa 5 viên bi xanh và 5 viên bi đỏ 
+vậy, tỷ lệ sẽ tương đương 50/50. Nhưng thay vì tỷ lệ 50:50 thì ta có thêm phân tích kĩ thuật, quản lý vốn, quản lý cảm 
+xúc của bản thân thì chúng ta đã đc tỷ lệ 70:30. 
+ 
+Việc đi lệnh khối lượng ra sao? mỗi lệnh bạn xác đinh mất bao nhiêu tiền? mất số tiền đó bạn cảm thấy vui vẻ, bình 
+thường hay bạn mất ăn mất ngủ? 
+ 
+Phương pháp quản lý vốn của bản thân mình là 1% cho mỗi lệnh, vị chi là bạn có 100 lần cơ hội, trong 100 lần cơ hội 
+đó mình lại chia ra những chặng đường tính theo tháng, hay tuần hoặc theo số lệnh rồi tổng kết từng quá trình xem bản 
+thân rút kinh nghiệm ra sao. 
+ 
+- Ví dụ: Tài khoản mình có 1000$ thì mỗi lệnh mình xác định cược 10$ 1 lệnh, bạn thấy thế nào? mỗi lệnh 10 $ thì bạn 
+cảm thấy mình có thể chấp nhận được, dù có mất 10$ nhưng bản thân mình không quá là lo lắng bận tâm phải không? 
+ 
+Dưới đây là phần mềm mình dùng để tính số tiền SL khi vào lệnh tương ứng với khối lượng bao nhiêu, mất bao nhiêu 
+pip, nếu ai chưa kiếm được cách tính thì mọi người tham khảo nhé. Hay lắm đấy.  
+ 
+Các bạn cho mình biết ý kiến của các bạn sẽ muốn quản lý vốn như thế nào nhé. (VP3) 
+– Aki Chan 
+ 
+ 
+Để xem ứng dụng này ae vui lòng mở điện thoại ra và truy cập ứng dụng CH Play đối với Android hoặc 
+Appstore với IOS nhé (Phần mềm “Stinu – from Black Tower Investments Ltd”) – Click vào link bên dưới nhé: 
+- 
+Android 
+- 
+IOS 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+Bài viết hôm nay chúng ta cùng thảo luận xem những lỗi dưới đây chúng ta có thường mắc phải trong giao dịch không 
+nhé.!!! Đặc biệt là với những Newbie như mình!!! – Nguyen Le Anh Tu 
+PHẦN 4: 10 LỖI THƯỜNG GẶP TRONG GIAO DỊCH. 
+10 Lỗi thường gặp trong giao dịch. 
+ 
+1. Quá lạm dụng indicator. 
+- Các indicator thì đều có những ưu điểm và nhược điểm của nó , nhưng chúng ta ko hiểu rõ tác dụng thì cũng như con 
+dao có thể cho ta tác dụng nhưng cũng có thể làm ta đứt tay . 
+ 
+2. Hệ thống Martingale, đúp lệnh, nhồi lệnh (DCA). 
+- Khi trong một chuỗi SL liên tục + vào lệnh với khối lượng lớn dần sẽ khiến cho tâm lý của bạn càng ngày càng tồi tệ . 
+ 
+3. Tự tin thái quá vào lệnh 
+- Giao dịch luôn là 1 bài toán xác suất , nên ko có gì chắc chắn 100% bạn sẽ dành chiến thắng cả , cho dù các yếu hợp 
+lưu lại có đẹp đến mấy thì bạn cũng chỉ có 70% chiến thắng mà thôi , còn 30 % nữa thuộc về SL sẽ mang bạn đi thật xa 
+.kaka 
+ 
+4. Sử dụng Khối lượng giao dịch lớn 
+- Khối lượng giao dịch lớn so với số vốn của bạn thì sao nhỉ ? khi thắng thì sẽ x2 x3 lần tài khoản trong thời gian ngắn , 
+nhưng nếu bạn ko biết quản lý khối lượng vào lệnh của mình sẽ khiến tài khoản của bạn đi về với cát bụi một cách 
+nhanh chóng. 
+ 
+5. Bạn nghĩ bạn luôn đúng 
+- Mỗi khi tài khoản hít SL bạn sẽ nghĩ lỗi này là do sàn, do trượt giá, do a b c ...x y z các lý do mà ko phải do lỗi của 
+bạn, bạn không chấp nhận mình sai. Bạn lại quên câu “Thị trường luôn đúng” 
+ 
+6. Không đặt SL 
+- Oh! Việc ko đặt SL thì làm sao nhỉ, đối với những newbie như chúng ta việc ko đặt SL giống với việc bạn mới tập đi 
+xe máy mà ko biết dùng chân phanh vậy , bùm một phát là bạn sẽ bị lao xuống sông ngay, hay hôn đít xe tải một cách 
+dễ dàng. 
+ 
+7. Đặt lệnh không có kế hoạch. 
+- Mỗi khi tâm trạng hưng phấn bạn sẽ nghĩ vào một lệnh cho vui , khi say cũng vác chart ra ngắm rồi vào lệnh cho vui 
+mà ko phân tích kĩ lưỡng , một kế hoạch cụ thể sẽ khiến bạn phải hối hận đó , nhưng hối hận thì đã muộn rồi , market đã 
+mang tài khoản của bạn đi thật xa và nó không trở lại đâu . 
+ 
+8. Nghe theo những tín hiệu một cách mù quáng 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+- Cứ thấy ai hô theo tín hiệu ngày lãi 1-5% 1 ngày, bạn sẽ nghĩ ồ thật là ngon ăn, theo luôn theo ngay, nhưng thấy người 
+ta vẫn có lãi đều đặn mà sao mình thì càng ngày càng héo úa. Kể cả khi bạn quá tự tin nghe lời của chuyên gia phân 
+tích, all in 1 lệnh nào đó.  
+Đó là một phương án tồi, hôm nay bạn sẽ x2 tài khoản nhưng ngày mai tài khoản của bạn cũng sẽ bay hơi theo cách 
+này.  
+Vậy, Sai như thế nào là đúng và Sai như thế nào là sai? Đó là Sai nhưng biết tại sao mình Sai thì nó ý nghĩa hơn việc khi 
+mà người ta hay nói rằng chết mà không biết tại sao chết, thế mới cay.  
+ 
+9. Thay đổi phương pháp liên tục 
+- Một phương pháp bạn mới test đc vài ngày thấy ko ổn, bạn lại lao đầu đi kiếm phương pháp khác mà chưa thực sự 
+hiểu hết phương pháp mà bạn đã dùng, thì đến những phương pháp khác thì bạn cũng như vậy mà thôi. Hãy tập cho 
+mình có tính kiên trì, theo đuổi 1 phương pháp đủ lâu để hiểu nó các bạn nhé! 
+- Việc này thật ra nó đi từ lối mòn của chúng ta, nếu theo dõi từ Phần 1 đến giờ có lẽ các bạn sẽ nhận ra? Vì sao chúng 
+ta liên tiếp thay đổi phương pháp giao dịch?  
+- Chúng ta phải luôn ghi nhớ thị trường là xác suất, vậy làm gì có phương pháp nào 100% đúng mà các bạn cứ mãi đi 
+tìm cái chén thánh này khi chỉ mới là newbie :D ,  
+- Và bản chất của newbie chính là gió chiều nào nghiên chiều đó, đơn cử khi thấy admin đăng lệnh chi tiết 1 hệ thống 
+đơn giản nào đó, ngon ăn, nhưng khi áp dụng bạn lại fail ?? Thế là bạn cho rằng phương pháp này chưa đúng hoặc là 
+còn bí kíp gì đấy do ông admin ổng không share hết nên mình chịu, bỏ qua thôi :D, thế là tiếp tục vòng tròn tìm kiếm rồi 
+tiếp tục thất bại cho đến khi nào bạn thực sự quay trở lại cái nơi đầu tiên mà bạn bắt đầu học trade để tìm hiểu nguyên 
+nhân. 
+10. Chọn sàn đểu 
+Việc chọn sàn rất là quan trọng, nếu sàn không uy tín sẽ khiến tài khoản bạn bốc hơi dần dần , hoặc thức ngày thức đêm 
+chăm tài khoản đến lúc có lãi mà không rút được tiền, bao công sức đổ sông đổ biển hết . (VP4) 
+– Nguyen Le Anh Tu 
+Chúng ta hãy cố gắng đừng dự đoán thị trường, hãy theo dõi phản ứng của thị trường, hãy giao dịch một cách có 
+sự chuẩn bị, ứng phó với thị trường như một trận chiến mà nơi đó bạn phải biết phòng thủ.  
+ 
+  
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 5: HIỂU VỀ HÀNH ĐỘNG GIÁ 
+ 
+- Hiểu về tại sao giá di chuyển ?  
+ 
+Theo các bạn tại sao giá lại di chuyển ? phần lớn thì mọi người đều có câu trả lời là  
+“Tại vì có nhiều người mua hơn người bán (và ngược lại)" , nhưng sai rồi á. Ngày trước mình cũng nghĩ như vậy đó và 
+đa phần ai cũng nghĩ giống vậy. 
+ 
+Điều thật sự làm cho giá dịch chuyển lại là sự mạnh mẽ hơn mang tính ‘hiếu chiến, hung hãn’. Nếu giá đi lên, thì lượng 
+người mua mạnh hơn (‘hung hãn’ hơn). Nếu giá đi xuống, thì lượng người bán mạnh hơn (hiếu chiến hơn).  
+ 
+Vậy ta sẽ thắc mắc ai là người hung hãn để giá có thể dịch chuyển mạnh như vậy ??? Không ai khác đó là các Big Boy, 
+các cá mập, nói đến Big Boy mọi người sẽ liên tưởng tới Big Mom trong One Piece phải không nào. Hem phải đâu nhé, 
+Big Boy là các tổ chức tài chính lớn trên thế giới, còn chúng ta chỉ là những con tép rêu tép đậu trên mép con mèo thôi, 
+nên thay vì đối đầu với các cá mập thì mình nên bấu víu vào vây cá mập mà đi theo dòng thôi, nhớ là đừng có đối đầu 
+với Big Boy nhé. Hoặc các bạn có thể đã từng nghe câu Theo dấu chân người khổng lồ (Follow the big players). 
+ 
+- Thế phải làm như thế nào để phát hiện các tay to ở đâu ư ??? Tôi sẽ chỉ cho các bạn thấy tại những khu vực như sau sẽ 
+có dấu chân Big Boy nhé  
+ 
+• Khu vực hành động giá đi ngang 
+• Hành vi khởi đầu 1 cách mạnh mẽ (hung hãn)  
+• Sự từ chối mạnh mẽ (của giá cao hơn hoặc thấp hơn) 
+ 
+Đó là những chỗ mà các tay cá mập đang mai phục chúng ta, đã bao lần mà bạn thấy giá vừa cắn SL xong đi đúng 
+hướng , giá đang chuẩn bị xuống mà làm một phát ra cây nến lớn là mình bay ngay tài khoản chưa ...??? 
+Dưới đây là TOP cá mập mọi người xem để tham khảo nhé: (VP5) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+– Aki Chan 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 6: KHU VỰC HÀNH ĐỘNG GIÁ ĐI NGANG 
+Hello các tình yêu nha. 
+ 
+Hôm nay chúng ta lại tiếp tục với phần tiếp theo của Đồng hành cùng Volume Profile nhoa. 
+ 
+Hôm nay mình sẽ tìm hiểu về KHU VỰC HÀNH ĐỘNG GIÁ ĐI NGANG nhé. 
+ 
+Khu vực giá đi ngang thì là như thế nào nhỉ ??? Giá đi ngang là giá đi theo chiều ngang chứ còn là gì nữa. Hihi , thôi 
+chúng ta vào chủ đề chính thôi nào ! 
+ 
+Như buổi trước chúng ta đã nói tới những tay to phải không, những tay to luôn khiến chúng ta phải để phòng và dè 
+chừng. Chúng ta có thể tìm thấy họ ở đâu ? Chính là những khu vực hành động giá đi ngang đó là những tay to họ có thể 
+đang tích lũy (gom hàng) từ từ và kín đáo cho các lệnh giao dịch của mình là ở hành động giá đi ngang.  
+ 
+Tại đây, họ giấu hành vi của họ một cách hoàn hảo. Vì vậy, lần sau mà bạn thấy một kênh giá đi ngang thì đừng cho là 
+nó nhàm chán và không có gì xảy ra ở đó nha. Bạn đã nhầm nhọt sang trồng trọt rồi đó. Hành động giá đi ngang là nơi 
+mà các ông lớn đang sẵn sàng trỗi dậy. Đó là lý do tại sao những vùng giá đi ngang là quan trọng rồi nhé. 
+ 
+Túm cái váy lại, ấy lộn túm lại là: Tìm kiếm các khu vực hành động giá đi ngang. Đó là những nơi rất quan trọng bởi vì 
+các tổ chức đang đặt lệnh gom hàng tích lũy ở đó. Luôn theo dõi các khu vực như vậy, bất kể bạn sử dụng khung thời 
+gian nào. (VP6) 
+– Aki Chan 
+ 
+Bạn sẽ không thành công nếu bạn chỉ biết đứng nhìn, người khác đang làm việc của họ còn bạn đang nhìn thời 
+gian của bạn trôi qua ! – Hãy hành động. 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 7: HÀNH VI KHỞI ĐẦU MỘT CÁCH MẠNH MẼ VÀ SỰ TỪ CHỐI MẠNH MẼ 
+Xin chào các bác, lại là e Aki đây. Hôm nay e sẽ gửi tới các bác kiến thức về Hành vi khởi đầu một cách mạnh mẽ và 
+Sự từ chối mạnh mẽ. 
+Như hôm trước chúng ta đã thấy ở các vùng giá đi ngang là sự lộng hành gom hàng của cá mập, cá sấu ... chẳng nhẽ 
+gom xong thì để đó thôi ah ??? No no, sau khi gom đủ hàng xong là họ đẩy thuyền đi xa bờ chứ làm gì nữa phải không 
+nhỉ ??? – Aki Chan 
+HÀNH VI KHỞI ĐẦU MỘT CÁCH MẠNH MẼ 
+ 
+Hành vi khởi đầu một cách mạnh mẽ này cơ bản là một hành động giá quan trọng hoặc là một xu hướng. Nó 
+được gây ra bởi những người mua mạnh mẽ đẩy giá lên cao hơn hoặc những người bán mạnh mẽ đẩy giá xuống 
+thấp hơn. Loại mua bán mạnh mẽ như thế này thường xảy ra sau khi hành động giá đi ngang. 
+ 
+Các bác cứ để ý thấy là sau mỗi một đợt sóng đi ngang thì kéo theo sau là một sự bung lụa của thị trường, đó là 
+những lúc con thuyền bắt đầu rời bến đưa chúng ta đi xa bờ. Mà khả năng là xa mãi xa luôn, phải rất lâu mới 
+được hồi hương. Hoặc có khi là đi mãi không về, nên các bác phải nhớ là thắt dây phao SL vào cẩn thận trước 
+khi lên thuyền nhé, nhỡ ngược sóng thì ta sẽ lội quay lại bờ một cách dễ dàng hay ít nhất là còn sống. 
+SỰ TỪ CHỐI MẠNH MẼ 
+ 
+Sự từ chối mạnh mẽ ở mức giá cao hơn hoặc thấp hơn là một sự đảo ngược giá đột ngột. Được hình thành khi 
+giá đi một chiều một cách mạnh mẽ và sau đó đảo chiều nhanh chóng ở cùng sự mạnh mẽ và tốc độ nhưng đi 
+theo hướng khác. Điều xảy ra là một bên của thị trường (ví dụ người mua) rất mạnh mẽ và di chuyển giá theo 
+một đường. Sau đó, nó đụng độ với phía bên kia (ví dụ người bán mạnh) đột nhiên trở nên mạnh mẽ hơn và 
+thậm chí hung hãn hơn. Vì vậy, giá đảo chiều nhanh, và bên mạnh hơn tiếp quản. 
+ 
+Ví Dụ như em đi buôn cậu Vàng đi, e thu gom với giá 16, 17 ,18 đô/ kg hy vọng khi cậu Vàng lên 30 đô/kg thì e 
+sẽ bán. Nhưng đời không như mơ , ông hàng xóm nhà cũng chăn cậu Vàng thấy e mua ở giá 18 đô /kg nên ông 
+ấy đổ bán một đàn cậu Vàng . Khi mà số lượng bán ồ ạt nên giá sẽ giảm xuống. Ôi đời thật đau khổ ! e đã bị 
+dòng đời cuốn đi nên e đành bán tháo cậu Vàng để thu hồi vốn . Thế là e đã bị lỗ chổng vó rồi. Điều này sẽ liên 
+quan tới Cung - Cầu, Khi Cung vượt quá Cầu => giá sẽ giảm và ngược lại.  
+ Tổng kết Phần 6 và bài hôm nay thì mọi người cần nắm được những ý như sau: 
+ 
+Thị trường đi ngang <=> Hành vi khởi đầu một cách mạnh mẽ (Bung lụa) <=> Sự từ chối mạnh mẽ <=> 
+Thị trường đi ngang.  
+ 
+Nó là vòng tuần hoàn liên hồi mà trò chơi xác suất này đã tạo ra, mọi người cần phải nắm bắt được thị trường 
+đang ở đâu để có cách ứng xử ấy lộn, để có cách mần thịt thị trường. (VP7) 
+– Aki Chan 
+Các bạn hãy xem minh họa bên dưới nhé 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 8: CHIẾN LƯỢC GIAO DỊCH 1: HỖ TRỢ THÀNH KHÁNG CỰ (VÀ NGƯỢC LẠI) 
+Chào mừng các bạn tiếp tục đến với phần tiếp theo của seri Drama dài tập “Đồng hành cùng Volume Profile” 
+Hôm nay mình xin chia sẻ với các bạn đôi điều về Kháng cự, hỗ trợ và Chiến lược giao dịch hỗ trợ thành kháng cự 
+(và ngược lại). Cùng vào bài học nhé! 
+ 
+Hỗ trợ và Kháng cự là một trong những kỹ thuật được sử dụng nhiều nhất trong phân tích kỹ thuật. Nó xác định các 
+mức giá trong lịch sử đã phản ứng bằng cách hồi lại hoặc ít nhất là bằng cách chậm lại và hành vi giá trước đó ở các 
+mức này có thể là điểm bắt đầu cho hành vi giá trong tương lai. Có nhiều cách khác nhau để xác định các mức độ này và 
+áp dụng vào trong giao dịch. Khung thời gian càng cao, các mức độ càng trở nên phù hợp hơn, độ tin cậy cao hơn. 
+ 
++ Vùng kháng cự: Là đường nối lần lượt các đỉnh giá. Vùng mà áp lực bán chiếm ưu thế so với áp lực mua. Phần lớn 
+các Trader sẽ mở vị trí bán khi giá tiệm cận vùng kháng cự. 
++ Vùng hỗ trợ: Là đường nối các điểm đáy giá. Vùng mà áp lực mua chiếm ưu thế so với áp lực bán. Vùng này có thể 
+coi là phù hợp để mở vị trí mua. Phần lớn các Trader ưa thích vai trò là người mua khi giá tiệm cận vùng hỗ trợ. 
+ 
+Những Lưu Ý Quan Trọng Khi Xác Định Các Mức/Vùng Hỗ Trợ và Kháng Cự 
+ 
+- Kháng cự, hỗ trợ là một vùng giá. 
+- Đừng phức tạp hóa việc vẽ hỗ trợ và kháng cự, vì dù sao những mức này cũng chỉ là tương đối. Chúng có thể bị phá 
+vỡ trong tương lai. 
+- Hãy cố gắng xác định hỗ trợ và kháng cự ở các đồ thị thời gian dài trước (ngày, tuần, tháng), vì chúng có độ tin cậy 
+cao hơn rất nhiều so với các ngưỡng ở đồ thị thời gian ngắn như 1 giờ, 30 phút, hay 15 phút. 
+- Các mức/vùng hỗ trợ và kháng cự càng sát hiện tại thì càng đáng tin cậy. Vì thế, hãy luôn theo dõi và điều chỉnh các 
+mức/vùng hỗ trợ và kháng cự sao cho phù hợp với diễn biến mới nhất của thị trường. 
+ 
+CHIẾN LƯỢC 1: KHÁNG CỰ TRỞ THÀNH HỖ TRỢ (VÀ NGƯỢC LẠI) 
+ 
+1. Để xác định thiết lập này, trước tiên bạn cần xem giá phản ứng mạnh hoặc bật ra khỏi một số khu vực trong biểu đồ. 
+Phản ứng mạnh mẽ này chỉ ra rằng có sự hỗ trợ hoặc kháng cự mạnh trong khu vực. 
+ 
+2. Một phản ứng lớn là đủ nhưng hai hoặc nhiều phản ứng mạnh thậm chí còn tốt hơn. Bằng cách này bạn có thể chắc 
+chắn rằng có một vùng hỗ trợ hoặc kháng cự thực sự mạnh mẽ. 
+ 
+3. Sau khi phát hiện ra một khu vực mạnh như vậy, bạn cần đợi giá đi qua nó. Bạn sẽ muốn thấy sự hỗ trợ hoặc kháng 
+cự mạnh mẽ này bị phá vỡ. 
+ 
+4. Mặc dù hỗ trợ / kháng cự đã bị phá vỡ, nó vẫn rất quan trọng và mạnh mẽ. Lý do là phá vỡ một vùng như vậy đòi hỏi 
+rất nhiều nỗ lực và khối lượng của người mua hoặc người bán mạnh. Khu vực này sẽ được "bảo vệ" một lần nữa. 
+Đây là cách hỗ trợ trở thành kháng cự và kháng cự trở thành hỗ trợ. 
+ 
+5. Khi bạn xác định mức hỗ trợ trở thành mức kháng cự (hoặc mức kháng cự trở thành mức hỗ trợ), bạn chờ giá quay 
+trở lại khu vực này và đặt lệnh giao dịch của bạn từ chỗ đó. 
+6. Thiết lập này hoạt động cho tất cả các khung thời gian. (VP8)                                                     – Nguyen Le Anh Tu 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+Các bạn xem ví dụ bên dưới để hiểu rõ hơn nhé  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 9: CHIẾN LƯỢC 2: OPEN-DRIVE (TẠM DỊCH: MỞ BÁT) 
+ 
+Good morning cả nhà!! Chào mừng các bạn tiếp tục đến với phần tiếp theo của seri Drama dài tập “Đồng hành cùng 
+Volume Profile” phần 9. 
+ 
+Ở phần trước mình đã giới thiệu về cách đánh với hỗ trợ và kháng cự. Không biết các bạn đã thực hành thành thạo và 
+kiếm dc đô la ($) vào ví của mình chưa nhỉ ?. Nếu bạn nào đã có profit rồi thì comment bên dưới chia sẻ niềm vui với 
+nhau nhé. 
+ 
+Tiếp tục kiến thức trong siêu phẩm Volume Profile thì hôm nay sẽ là một thế đánh mới, một chiến lược mới, cũng bắt 
+nguồn từ những thứ giản đơn và áp dụng vào thực chiến cũng rất đơn giản. Các bạn hãy luyện tập thật nhiều, backtest 
+thật nhiều nhé.!!! – Nguyen Le Anh Tu 
+ 
+CHIẾN LƯỢC 2: OPEN-DRIVE (TẠM DỊCH: MỞ BÁT) 
+ 
+- Chiến lược “mở bát” dựa trên sự biến động giá một chiều đột ngột và mạnh mẽ. Điều rất quan trọng đó là việc di 
+chuyển một chiều. Điều này có nghĩa là giá được đẩy lên mạnh mẽ và ổn định theo một hướng. 
+ 
+- Mở bát xảy ra hầu hết là sau khi hành động giá đi ngang (kênh giá nhỏ) hoặc bạn cũng có thể phát hiện ra nó khi bắt 
+đầu phiên giao dịch. 
+ 
+- Nếu “mở bát” xảy ra sau khi hành động giá đi ngang, điều đó cho thấy rằng người mua hoặc người bán mạnh đang tích 
+lũy lệnh giao dịch trong hành động giá đi ngang và sau đó họ bắt đầu mua hoặc bán mạnh mẽ để di chuyển giá. 
+ 
+- Nếu bạn phát hiện biến động giá một phía khi bắt đầu phiên giao dịch (Châu Á, EU hoặc Mỹ), điều đó sẽ cho bạn biết 
+hướng đi chung trong phiên giao dịch này sẽ là gì. 
+ 
+- Điều quan trọng nhất là nơi bắt đầu hoạt động mua hoặc bán mạnh. Nếu người mua mạnh khởi động “mở bát”, thì giá 
+sẽ tăng lên và vùng mà nến mua mạnh được bắt đầu là vùng hỗ trợ mạnh mẽ. Nếu “mở bát” được bắt đầu bởi những 
+người bán mạnh thì giá bắn xuống, và vùng mà ngọn nến bán mạnh bắt đầu là vùng kháng cự mạnh mẽ. 
+ 
+- Một trường hợp khác nữa là khi thị trường mở cửa sau cuối tuần với hoạt động bán một phía tạo ra một sự “mở bát”. 
+Sau khi giá lấp GAP (khoảng trống tạo ra do giá đã nhảy), bạn có thể thấy rằng nó đã quay trở lại để kiểm tra khu vực 
+nơi “mở bát” bắt đầu. Đây là một mức kháng cự mạnh. (xem hình cuối) – (Nguồn: “Volume Profile – The Insiders 
+Guide to Trading_FXNhatViet”)  (VP9) 
+– Nguyen Le Anh Tu 
+ 
+Các bạn hãy xem các ví dụ bên dưới để hiểu rõ hơn nhé. 
+  
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+  
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 10: CHIẾN LƯỢC 3: AB=CD 
+Xin chào các anh em, hôm nay các anh em giao dịch có tốt không ?  
+ 
+Để không làm các anh em phải đợi lâu hôm nay, em lại lên sóng phần tiếp theo của Series “Đồng hành cùng Volume 
+Profile” 
+ 
+CHIẾN LƯỢC 3: AB=CD 
+ 
+Chiến lược này hơi khác so với tất cả các chiến lược khác mà tôi sử dụng. Lý do là nó dựa nhiều vào tâm lý thị trường 
+hơn là dựa trên hoạt động của các tổ chức tài chính lớn. Cá nhân tôi sử dụng nó như một sự xác nhận cho các chiến lược 
+chính của mình (dựa trên bank trader và khối lượng). Tuy nhiên, đây là một chiến lược rất tốt ngay cả khi bạn sử dụng 
+nó như một chiến lược độc lập. 
+ 
+Ý tưởng chính đằng sau nó là thị trường di chuyển theo một loại sóng. Các mức cao/thấp của các sóng hoặc dao động 
+sóng có tên (sóng A, B, C và D). Đại loại như: 
+ 
+• Khoảng cách từ A đến B là khoảng cách từ điểm xoay (swing point) thứ nhất đến điểm thứ hai. 
+• Sóng C được hình thành nếu có một sóng truy hồi ít nhất 50% đến khoảng cách từ AB. Tuy nhiên, giá không được 
+vượt qua sóng A. 
+• Sóng D được hình thành cùng khoảng cách từ sóng C, cũng như sóng A là từ sóng B. Do đó mẫu này được gọi là AB 
+= CD. Chiều dài AB có cùng khoảng cách pip với chiều dài CD. 
+• Nếu đó là dấu hiệu tăng giá (bullish) AB = CD, thì bạn đặt lệnh buy tại D. Nếu đó là dấu hiệu giảm giá (bearish) AB = 
+CD, thì bạn đặt lệnh sell tại D  (VP10) 
+– Aki Chan 
+ 
+Các bạn hãy xem các hình minh họa bên dưới nhé 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+Diễn giải nội dung trong hình vì có thể nó hơi bé: Như các bác thấy ta có thể dùng fibonanci để đo tỷ lệ sóng 
+hồi của các con sóng. Lấy AB là sóng ban đầu, tiếp theo sóng BC hồi 50-60% so với AB. Tiếp theo ta có thể tính được 
+khoảng giá sóng đẩy CD sẽ chạy khoảng bằng AB, ta có thể vào lệnh buy limit tại D và TP tại Swing B, OK thế là ăn 
+tiền. – Aki Chan 
+ 
+  
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+PHẦN 11: CHIẾN LƯỢC 4: MỞ CỬA PHIÊN 
+ 
+Hề lô, hề lô, lồ hê ..... Lại là Bi đây (ấy nhầm lại là Tú đây, copy bản quyền của ad Bi 1 xíu coi có được nhiều TYM 
+nhiều LIKE ko… he he) 
+ 
+Một tuần vừa qua vì một số công việc riêng nên mình không có thời gian viết bài tổng hợp kiến thức từ cuốn sách 
+Volume Profile. Hôm nay mình lại tiếp tục các bạn nhé. Thời gian qua, rất cảm ơn các bạn đã luôn đồng hành cùng 
+mình và mod Aki Chan qua những bài viết không những về Volume Profile nói riêng mà còn các kiến thức thực chiến 
+của các ad trong nhóm nói chung. Mong rằng các bạn sẽ tiếp tục đón nhận những bài viết, những kiến thức, những chia 
+sẻ từ các mod, các ad trong nhóm FX Nhật Việt nhiều hơn nữa !!!! 
+ 
+Hôm qua vừa ăn được con hàng cũng dựa theo cuốn sách Volume Profile nên hôm nay mình tóm tắt luôn chiến lược 
+tiếp theo nhé. – Nguyen Le Anh Tu 
+ 
+CHIẾN LƯỢC 4: MỞ CỬA PHIÊN 
+ 
+“Có 3 phiên giao dịch là phiên Á, phiên Âu và phiên Mỹ. Tên gọi của mỗi phiên cho biết phần lớn số tiền hiện được 
+giao dịch. Thời hạn phiên được xác định bằng giờ mở cửa của các sàn giao dịch tài chính lớn nhất trong khu vực nhất 
+định. Phiên giao dịch châu Á bắt đầu bằng việc mở sàn giao dịch Tokyo, phiên châu Âu bắt đầu bằng phiên giao dịch 
+sàn London và phiên Mỹ bắt đầu vào lúc mở cửa giao dịch sàn New York. 
+ 
+Nó khá hữu ích cho bạn để đánh dấu các phiên để mở các biểu đồ phù hợp. Đây chính là định hướng cho thị trường hoạt 
+động giao dịch mạnh vào lúc mở phiên đó. Với điều này, bạn có thể nhận ra động thái thị trường của mỗi phiên giao 
+dịch. 
+ 
+Mỗi khi mở phiên mỗi thị trường thì đây không chỉ là điểm định hướng tốt cho thị trường mà nó còn góp phần giúp xác 
+định mức hỗ trợ/kháng cự. Nếu một phiên giao dịch bắt đầu và giá giảm, thì điểm mở phiên sẽ trở thành vùng kháng cự. 
+Mặt khác, nếu phiên bắt đầu với một động thái tăng, thì điểm mở phiên trở thành hỗ trợ. 
+ 
+Tôi không thực sự giao dịch vào mỗi đầu mở cửa phiên tại các vùng hỗ trợ và kháng cự như một chiến lược độc lập của 
+mình, nhưng đó là một bổ sung tuyệt vời và nó cũng là một xác nhận khác cho chiến lược ưa thích của tôi. Hãy nhớ 
+rằng, càng nhiều điểm xác nhận cho các mức hỗ trợ/kháng cự thì càng tốt.” (Nguồn: “Volume Profile – The Insiders 
+Guide to Trading_FXNhatViet”)  (VP11) 
+– Nguyen Le Anh Tu 
+ 
+Các bạn hãy xem các hình minh họa bên dưới nhé 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+ 
+CÒN TIẾP………COMING SOON 
+ 
+ 
+ĐỪNG VỘI TẮT, BÊN DƯỚI CÒN MỘT SỐ VÍ DỤ PP ÁP DỤNG VOLUME PROFILE NỮA NHÉ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+Một Số Chia Sẻ Giao Dịch Volume Profile Kết Hợp Với Break Out Trendline (Phá Vỡ Đường Xu 
+Hướng) 
+Từ FB: bạn SG Hiếu Trần 
+Phương pháp này khá đơn giản, chỉ cần có 2 yếu tố mà thôi: 
+ 
+1. Giá break trendline 
+2. Xuất hiện nến đảo chiều vùng POC 
+ 
+Sau khi 2 yếu tố trên xuất hiện thì đặt limit tại vùng POC.  
+ 
+Mọi người tham khảo và đóng góp ý kiến dùm em nhé – SG Hiếu Trần 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+  
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+Vui lòng bấm vào đây để truy cập bài viết gốc: Chia sẻ Volume Profile 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+Hôm qua sau khi bác SG Hiếu Trần chia sẻ phương pháp kết hợp giữa Volume profile và trendline thì em đã backtest và 
+thực chiến. Kết quả là 6 lệnh thắng và 2 lệnh thua. Hôm nay e viết bài review để anh em có động lực backtest phương 
+pháp và hoàn thiện nó hơn dành cho bản thân. 
+Một lần nữa xin cảm ơn bác SG Hiếu Trần rất nhiều. thả tym cho bác 1000 cái. – Nguyen Le Anh Tu 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+ 
+ 
+ĐỒNG HÀNH CÙNG VOLUME PROFILE – FX NHATVIET GROUP 
+ 
+Người đồng hành chính: Aki Chan – Nguyen Le Anh Tu 
+ 
+ 
+Vui lòng bấm vào đây để truy cập bài viết gốc: Review Volume Profile  
+ 
+ 
+ 

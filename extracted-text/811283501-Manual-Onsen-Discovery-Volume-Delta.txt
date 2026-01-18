@@ -1,0 +1,257 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+:: Strategy Trader ::  
+Onsen Discovery Volume Delta 
+ (Works with other Z’s indicator) 
+ 
+ 
+ 
+ 
+ 
+ 
+Onsen Discovery Volume Delta is very powerful tool that detects price 
+pullback and reversal. In combination with market structure & levels, SnR 
+levels and key fib levels such 0.5, 0.61, 0.71 & 0.79 may provide excellent and 
+pinpoint entry opportunities
+ 
+■ What is Onsen Discovery Volume Delta and the logic behind it? 
+Onsen Discovery Volume Delta includes divergence, price-volume movement, positive and 
+negative trend in the market. Divergence is defined as a case when the price of an asset is moving 
+in the opposite direction of a technical indicator, such as Onsen delta divergence. For example, 
+the asset price is moving up, but the Onsen delta line is moving in the opposite direction. The 
+opposite situation is also divergence.  
+Divergences are used to an attempt to determine, if a trend is getting weaker, which may lead to a 
+trend reversal or continuation. 
+In order for a divergence to exist, the price must have either formed one of the following: 
+    Higher high than the previous high 
+    Lower low than the previous low 
+    Double Top 
+Double Bottom 
+There are two types of divergences: 
+    Regular divergence 
+    Hidden divergence 
+Divergence doesn’t mean price response immediately. Some tines it reacts immediately and 
+sometimes it takes multiple periods. Understanding the market levels, structures and institutional 
+sentiments are vital. 
+To understand the divergence better, please follow the following videos: 
+https://www.youtube.com/watch?v=JXSJDE3EzN8 
+https://www.youtube.com/watch?v=TxWaV_ttgwg&t=2940s 
+Market structure: 
+https://www.youtube.com/watch?v=el9lIuTy-fw 
+Market levels:  
+https://www.youtube.com/watch?v=xMzu2QDgCD0 
+https://www.youtube.com/channel/UC9HMaJepNP1XoAUeRAz6bIA 
+ 
+ 
+  
+ 
+ 
+Please do not share this file outside of Zeiierman’s community.  
+ 
+Note: Please check the Z’s VIP room & currency trading room for more 
+examples from the live market and go through with those recommended 
+educational contents to understand the market makers sentiment & increase 
+accuracy of onsen delta divergence. 
+ 
+Onsen Hasan 
+Equity & Currency Trader 
+ 
+My settings: Not required. Everyone should have his or her own trading strategies. The following 
+settings are based on my H1 TF strategy and h1, h4 or higher TFs work very well.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Example 1: NQI H1 Bullish Regular, Hidden & Bearish Regular Divergence 
+Initially price was in a downtrend and if we look below to the Onsen Discovery the bearish 
+momentum is significant, which is supporting the downtrend. However, from Thursday the 
+negative or bearish Discovery volume was fading out. On Friday, negative delta barely makes a 
+move. At the same time price has created double bottom, nice long trade here. If we follow, the 
+chart we have clearly identify the entire price move based the Onsen Discovery Volume Delta. 
+ 
+Example 2: WTI H1 Bearish Regular & Hidden Divergence 
+https://www.tradingview.com/x/C7TakSJP/ 
+Divergence often indicates the trend reversal after a long-term trend. In the following example, 
+market makes a typical 3 pushes to the top and trend strength was fading (same scenario could 
+occur for the downtrend). Meanwhile, Onsen Discovery Volume Delta identifies a regular bearish 
+divergence (price makes higher high but Onsen delta makes lower low) and price breaks the 
+previous high. In the pullback there is another divergence has taken place, which is hidden bearish 
+divergence (2nd down arrow) 
+ 
+ 
+Two possible entries. Second entry is after breaking the structure 
+ 
+ 
+Example 3: AUDUSD H1 Bullish Regular & Hidden Divergence 
+https://www.tradingview.com/x/gHBjjDja/ 
+Divergence often indicates the trend reversal after a long-term trend. In the following example, 
+market makes a typical 3 pushes to the bottom and trend strength was fading. Meanwhile, Onsen 
+Discovery Volume Delta identifies a regular bullish divergence (price makes lower low but onsen 
+delta creates higher high) and price breaks the previous low. In the pullback there is another 
+divergence has taken place, which is hidden bullish divergence (2nd down arrow) 
+ 
+ 
+ 
+ 
+ 
+ 
+Two possible entries. Second entry is after breaking the structure 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Example 4: SPX & DE30 H1 Bearish & Bullish Divergence 
+https://www.tradingview.com/x/TvnkTDuL/ 
+Divergence does not always response immediately. Based on the market condition, structural 
+level, market fundamental and son on, it may response immediately or later. In the lowing 
+example the bearish divergence reacts almost immediately, while the bullish divergence has to 
+wait until the consolidation period to brake and price filed to continue to fall (wick rejection). 
+ 
+  
+Similar situaton with the DE30 
+ 
+Note: In the settings, we can modify Onsen Discovery as a line graph, dots, histogram etc.  
+ 
+ 
+ 
+ 
+ 
+Example 5: NZDUSD H1 Bullish Divergence 
+NU at previous week low and YL. Diverging since 26th. London opening hour creates a doji 
+that indicates weak selling momentum. In-lining  with buy/sell and Onsen Discovery Volume 
+Delta. 
+ 
+and it’s been diverging for a few days 
+ 
+ 
+Therefore, it is important to check how the overall price and divergence are associating together 
+in the last few days.  
+ 
+ 
+ 
+ 
+ 
+ 
+Example 6: EURCAD H1 Bearish Divergence 
+https://www.tradingview.com/x/pFHibjPz/ 
+in the Asian session, price purged the buy side liquidity and relative equal highs from 22 and 
+23rd Feb. Other confluences are multiple wick rejections at previous day's high and round 
+number. Now looking at the delta divergence, it is in-lining with those confluences and showing 
+bearish divergence. Thus, this is a solid divergence. 
+ 
+ 
+Example 7: GBPUSD H1 Bearish Divergence 
+In combination with onsen FX algo and onsen delta divergence. 
+ADR + Exhausted Volume + Delta Dvg
+ 
+[Please refer to the Onsen FX algo manual and the currency trading room for better 
+understanding] 
+ 
+ 
+Example 8: BTC M5 Bearish Divergence 
+Price has taken out the previous buy side liquidity, and created a double top.  
+ 
+BTC on Daily chart. Notice that Onsen Discovery Volume Delta predicted the bearish 
+sentiment after the bullish trend.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Example 9: Gold H4 Divergence 
+https://www.tradingview.com/x/T7pFNYXO/ 
+Notice that how powerful and accurate when we combine it with the structural levels, SnR and 
+Fib levels. 5 divergences in H4 time frame with almost no draw down.  
+ 
+Gold M15: Bullish divergence and long opportunity after the structural breakout. Onsen 
+Discovery Volume Delta has been diverging in respect to the price move.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Example 10: AAPL H1 Bullish Divergence 
+https://www.tradingview.com/x/3OUuEclo/ 
+Bullish divergence at support level. How cool is that! 
+ 
+Example 11: AAPL H1 Bullish Divergence 
+https://www.tradingview.com/x/mCckVR1i/ 
+Onsen Discovery Volume Delta most often can identify a possible trend reversal. Moreover, 
+with Fib levels and in line with onsen delta can provide excellent entry accuracy. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Example 12: Discovery Trend Following 
+Here is an example when we have a sustain/strong trend. Every time Onsen Discovery Delta 
+depletes near to the 0.0 line the initial trend starts and look at the price, it stays sideways or not 
+showing enough volatility on the opposite side. In this example, we have noticed 4 impulses from 
+the negative delta, which means negative or bearish trend (and of course we could have 
+participated in the trend after every Discovery pullback). Currently, Discovery is fluctuating at 
+0.0 line and no significant positive or negative delta. Which means, if we see positive delta is 
+building momentum, a new trend or deeper retrenchment will establish. 
+ 
+ 
+ 
+ 
+ 
+ 
+Example 13: Detecting manipulation  
+As Delta is extremely bullish and price is consolidating. In some cases, price will move away to 
+the opposite direction and trapping traders to the wrong side of the market. If we see a sudden 
+drop of a price then high probability that price will head to the North unless equal force from 
+negative delta. 
+ 
+ 
+ 
+ 
+ 
+Good Luck! 

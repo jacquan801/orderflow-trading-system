@@ -1,0 +1,134 @@
+Contents 
+* Starting and Closing BellTPO Software (Section 1,2) 
+* Procedure to load Default BellTPO Workspace (Section 3) 
+* Beginner’s video links Blog Link (Section 4,5) 
+* Trouble shooting Common issues (Section 6) 
+* Solving OrderFlow Chart Issues (Section 6a) 
+* Missing TPOs (Section 6b) 
+* Stopping Rdelta Sound (Section 7) 
+* Workspace Backup Restore (Section 8) 
+* Antivirus Settings (Section 9) 
+* Installations/Re Installations Licensing PC Change (Section 10) 
+ 
+Section 1. 
+How to Start 
+Double click on Ninja Trader8 (64-bit) 
+Ninja control centre and Charts (workspace) will open 
+----------------------------------------------------------------------- 
+Section 2. 
+ How to Close Ninja 
+1. Do not close Charts First 
+2. Always close "Ninja 8" Control Centre First but 
+ "Save work space" while closing, Press on “Yes” Button 
+If you Close Charts first by mistake 
+Click on “No to all" button While Closing Ninja 
+------------------------------------------------------------------------ 
+Section 3. 
+ Procedure to load Default "BellTPO Workspace"  
+If "Charts\BellTPO Workspace” does not open automatically 
+ Do the following 
+1. Close "Ninja 8" (if opened) 
+2. Search for "BellTPOInstall.exe" file in (Shortcut may be on your Desktop)  
+3. Rt click and Run this File as Administrator 
+4. Now open "Ninja 8 64-bit" 
+------------------------------------------------------------------------ 
+Section 4. 
+ Beginner’s video links 
+(A Must watch to Learn about BellTPO Software) 
+1. AskmeAnyThing Range bars MarketAnalyser, WorkSpace 
+  https://vimeo.com/312890684 
+2. CHART Setup Zoomin/out https://vimeo.com/308542659 
+3. TPO Size TraDean       https://vimeo.com/368272000 
+4. How to activate “email Alert in Ninja 8 
+https://www.youtube.com/watch?v=P9aSMfM7jUY 
+Section 5. Blog Link 
+TPO RANGE TICK size effect on market profile 
+https://www.marketcalls.in/market-profile/how-to-set-optimal-tpo-size-to-read-market-
+profile-charts.html 
+---------------------------------------------------------------------------------------------------- 
+Section 6. 
+Trouble shooting Common issues 
+If your query is  1. Charts not “Updating”\Charts not” loading”\”Blank” charts 
+Happens due to data loading issues 
+Solution 1: 
+1. Close Truedata(Velocity)(in case if your datafeed is Truedata) 
+2. Close Ninja 8 (direct Step 2 in case GDFL) 
+3. Open Ninja 8 
+--------------------------------------------------------------------------------------------------------------- 
+Solution 2: 
+Your Workspace may be corrupted 
+1. You have to Create a New workspace 
+  OR 
+Restore your specially Saved Workspace  as explained in Section 8 
+ OR 
+Follow Procedure load Default “Bell Workspace” as explained Section 3 
+------------------------------------------------------------------------------------------------------------ 
+Solution 3: 
+Put a plain candlestick chart witoout indicators) on a new tab/new chart 
+check for the candles and values(updating if market is open) 
+on this candle stick chart apply BellTPO indicators afresh 
+if u don’t get candle stick chart then 
+Contact your Datafeed Vendor (https://www.truedata.in/) OR (https://globaldatafeeds.in/) 
+ask them to put a candle stick chart  
+---------------------------------------------------------------------------------- 
+Section 6a. 
+ Solving OrderFlow Chart Issues 
+1. In a new Tab Open a new tick chart  load 3 days 
+2. Rt Click select “Reload All hist. Data" 
+3. Click on OF Chart Rt Click and Reload Ninja Script 
+---------------------------------------------------------------- 
+Section 6b. 
+ MP Chart some TPOs missing\  Previous days Chart improper/missing 
+Put a new candle stick chart check all candles for all the days are present 
+If present then apply MP PRO indicator 
+If a few candles are still missing  
+Contact your Data Vendor  and show them missing candles 
+chat support (Truedata https://www.truedata.in/) (GDFL https://globaldatafeeds.in/) 
+ 
+ 
+ 
+Section 7 
+ Stopping Rdelta Sound 
+Do following changes in indicator settings 
+Scroll and search for "Sound File ..."  
+and delete the "Announcement" parameter 
+then apply 
+Do it for all the "RDELTA" and "MP Pro"/"Ultimate" charts 
+---------------------------------------------------------------------------------- 
+Section 8 
+Ninja Workspace Backup Restore 
+Make sure you "Close Ninja" before you backup and restore workspace 
+Ninja Workspace folder "C:\Users\Admin\Documents\NinjaTrader 8\workspaces" 
+Always Copy\backup  your "workspace Files" when working "Fine" 
+(say on your Desktop Folder "My_Workspace" OR “Pendrive”  OR “D Drive”) 
+In case if the Workspace corrupted 
+Copy it back From Desktop Folder "My Workspace" OR “Where ever you are stored to 
+ Ninja workspace folder ( location mentioned above) 
+---------------------------------------------------------------- 
+Section 9 
+Antivirus Settings 
+Avoid Mc Afee antivirus (It doesn’t allow you to “exclude” the whole “Folder” from 
+scanning) 
+and also they don’t have any chat/phone support 
+for Other Antivirus users  
+find the options to “exclude Folder" from scanning and exclude the Folders mentioned  
+below 
+Ninja 8 in "Documents" 
+Ninja 8 in "Program Files(86)"  
+Truedata in "Program Files(86)"   
+make sure to include Subfolders also 
+------------------------------------------------------------------------------------- 
+Section 10 
+ Installation/Reinstallation (BellTPO 2.0 Ver) 
+Please watch installation video after logging in to your Video Lib Account 
+--------------------------------------------------------------------------------------------- 
+ PC Change/License Transfer to other PC (BellTPO 2019 Ver) 
+If you have installed Ninja trader 8 earlier 
+1. Uninstall "Ninja Trader 8" from Program\Application 
+2. Delete "Ninja Trader 8" Folder From "Documents" Folder and also "Program Files (x86)" Folder 
+Then Follow these two steps 
+1. Download Ninja ver 16.3 from our website and install it , 
+https://www.belltpo.com/downloads/ 
+2. Visit your datafeed vendor and ask them to connect data to Ninja 
+then we will do the rest visit our chat support 
+ 

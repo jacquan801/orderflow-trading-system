@@ -1,0 +1,431 @@
+ORDER FLOW
+FLUJO DE ÓRDENES
+Manual de Ayuda. 
+Todo lo que necesitas saber de esta
+herramienta de análisis.
+ED 1.3 
+DELTA-VALUE.COM
+Joaquín Cabello
+INDICE
+1. MERCADO DE FUTUROS CME 
+2. TIPOS DE ÓRDENES EXISTENTES EN EL MERCADO 
+3. CRUCE DE ÓRDENES 
+4. EL DOM, DESCRIPCIÓN DE ÓRDENES REFLEJADAS 
+5. LA CINTA 
+6. ORDER FLOW 
+7. NIVELES OPERATIVOS 
+ NIVELES DECISION POINT 
+ NIVELES TÉCNICOS 
+ NIVELES VAH,VAL Y POC VOLUME PROFILE 
+8. INTERPRETACIÓN DE VELAS SEGÚN ORDER FLOW 
+ VELA DE IMPULSO 
+ VELA AGOTAMIENTO O FRENO 
+ VELA REVERSAL 
+9. PATRONES DE ENTRADA 
+ PATRÓN CON VELA REVERSAL 
+ PATRÓN VELA IMPULSO 
+ ESFUERZO/RESULTADO 
+ÍNDICE
+Where we are
+TODAY
+CME (Chicago Mercantile Exchange) group es una
+compañía estadounidense de futuros. Es el mercado
+de instrumentos derivados más grande y más diverso
+del mundo, operando más de 3 mil millones de
+contratos por año. 
+ En nuestro caso CME será el lugar donde podremos
+acudir para negociar los contratos de futuros que
+utilicemos en nuestro sistema de especulación,
+encontrando en dicho mercado infinidad de activos
+que van desde los índices más importantes del mundo
+hasta mercado de divisas y materias primas. 
+CME tiene página web oficial
+(http://www.cmegroup.com) de donde podremos
+obtener información interesante para nuestro trading
+diario. 
+ Por ejemplo podremos ver el volumen de contratación
+acumulado por vencimientos de futuro con ello
+sabremos cuándo cambiar de vencimiento de contrato
+según vayamos viendo que el volumen se va
+trasladando de un vencimiento a otro. 
+MANUAL DE AYUDA
+PAGE| 01
+INTRODUCCIÓN
+En la imagen vemos más de 1,4MM de contratos para el vencimiento Marzo-18 y algo más de
+0,28MM para el vencimiento Junio-18. Cuando observemos repartidos por igual el volumen de
+contratación entre un vencimiento y otro, será el momento de hacer el cambio de contrato en
+nuestra plataforma para poder hacer una lectura correcta del volumen en Order Flow y el Dom o
+libro de órdenes. 
+PAGE | 02
+INTRODUCCIÓN
+MANUAL DE AYUDA
+MANUAL DE AYUDA
+PAGE | 02
+ Las órdenes A MERCADO son solo dos: Sell
+Market y Buy Market que vendrán
+representadas en un gráfico de Order Flow por
+BID y ASK respectivamente. 
+Las órdenes PASIVAS son dos: Sell Limit y Buy
+Limit. 
+2. TIPOS DE ÓRDENES EXISTENTES EN EL
+MERCADO 
+ El mercado realiza dos tipos de órdenes
+básicamente A MERCADO y PASIVAS. Las órdenes
+a MERCADO son órdenes que producen un efecto
+inmediato en el precio al alza o a la baja, mientras
+que las PASIVAS no tienen efecto directo sobre el
+movimiento del precio. 
+ 
+Existen dos tipos de órdenes más que en el DOM
+y en el gráfico de Order Flow tienen
+representación como órdenes A MERCADO en el
+lado BID o ASK que son: 
+-Sell Stop 
+-Buy Stop
+ 
+ 
+Las órdenes limitadas, son las que esperan a ser
+ejecutadas y solo se ejecutan por el precio que
+marcan. Las órdenes, Market y Stop, se ejecutan al
+mejor precio que haya en ese momento. 
+ A la hora de ejecutarse la orden Stop sea la que
+sea el mecanismo de ejecución hace que se
+comporten como una orden agresiva. 
+PAGE | 04
+Where we are
+TODAY
+El esquema del mecanismo de órdenes es el
+siguiente: 
+BID:
+- Sell Stop (A MERCADO)
+- Buy Stop (A MERCADO)
+-  Buy Limit (Compra limitada) 
+ASK
+- Sell Market (A MERCADO) ASK 
+- Buy Market (A MERCADO) 
+- Sell Limit (Venta limitada) 
+Representación gráfica de mecanismo cruce
+de órdenes y el reflejo de estas, como
+órdenes a mercado (MRK) ASK y BID 
+MANUAL DE AYUDA
+EL CRUCE DE LAS
+ÓRDENES
+Where we are
+TODAY
+En cualquier nivel de precios vamos a tener
+dos tipos de información en lo que respecta
+al volumen:
+-volumen de contratos negociado
+- volumen negociado desglosado por
+compradores y vendedores.
+El imbalance o desequilibrio por 
+ comparación entre la oferta y la demanda,
+entre el bid y el ask, se lee en diagonal y
+muestra un exceso significativo de uno sobre
+otro. Es decir, la oferta se compara con la
+demanda, que es un nivel más alto, y
+viceversa.
+Siempre el lado izquierdo cambia a color rojo
+en imbalances por ventas y el lado derecho
+se vuelve verde en imbalances por compras.
+La vela de la figura anterior muestra cómo, en
+cada nivel de precio, los compradores
+agresivos entraron en el mercado y
+presionaron el precio. Tal agresión, lleva al
+precio a niveles más altos.
+En mi modesta opinión el tamaño óptimo del
+desequilibrio depende del activo con el que
+se esté trabajando y por el time frame. A mí
+personalmente me gusta trabajar en marcos
+temporales de 5 minutos y con un 300% o
+más de ratio de imbalances o desequilibrio.
+PAGE | 06
+MANUAL PARA PRINCIPIANTES
+EL DOM, DESCRIPCIÓN DE
+ÓRDENES REFLEJADAS 
+Si las órdenes a mercado o agresivas no
+existieran, la cotización de cualquier
+instrumento estaría estancada sin presentar
+ningún movimiento. Los mercados se
+mueven gracias a las compras y ventas a
+mercado que se ejecutan. La visualización Order
+Flow nos muestra el volumen de transacciones
+cruzadas y ejecutas a mercado contra las
+limitadas.ro de órdenes ASK vs BID
+Todas las órdenes emitidas por los operadores
+en un mercado forman parte
+del libro de órdenes. En inglés esta herramienta
+se llama Depth Of Market (DOM) en español
+“profundidad de mercado”.
+En el libro de órdenes nos encontramos con el
+cruce completo de operaciones, podemos
+apreciar como en la columna (4) las órdenes de
+mercado de compra se cruzan con las órdenes
+limitadas de venta (2) este cruce se produce por
+el lado Ask, en definitiva las compras. En el lado
+opuesto tenemos las ventas a mercado (3)
+cruzadas con las compra limitadas (1) en
+definitiva las ventas o Bid.
+La diferencia entre ASK y BID es la horquilla
+(spread) que en el caso que vemos en la imágen
+es de 1 solo tick. Cuando el precio se mueve, no
+quiere decir que haya más vendedores
+que compradores, o viceversa. 
+Siempre hay los mismos, lo que cambia es el
+interés que existe. Se trata de un equilibrio en el
+flujo de órdenes de compra y venta que puede
+romperse en cualquier momento.
+De todo lo anterior se puede concluir que, en
+primer lugar, para detener el movimiento se
+necesitan órdenes limitadas, y en segundo
+lugar, las órdenes de mercado son las que
+hacen que el precio que se mueva en una
+dirección determinada.
+Existen diferentes formas de representación
+de un gráfico de Order Flow las mas
+habituales son las que nos representan los
+volúmenes totales por cada tick de precio o
+bien aquellas que nos representan ambos
+lados del mercado. El lado comprador (Ask) o
+el lado vendedor (Bid). Una tercera forma de
+ver representado un gráfico de Order Flow es
+a través del imbalance o desequilibrio que
+porcentualmente se produzca entre la compra
+y la venta, entre el ask y el bid.
+MANUAL PARA PRINCIPIANTES
+PAGE | 05
+FORMAS DE
+REPRESENTACIÓN DE
+ORDER FLOW
+Where we are
+TODAY
+En cualquier nivel de precios vamos a tener
+dos tipos de información en lo que respecta
+al volumen:
+-volumen de contratos negociado
+- volumen negociado desglosado por
+compradores y vendedores.
+El imbalance o desequilibrio por 
+ comparación entre la oferta y la demanda,
+entre el bid y el ask, se lee en diagonal y
+muestra un exceso significativo de uno sobre
+otro. Es decir, la oferta se compara con la
+demanda, que es un nivel más alto, y
+viceversa.
+Siempre el lado izquierdo cambia a color rojo
+en imbalances por ventas y el lado derecho
+se vuelve verde en imbalances por compras.
+La vela de la figura anterior muestra cómo, en
+cada nivel de precio, los compradores
+agresivos entraron en el mercado y
+presionaron el precio. Tal agresión, lleva al
+precio a niveles más altos.
+En mi modesta opinión el tamaño óptimo del
+desequilibrio depende del activo con el que
+se esté trabajando y por el time frame. A mí
+personalmente me gusta trabajar en marcos
+temporales de 5 minutos y con un 300% o
+más de ratio de imbalances o desequilibrio.
+PAGE | 06
+MANUAL PARA PRINCIPIANTES
+CÓMO SE CONSTRUYEN
+LOS DESEQUILIBRIOS O
+IMBALANCES
+Cuanto mayor sean los ratios de imbalances más se
+filtraran estos y menos señales erróneas se
+producirán.
+Para ver como insertar los imbalances en un
+gráfico de Order Flow, en la plataforma Atas, 
+puedes hacer click en este
+enlace https://youtu.be/otg3C_QKcOY
+Puedes ver en el gráfico de la izquierda como en la
+tendencia bajista predominan los
+desequilibrios por ventas y en la tendencia alcista
+los desequilibrios por compras. 
+A tu derecha puedes apreciar los histogramas de
+indicador delta, pero en determinadas zonas de la
+vela no marca tan bien las entradas por compras o
+ventas.
+Los desequilibrios muestran quién controla el
+mercado y cuál es la tendencia actual. Cuanto más
+imbalances existan mayor es el movimiento del
+precio.
+.
+En la captura superior puedes ver dos gráficos. A la
+izquierda está el gráfico de 5 minutos con
+desequilibrios o imbalances del futuro de mini
+Sp500 y a la derecha mismo gráfico en
+configuración Bid * Ask Volumen y el indicador
+delta . 
+La situación propuesta tuvo lugar en las
+primeras horas de la sesión americana que es
+donde el mercado se caracteriza por ser
+particularmente volátil. Esta es una de las razones
+por las que elegimos un período tan corto.
+Otra razón es encontrar y mostrar los
+desequilibrios o imbalances más claramente.
+MANUAL PARA PRINCIPIANTES
+PAGE | 07
+ANÁLISIS CON IMBALANCES
+Los giros de mercado son las zonas ideales para trabajar con imbalances y hacer un trading de bajo
+riesgo. Buscaremos niveles de posibles giros que sean significativos. Esto puede ser el máximo / mínimo
+del día, el nivel de soporte / resistencia o los límites de perfiles de volumen.
+-En el gráfico inferior, marcado con línea verde, indicador de máximo del día que pude significar
+resistencia. 
+	 Podemos ver como en la zona del máximo del día comienzan a salir ventas y existe una divergencia
+entre las velas alcistas y el sentimiento del mercado ya que predominan en las velas las ventas aunque el
+precio cierra alcista.
+	 Lo puedes también confirmar con el delta que nos está indicando el dominio de los vendedores a
+mercado.
+	 ¿Cuántas veces te has metido comprando en el mercado pensando en que la tendencia alcista va a
+continuar y se te ha vuelto en tu contra?. Quizás si hubieses contado con esta información te lo hubieras
+pensado.
+	 Observando el mercado de esta forma vas a tener mayores probabilidades de tener una mejor
+operativa y por consiguiente una mejor rentabilidad en tu trading.
+PAGE | 08
+EL IMBALANCE EN EL GIRO
+DE MERCADO
+MANUAL PARA PRINCIPIANTES
+	 Volvamos a nuestro ejemplo de giro. Lo siguiente que se observa es un fortísimo sentimiento
+vendedor en la vela de las 15:45, a partir de ahí en lo que se ve en el gráfico de order flow por
+imbalances o desequilibrios acompañado por el sentimiento bajista del mercado.
+	 ¿Dónde hacer nuestra entrada bajista en el mercado?
+Como puedes ver el objetivo 2:1 se consigue rápidamente, el stop resulta muy ajustado y la seguridad
+en la operativa es elevada.
+Conseguir un mayor beneficio es cuestión de ir haciendo una lectura correcta de los volúmenes
+compradores y vendedores en el mercado.
+PAGE | 09
+MANUAL PARA PRINCIPIANTES
+EL IMBALANCE EN EL GIRO
+DE MERCADO
+PAGE | 10
+Where we are
+TODAY
+Realmente el motivo por el cual el 74,17% de
+los traders no son rentables no es que solo
+uno, es un compendio de muchos factores.
+El exceso de apalancamiento, falta de
+paciencia en la operativa, ansiedad, malos
+patrones... pero existe uno que poca gente
+echa en cuenta y es la escasa formación.
+	 Realmente cuando hablamos de escasa
+formación no es que una persona no haya
+realizado una formación específica de trading
+que siempre es muy aconsejable, bien por
+auto estudio o bien por formación adquirida.
+	 A menudo las personas interesadas en el
+trading realizan o adquieren mucha
+formación pero suelen enfocarse en una sola
+parcela del trading.
+ Casi todos los traders que se forman para
+operar los mercados se quedan en el trading
+técnico basado en indicadores. Realizan
+también formación de otro tipo técnica como
+ondas de Elliott, teoría de impulsos de
+Fibonacci, patrones armónicos, acción del
+precio, teoría de Dow…pero todo esto
+englobado en lo que es el trading técnico.
+Siempre en la misma parcela. 
+Quizás incluso compren a altos precios
+cursos basados en estas técnicas operativas
+que en definitiva hacen que prácticamente
+no haga rentable al trader porque
+simplemente lo intentan hacer sin razonar el
+mercado, lo intentan hacer de forma
+automática.
+MANUAL PARA PRINCIPIANTES
+POR QUÉ PIERDEN EL
+74,17% DE LOS TRADERS
+25,83%
+74,17%
+	 	 Cansados de toda la formación adquirida y sin que hayan tenido el resultado apetecido abandonan
+los mercados engrosando la lista del 80% de traders perdedores sin darse cuenta de donde está el error
+principal.
+	 En la crisis inmobiliaria de 2008 a nadie se le ocurrió buscar una figura chartista de hombro-cabeza-
+hombro o poner un rsi en sobre-compra para anticiparse a las caídas del precio de la vivienda,
+simplemente porque todo el mundo asume que el precio oscila por la oferta y la demanda. Un activo
+cualquiera que vayamos a tradear no es diferente y su precio se va a mover por oferta y demanda.
+	 Utilizar herramientas avanzadas que permitan la lectura de la oferta y la demanda como son el Order
+Flow, la cinta o libro de órdenes va a permitir al trader particular observar las posiciones de oferta y
+demanda, las posiciones compradoras o vendedoras del mercado en todo momento que junto con la
+ayuda del software apropiado, va a dar una ventaja en zonas operativas determinadas que va ha hacer
+con una alta probabilidad que su trading sea ganador de forma consistente y su ratio de
+beneficio/riesgo sea optimizado al máximo.
+	 La interacción entre la oferta y la demanda se expresa a través del volumen, es decir, solo después de
+la ejecución de una cierta cantidad de órdenes el precio reacciona moviéndose, no antes. Por esta
+razón los que operan con volumen tienen ventaja respecto los que operan analizando gráficos con
+indicadores técnicos o bien sin ellos, solo con el precio. Los métodos principales para analizar el
+volumen de negociación son Order Flow, Volume o Market Profile y VSA. 
+	 Estos métodos o sistemas permiten a los tradres tomar ventaja operativa, acompañar a los
+institucionales en sus movimientos y anticiparse o bien dejar de operar, ante aquellos tradres –que son
+el 80%- en que solo ven los gráficos con los sistemas y herramientas tradicionales y que realizan sus
+entradas y salidas de los mercados de manera tardía y retrasada.
+PAGE | 11
+MANUAL PARA PRINCIPIANTES
+PAGE | 12
+Where we are
+TODAY
+	 El trading actual, más del 80% del volumen
+lo generan máquinas de alta frecuencia
+moviendo a la oferta y la demanda de forma
+muy rápida, los indicadores tradicionales y
+teorías con las que la mayoría de traders
+operan datan de principios y mediados del
+siglo pasado. Los mercados e internet han
+dejado desfasadas por sí solas estas
+herramientas y solo con la ayuda de las que
+nos permiten analizar el volumen y las
+posiciones de compra y venta podremos
+llegar a obtener rentabilidades consistentes.
+	 Con el Order Flow si podemos llegar a
+analizar el flujo de órdenes con el fin de
+detectar el sentimiento actual del mercado y
+fluir con el. Además nos  ayuda a encontrar
+oportunidades donde el beneficio potencial
+que podemos obtener  es claramente
+superior a la pérdida potencial.
+	 En www.delta-value.com puedes encontrar
+material acerca de Order Flow y otros
+recursos para estudiar el volumen que
+pueden ser de tu utilidad. 
+Existe hoy día, mucha gente interesada en
+esta materia y por eso desde esta web
+trabajamos constantemente en dar aporte
+educativo y útil sobre trading, bien en forma
+de artículos de texto o bien en vídeos
+explicativos. Así que no olvides seguir este
+blog y sus canales en las redes sociales, así
+como contactar con nosotros para cualquier
+duda en la que podamos ayudarte.
+Un saludo cordial,
+Joaquín Cabello- Delta Value
+MANUAL PARA PRINCIPIANTES
+CONCLUSIONES
+ADVERTENCIA LEGAL:
+Delta-Value.com o cualquier persona/empresa relacionada con este proyecto no aceptará ninguna
+responsabilidad por cualquier pérdida o daño en el trading como resultado de la confianza en la
+información suministrada en nuestra web incluyendo nuestros webinarios, cotizaciones, gráficos, etc.
+La operativa en Fondos de inversión o ETF son formas de inversión con riesgo de pérdida de una parte
+del dinero de una cuenta y no son aptas para todos los inversores.
+La operativa en futuros, CFDs, opciones u otras formas de especulación apalancada son las formas de
+inversión con riesgo de pérdida de la totalidad del dinero de una cuenta e incluso más y no son aptas
+para todos los inversores.
+Por tanto, tanto en operativa a contado como en operativa apalancada declinamos toda
+responsabilidad de cualquier decisión de compra o de venta de títulos, valores y/o activos cotizados en
+los mercados, por influencia de dichas opiniones o replicando las posiciones publicadas en la web y
+otros canales de www.delta-value.com o en seminarios, cursos y encuentros online.
+La operativa en activos de los mercados financieros requiere conocimiento y amplia experiencia. Son
+productos complejos y en algunos casos apalancados cuyo uso puede dar lugar a pérdidas severas en
+el capital, pudiendo superar las pérdidas el capital invertido, por tanto el inversor deberá comprobar
+que los activos en los que opera se adaptan a su perfil de inversión y asumir el riesgo de su propia
+operativa.
+Delta-Value.com no asume responsabilidad alguna por cualquier pérdida, directa o indirecta, que
+pudiera resultar del uso de esta página web o de nuestros servicios. Los usuarios deben estar
+plenamente informados sobre los riesgos, gestión monetaria, apalancamiento y los gastos asociados
+con el trading en los mercados financieros.
+El contenido de la página web y los servicios que se ofrecen no pretenden ser, no son y no pueden
+considerarse en ningún caso, asesoramiento en materia de inversión ni de ningún otro tipo de
+asesoramiento financiero, ni puede servir de base para ningún contrato, compromiso o decisión de
+ningún tipo.
+PAGE | 13
+MANUAL PARA PRINCIPIANTES

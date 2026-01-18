@@ -1,0 +1,113 @@
+DEGAGEMENT DE RESPONSABILITÉ 
+        Les services et le matériel que nous fournissons ne doivent pas être interprétés comme un conseil en 
+investissement, un endossement d’actions, d’ETF, de futures, d’options, de monnaies et de crypto-
+monnaies, ni une offre d’achat, de vente, de détention ou d’échange d’actions, d’ETF, de futures, d’options, 
+de monnaies et de devises. Nous n'assumons aucune responsabilité́ pour vos résultats de négociation ou 
+d'investissement. Vous assumez l'intégralité́ du coût et des risques d'un investissement et êtes seuls 
+responsables de toutes les pertes financières, émotionnelles ou autres, vécues, subies ou encourues par 
+vous.  
+        Mais encore, nous ne sommes pas, et ne revendiquons aucune accréditation par un établissement 
+d’enseignement, les informations contenues sur le serveur sont fournies à des fins d’information et de 
+divertissement.  
+  NOUS NE FOURNISSONS AUCUN CONSEIL OU CONSEIL FINANCIER, JURIDIQUE, FISCAL OU COMPTABLE 
+CONCERNANT LA CONVENANCE, LA RENTABILITÉ OU LA VALEUR POTENTIELLE D’UN QUELCONQUE 
+INVESTISSEMENT PARTICULIER, D'UNE SÉCURITÉ OU D'UNE SOURCE D'INFORMATION.  
+ 
+ 
+Qu’est-ce que le volume profile 
+        Définition : 
+        Chaque jours, il y a des milliards d’échanges entre vendeurs et acheteurs. Des mouvements colossaux 
+se produisent sous nos yeux. Nous connaissons l’indicateur de Volume avec ses barres rouges et vertes. 
+Hormis celui-ci peu d’indicateurs nous permettent de visualiser ses mouvements.  
+        Volume profile nous montre aussi ses mouvements, mais de manière plus intéressante. Il se matérialise 
+sur l’axe des Y. Il nous donne des informations sur le volume des échanges et il nous dis aussi à quel niveau 
+de prix se situent les échanges. 
+        Il se lit de la manière suivante : Plus la jauge est longue, plus il y a de volume exécuté sur la zone de prix. 
+La partie bleue concerne les achats et la jaune concerne les ventes.  
+Il y a trois types de Volume profile : VPVR, VPFR, VPSV. LE VPVR est un affichage qui prend en compte 
+uniquement la partie graphique visible à l’écran. Le VPFR prend en compte la durée que vous allez indiquer. 
+Enfin, le VPSV découpe le volume profit en plusieurs parties bien distinctes.  
+Volume Profile Visible Range 
+ 
+Zones clés à retenir 
+ 
+ 
+ 
+- 
+POC (Point of control) 
+Il fait référence à la zone du graphique avec l'activité de volume la plus échangée. C'est de loin la 
+zone la plus pertinente à surveiller car, elle peut aider à définir le placement de vos Stop.  Ou 
+alors, les zones où vous pourriez trouver les niveaux d'entrée les plus intéressants. Le POC est 
+donc la zone de volume la plus élevée pendant une période de temps donnée, vous serez surpris 
+du nombre de fois où elle agit comme un mur lors des nouveaux tests. Les traders ont tendance 
+à considérer ça comme une véritable indication de localisation. 
+ 
+- 
+LVN Low volume nodes (Creux) 
+Si les extrémités telles que le POC ou les autres pics d’activités traduisent les gros volumes. À 
+l'intérieur de ces extrémités on retrouve les creux (zone de faible échanges effectués, 
+inversement aux extrémités). Un creux de volumes est une zone dans laquelle un petit nombre 
+de transaction se sont faites à ce niveau de prix ou aux alentours de ce prix. LVN représente une 
+zone d’indécision et de désaccord. Généralement, le marché ne reste pas très longtemps à ces 
+niveaux de prix. 
+ 
+- 
+HVN High volume nodes 
+Une HVN est une zone dans laquelle un grand nombre de transactions se sont faites à ce niveau 
+de prix ou aux alentours de ce prix (comme le POC). HVN représente une zone d’acceptation ou 
+de consolidation. 
+ 
+ 
+- 
+High et Low Value 
+Ils concernent à eux deux 30% du Volume profile. Ce sont simplement les extrémités des volumes 
+d’échanges. Ce sont des zones à ne pas négliger. Elles peuvent contenir des LVN ou des HVN et 
+nous venons de voir l’importance du rôle des LVN/HVN dans le comportement du prix. Entre les 
+deux se trouve la VA (Value area) qui elle concerne 70% du volume profile (en réglage par défaut). 
+C’est cet endroit qui va attirer notre attention. 
+ 
+Localiser breakout avec profil de volume 
+ 
+ 
+ 
+       Vous pouvez trader des cassures en utilisant un Volume profile comme indicateur de localisation. Il est 
+moins risqué d'échanger des cassures lorsque vous utilisez un Volume profile. Vous pouvez toujours être pris 
+par une fausse cassure (Fakeout), mais si vous apprenez la bonne façon d'utiliser le Volume profile, vous 
+aurez plus de fois raison que tort dans une série de transactions. La stratégie est simple. Llorsque vous voyez 
+que le prix monte ou descend et qu'il passe par les principaux HVN; cela vous montre que l'élan est de ce 
+côté. Vous devez attendre que le prix passe par les HVN avec succès et arrive dans une zone dans laquelle 
+se trouvent de nombreux LVN (nœuds à faible volume). De cette manière vous pouvez acheter (si le prix 
+augmente) ou vendre (si le prix baisse) via les LVN. 
+ 
+        Il ne faut pas le limiter à ça le Volume Profile a de nombreuses utilisations. Le concepts du Volume Profile 
+ne sont pas des indicateurs au sens propre du terme, il faut plutôt les prendre comme des outils qui servent 
+à la prise de décision dans la pratique du trading. Ils peuvent donc réellement aider à analyser la situation 
+du marché d’une manière plus globale. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Utilisation de l’outil 
+ 
+Pour utiliser un profil de volume dans Tradingview, vous avez besoin d'un compte pro ou d'un essai 
+gratuit. Vous pouvez vous inscrire pour un essai gratuit d’un mois et voir si les fonctionnalités 
+supplémentaires vous sont vraiment nécessaires dans votre utilisation de TradingView.  
+Après avoir activé le compte pro, ou même en tant que visiteur suivez les étapes ci-dessous : 
+1. Accédez à Graphique. 
+2. Cliquez sur « Indicateurs » dans le menu supérieur. 
+3. Dans l'écran ouvert, dans la barre de navigation de gauche, sélectionnez « Volume Profile » si vous avez 
+le version pro. Sinon sélectionnez l’indicateur « VP-FR by DGT ». C’est l’équivalent gratuit, il est 
+contraignant dans le fait de devoir définir la largeur de la zone d’analyse sois même. Pour le reste il est 
+tout aussi pratique. 
+4. Zoomez sur la partie du graphique que vous voulez analyser si vous avec l’indicateur « volume profile ». 
+Allez dans les options et modifiez le champ Lockback lenght, pour sélectionner la zone à analyser. 
+Il y a rien à modifier dans les paramètres de l’indicateur pro. Pour l’indicateur free configurez-le comme sur 
+l’image. Il y a de nombreux éléments superflus qui peuvent troubler vos analyses. 
+  
+ 
+Noubiez pas de personaliser la partie Lockback lenght 
+ 

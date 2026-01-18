@@ -1,0 +1,127 @@
+17 Tweets • 2023-10-25 •  See on 
+rattibha.com 
+Luckshury
+@Luckshuryy
+TPO Charts
+(Market Profile)
+a thread 
+In this thread I will cover the following:
+- how tpo charts work
+- my templates
+- routine checks
+- poor highs/lows
+- initial balance
+- miscellaneous settings
+- single prints
+- tpo discrepancies
+TPO Foundations
+a profile (typically daily profile) which shows where the 
+most time has been spent at user defined tick price 
+ranges.
+the setting you will be adjusting mainly is the amount 
+of ticks which will obtain 1 row on the TPO, this will 
+adjust based on volatility.
+TPO Foundations [2]
+the image below shows an expanded TPO profile, with 
+each letter taking up a single 30min candle, hopefully 
+this helps understand the foundations a bit easier.
+POCs
+time point of control - the price level which price has 
+spent most time at
+volume point of control - the price level with the most 
+volume transacted
+within my template, the volume poc is the grey ray, 
+with the time poc being the red ray
+POC discrepancies
+time and volume typically are expected to come hand 
+in hand at roughly the same level.
+a discrepancy is where the time and volume pocs are 
+largely separated at individual price levels
+POC discrepancies [2]
+example:
+- price breaks up from a sideways range
+- vpoc follows price out of the range whilst tpoc 
+remains inside range creating a discrepancy where 
+vpoc is well above the tpoc
+Shows strength in range breakout due to vpoc pushing 
+w price break
+poor highs/lows
+more than 1 block at either the high/low of a profile
+i.e - two 30m candles have spent time within the same 
+tick range at the h/l of the profile.
+these have the tendency to be revisited, i.e get taken 
+out within the next few days. (sfp, trend continuation 
+etc)
+poor highs/lows [2]
+if we are within an upwards trending market, and we 
+leave behind a poor high on the day, it would make 
+sense to look to long the pullback the following day.
+same on the reverse if price is trending down creating 
+poor low after poor low.
+single prints
+single blocks which take up the middle of a tpo profile, 
+essentially anywhere aside from the absolute high/low 
+of the profile.
+I classify single prints if there is 3 or more consecutive 
+single blocks.
+I set it to show me the level only once the sp is filled
+single prints [2]
+I used to trade single prints solely by looking at the fill.
+now, also monitor the first touch/move into the single 
+prints, as it's typically a last high/low before a gap in 
+price action, which is great for a run of liquidity.
+settings below.
+Initial balance
+- usually set to the first two 30m candles of the trading 
+day
+(potentially where players set the tone for the day) this 
+can be influential throughout the day dependent on the 
+size of IB and the volume which occurs within
+Initial balance [2]
+I do not use initial balance within crypto in particular 
+on the daily profile.
+I have found use using the initial balance of specific 
+sessions, i.e if I identify large players opening within 
+NY session IB, that can be seen as a s/r level.
+miscellaneous
+green box - profile open
+red box - profile close
+ES & Nasdaq
+I use @ExochartsC primarily for all TPO charts for 
+BTC, but I also look at TPO on Tradingview for looking 
+at ES & NASDAQ
+TPO tick settings
+ES - 4ticks TPO
+NASDAQ - 20tick TPO
+the concepts all above apply the same to Tradingview 
+TPO charts.
+Daily checks
+- any poor highs/lows from previous day
+- single prints from previous day (liquidity run 
+potential)
+- poc discrepancies
+all the above, leads to helping me with directional bias 
+for the day ahead and my trading plan.
+Templates
+For the template you have seen throughout this 
+thread, simply like the first tweet (if you found value) 
+join the free read-only discord and locate to the 
+temps/workspaces channel.
+some further content in relation to daily bias on the YT
+https://discord.gg/6bcNGNshEs
+These pages were created and arranged by Rattibha
+services (https://www.rattibha.com) 
+The contents of these pages, including all images,
+videos, attachments and external links published
+(collectively referred to as "this publication"),
+were created at the request of a user (s) from X.
+Rattibha provides an automated service, without human
+intervention, to copy the contents of tweets from X
+and publish them in an article style, and create PDF
+pages that can be printed and shared, at the request
+of X user (s). Please note that the views and all
+contents in this publication are those of the author
+and do not necessarily represent the views of
+Rattibha. Rattibha assumes no responsibility for any
+damage or breaches of any law resulting from the
+contents of this publication.

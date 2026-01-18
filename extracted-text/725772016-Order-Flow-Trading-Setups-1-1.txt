@@ -1,0 +1,920 @@
+ 
+Risk Disclosure 
+Futures and Forex trading contains substantial risk and is not for every investor. An investor 
+could potentially lose all or more than their initial investment. Risk capital is money that can 
+be lost without jeopardizing one’s financial security or lifestyle. Only risk capital should be 
+used for trading and only those with sufficient risk capital should consider trading. Past 
+performance is not necessarily indicative of future results. 
+Hypothetical Performance Disclosure 
+Hypothetical performance results have many inherent limitations, some of which are 
+described below. No representation is being made that any account will or is likely to achieve 
+profits or losses similar to those shown; in fact, there are frequently sharp differences 
+between hypothetical performance results and the actual results subsequently achieved by 
+any particular trading program. One of the limitations of hypothetical performance results is 
+that they are generally prepared with the benefit of hindsight. In addition, hypothetical 
+trading does not involve financial risk, and no hypothetical trading record can completely 
+account for the impact of financial risk of actual trading. For example, the ability to withstand 
+losses or to adhere to a particular trading program in spite of trading losses is a material point 
+that can also adversely affect actual trading results. There are numerous other factors related 
+to the markets in general or to the implementation of any specific trading program that 
+cannot be fully accounted for in the preparation of hypothetical performance results and all 
+of which can adversely affect trading results. This book is for educational purposes only and 
+the opinions expressed are those of the author only. All trades presented should be 
+considered hypothetical. None of the trades are traded in a live account. 
+Testimonials 
+Testimonials appearing in this publication may not be representative of other clients or 
+customers and are not a guarantee of future performance or success. 
+ 
+ 
+ 
+Contents 
+E-book Download ....................................................................................................................... 7 
+My Story ..................................................................................................................................... 8 
+Why I Started Using Order Flow .............................................................................................. 10 
+What Will You Learn? .............................................................................................................. 11 
+Important Notice ..................................................................................................................... 12 
+Setting up Order Flow .............................................................................................................. 13 
+NinjaTrader 8 Trading Platform ........................................................................................... 13 
+Other Trading Platforms ...................................................................................................... 13 
+Data Feed for Order Flow .................................................................................................... 14 
+CQG – Futures Data Feed ................................................................................................. 14 
+Where to Get Order Flow .................................................................................................... 15 
+What Instruments Can You Trade with Order Flow? ........................................................... 16 
+Which Trading Instrument Should You Start With? ............................................................ 16 
+Order Flow: Forex vs. Futures .............................................................................................. 16 
+Transferring Trading Levels from Currency Futures to Forex .............................................. 18 
+Order Flow – Market Participants............................................................................................ 19 
+Passive vs. Active (Aggressive) Market Participants ............................................................ 19 
+Passive Market Participants ................................................................................................. 20 
+Active Market Participants .................................................................................................. 21 
+Active and Passive in One Chart .......................................................................................... 22 
+Bigger Perspective (BONUS) ................................................................................................ 23 
+Order Flow – Basic Chart Description ...................................................................................... 24 
+Footprints ............................................................................................................................. 24 
+Green/Red Cells ................................................................................................................... 25 
+High Volume Nodes (HVN) ................................................................................................... 25 
+Delta ..................................................................................................................................... 26 
+EXAMPLE: Price and Delta Divergence ............................................................................ 27 
+Footprint Summary .............................................................................................................. 29 
+Volume Profile ..................................................................................................................... 31 
+TD Order Flow – Special Features ............................................................................................ 32 
+Order Flow for Forex ............................................................................................................ 32 
+Volume Clusters ................................................................................................................... 33 
+Multiple High Volume Nodes (HVN) .................................................................................... 34 
+Imbalances ........................................................................................................................... 35 
+Stacked Imbalances.............................................................................................................. 36 
+Unfinished Business ............................................................................................................. 37 
+EXAMPLE: Unfinished Business ........................................................................................ 38 
+Trades Filter ......................................................................................................................... 40 
+Cumulative Delta .................................................................................................................. 41 
+EXAMPLE:  Cumulative Delta ........................................................................................... 42 
+Order Flow – Trading Workspace ............................................................................................ 43 
+Order Flow – Trading Setups ................................................................................................... 45 
+Trading Setup #1: Volume Clusters ...................................................................................... 45 
+Volume Clusters (within a TREND) ................................................................................... 45 
+EXAMPLES: Volume Clusters (within a TREND) ............................................................... 48 
+Volume Cluster (within a REJECTION) .............................................................................. 50 
+EXAMPLES: Volume Clusters (within a REJECTION) ......................................................... 52 
+Trading Setup #2: Multiple Nodes ....................................................................................... 54 
+EXAMPLES: Multiple Nodes ............................................................................................. 56 
+Trading setup #3: Trades Filter ............................................................................................ 59 
+EXAMPLES: Trades Filter .................................................................................................. 61 
+Trading setup #4: Stacked Imbalances ................................................................................ 64 
+EXAMPLES: Stacked Imbalances ...................................................................................... 67 
+Trading setup #5: Unfinished Business ................................................................................ 70 
+Take Profit ........................................................................................................................ 71 
+Stop Loss .......................................................................................................................... 72 
+Confirmation .................................................................................................................... 72 
+Warning against Entering a Bad Trade ............................................................................ 73 
+EXAMPLES: Unfinished Business ...................................................................................... 75 
+Order Flow – Confirmations ..................................................................................................... 79 
+Confirmation Setup #1: Big Limit Orders ............................................................................. 80 
+EXAMPLES: Big Limit Orders ............................................................................................ 83 
+Confirmation Setup #2: Absorption ..................................................................................... 86 
+EXAMPLES: Absorption .................................................................................................... 88 
+Confirmation Setup #3: Aggressive Orders and Delta ......................................................... 91 
+EXAMPLES: Aggressive Orders and Delta ........................................................................ 95 
+Confirmation Setup #4: Cumulative Delta Divergence ........................................................ 98 
+EXAMPLES: Cumulative Delta Divergence ..................................................................... 102 
+Take Profit with Order Flow ................................................................................................... 104 
+Volume-Based Take Profit ................................................................................................. 104 
+EXAMPLES: Volume-Based Take Profit .......................................................................... 106 
+Take Profit – Trailing .......................................................................................................... 109 
+Trailing TP - Warning Signals .......................................................................................... 110 
+EXAMPLES: Take Profit - Trailing .................................................................................... 112 
+Stop Loss with Order Flow ..................................................................................................... 114 
+EXAMPLES: Stop Loss with Order Flow .......................................................................... 116 
+How to Find Supports and Resistances with Volume Profile................................................. 120 
+Volume Profile Introduction .............................................................................................. 120 
+What Does Volume Profile Look Like? ............................................................................... 121 
+How is Volume Profile Different to Standard Volume Indicators in MT4?........................ 121 
+What does Volume Profile Tell Us? ................................................................................... 122 
+Different Volume Profile Shapes ....................................................................................... 124 
+D-Shaped Profile ............................................................................................................ 124 
+P-Shaped Profile ............................................................................................................. 125 
+b-Shaped Profile ............................................................................................................. 126 
+Thin Profile ..................................................................................................................... 127 
+What Makes Volume Profile Different to Other Trading Indicators? ................................ 128 
+Why Care about Volumes and What the Big Institutions Are Doing? ............................... 128 
+Volume Profile – Trading Setups............................................................................................ 129 
+Volume Profile Setup #1: Volume Accumulation Setup .................................................... 130 
+The Logic Behind Volume Accumulation Setup ............................................................. 131 
+EXAMPLES: Volume Accumulation Setup ...................................................................... 134 
+Volume Profile Setup #2: Trend Setup .............................................................................. 136 
+The Logic behind the Trend Setup: ................................................................................ 137 
+EXAMPLES: Trend Setup ................................................................................................ 138 
+Volume Profile Setup #3: Rejection Setup ......................................................................... 140 
+EXAMPLES: Rejection Setup ........................................................................................... 143 
+Where to Get More Info about Volume Profile ..................................................................... 145 
+Live Trading Examples - Link .................................................................................................. 145 
+What to Do Next .................................................................................................................... 146 
+Accelerate Your Learning! ...................................................................................................... 146 
+The Elite Pack ..................................................................................................................... 147 
+The Order Flow Pack .......................................................................................................... 149 
+Just a Few Testimonials on My Trading Courses ................................................................... 151 
+Glossary .................................................................................................................................. 155 
+Thank you! ............................................................................................................................. 159 
+7 
+ 
+ 
+E-book Download 
+A quick note before we begin: If you purchased a printed black-and-white version of this book, 
+then I expect you will find some details in pictures a bit challenging to see and some text or 
+numbers too small and difficult to read. 
+For this reason, I uploaded an electronic version of the book (along with some Order Flow 
+videos) on a special webpage. This way, you will be able to check the pictures in color and 
+high resolution. If needed, you can also zoom in to see the images better.  
+ 
+Link: https://www.trader-dale.com/of-book/ 
+Password: happy trading 
+ 
+ 
+8 
+ 
+My Story 
+Hello, my name is Dale, and I’ve been a full-time trader since 2008. I have always been very 
+passionate about economics, finance, and trading. I got my university degree in finance before 
+becoming a certified portfolio manager and an investment manager, as well as getting my 
+financial derivatives certification. Unlike most of the other trading "gurus," I am proud to say 
+that I have a proper education and trading certifications. Of course, this is thanks to my 
+parents, who supported me enormously in my studies and at the start of my career.  
+Fresh out of college, I started to work as a market analyst for a major brokerage. Most would 
+be grateful to have this position right out of college, but I didn’t really feel that way. I had two 
+problems with this job. The first one was that I didn’t like having a boss who told me what to 
+do. I always studied hard to be independent, not an employee. The second reason was that I 
+didn’t particularly appreciate how the company treated its customers. I think this is an issue 
+with most Forex brokers. They don’t really care if their clients make money or not. They are 
+selfish and focus primarily on their fees. They feel no responsibility, and they don’t care about 
+their clients’ best interests. I didn’t like being a tool in such a company, so I left. 
+After I quit my job, I focused all my efforts on trading. I started by testing numerous trading 
+strategies, trying different trading approaches, backtesting various patterns, and anything 
+else you can think of for 12–15 hours every day.  
+I was trading various instruments and using many different trading styles. I was trading stocks, 
+investment certificates, and automated trading systems. Currently, my primary focus is on 
+manual currency trading. 
+When I started trading currencies, I was under the impression that I needed to find a Holy 
+Grail, which would make me a big pile of money quickly. I was searching for this Holy Grail 
+among various trading indicators. I tried most of the standard indicators with many different 
+settings, but nothing worked, at least not in the long run. 
+My first tangible success was when I finally got rid of all the indicators and started anew with 
+simple Price Action. For the first time, I felt I was getting somewhere! The big "eureka 
+moment" came when I combined Price Action with Volume Profile.  
+9 
+ 
+At first, I was trading only swing trades. I was working mostly on a daily time frame and, as 
+you can imagine, I did not have many trades. Still, this was the first time I felt confident about 
+my trading. I was also thrilled that I had finally found my way and that my trading had become 
+consistent. 
+For many people this would be enough, but I wanted to learn more and go further. I started 
+to go much deeper, and I began to look for a method or a tool suitable for day trading on 
+much faster time frames. 
+ 
+ 
+10 
+ 
+Why I Started Using Order Flow 
+At first, I was using Price Action and Volume Profile, but I wanted more, so I went into tape 
+reading using DOM (Depth of Market). DOM is a feature that shows all the orders that appear 
+in the market—including the “pending orders.”  
+DOM (Depth of Market): 
+ 
+This seemed like the right way to go until I realized that most pending orders never get filled. 
+These orders are only placed in the market to move the price in the desired direction. When 
+the price comes close to them, they are, in most cases, withdrawn. Sort of like a carrot in front 
+of a donkey, he remains in constant pursuit but never actually gets it. 
+For me, DOM was just full of noise and too hard to read. I knew there was a lot of useful info 
+there, but I needed something to help me read that crazy matrix. This is where the Order Flow 
+came into play. 
+The big advantage of using the Order Flow is that it prints orders that matter—orders that 
+actually got filled (not the pending orders, which are often never filled). Order Flow also prints 
+11 
+ 
+those orders in a way that is much easier to read as well as backtest. Exactly the thing I 
+needed! 
+At first, I started to use a third-party Order Flow software. After some time, I came up with a 
+few ideas for how the Order Flow could be improved by adding some specific and helpful 
+features. Long story short—I had a custom-made Order Flow developed with the additional 
+features built in! 
+Now I use my Order Flow every day for my intraday trading. I prefer to use it with Price Action 
+and Volume Profile as those show me the bigger picture. Still, there are others who prefer to 
+use Order Flow as a standalone indicator you build your trading around. 
+What Will You Learn? 
+This book aims to give you precise, immediately actionable info without wasting your time on 
+unnecessary filler and fluff. It’s the type of book I would love to have had when I started to 
+learn how to trade with the Order Flow. Here is what you can look forward to learning: 
+• Choosing the right trading platform for Order Flow trading 
+• NinjaTrader 8 platform – introduction 
+• Choosing the right Order Flow software 
+• Where to get data for Order Flow 
+• The best instruments to trade with Order Flow 
+• Order Flow – what it tells us 
+• Order Flow – special features 
+• How to set up Order Flow workspace 
+• Order Flow – trading setups 
+• Order Flow – confirmation setups 
+• How to use Order Flow to determine your Take Profit and Stop Loss 
+• How to use Order Flow for trade management 
+• How to find strong institutional Supports and Resistances using Volume Profile 
+• How to combine Order Flow with Volume Profile 
+All that in a straightforward way with many pictures and examples. 
+12 
+ 
+Important Notice 
+Before we jump straight into it, I need to tell you that this is not a magic “get rich quick” guide. 
+The Order Flow is a fantastic tool, and the strategies I am going to show you are the best-
+proven strategies I know. BUT this alone won’t make you a great trader. Just like getting a 
+new Ferrari does not make you a better driver. You need to practice and you need hands-on 
+experience. You must spend time and energy learning to trade with the Order Flow yourself! 
+Hands-on experience cannot be learned from a book! 
+So, if you don’t mind that I won’t be giving you a “magic pill” (as it doesn’t exist), let‘s move 
+on to the first chapter! 
+ 
+ 
+13 
+ 
+Setting up Order Flow 
+NinjaTrader 8 Trading Platform 
+The trading platform I use for running Order Flow is NinjaTrader 8. I have been using 
+NinjaTrader 8 for many years, and I highly recommend it. 
+A significant advantage of NinjaTrader 8 is that it is a free platform. Yes, really. It has a free 
+mode, which is without any restrictions and has all its functions enabled. I have never had a 
+reason to switch to their paid version, which shows how cool the free version is.  
+Also, all the indicators I have developed for NinjaTrader 8 platform (Volume Profile, VWAP, 
+and Order Flow) work with the free version.  
+The way I do it is that I do my analysis on the NinjaTrader 8 platform, but when it comes to 
+trade execution, I do it on another platform with my broker.  
+There is a shortlist of brokers that you can connect to NinjaTrader 8 and trade straight from 
+this platform, but, in my opinion, there are better and cheaper brokers around than those 
+who are supported by NinjaTrader 8. For this reason, I use the NT8 only for charting, and I 
+execute the trades elsewhere. This may seem like a disadvantage, but I believe that being able 
+to choose your own broker is worth it. 
+Here are some useful links for you: 
+NinjaTrader 8 platform download: https://ninjatrader.com 
+My preferred broker: https://www.trader-dale.com/forex-brokers 
+ 
+Other Trading Platforms 
+A persistent question I get is whether Order Flow can run on the Metatrader 4 platform. While 
+it may be possible, there are too many limitations and problems. MT4 is a 15+-year-old 
+software, and trying to run Order Flow there would be like placing an engine from a Ferrari 
+into an old, half-broken budget car thinking you would start winning races with it. 
+14 
+ 
+A lot of people also like using TradingView for their charting. It is a fine platform, but, 
+unfortunately, you can’t run Order Flow there. 
+There are also some other charting platforms; one of the most famous (apart from 
+NinjaTrader) is Sierra. This platform is not free, though; you need to pay monthly fees to use 
+it. 
+ 
+Data Feed for Order Flow 
+Order Flow shows all executed Buy and Sell orders traded in the exchange. To see those 
+orders, you need an excellent data feed that gives you Bid and Ask data. Such data is often 
+referred to as “Level 1” data.  
+There is also “Level 2” data, but you won’t need that. Level 2 data includes market depth, 
+which the Order Flow does not use (that is only useful, for example, when tape reading). 
+Since Order Flow is best used with centralized markets, I suggest you use it with Futures data. 
+My recommended data provider is CQG.  
+ 
+CQG – Futures Data Feed 
+You can get a free trial data feed connection here: https://ninjatrader.com/FreeLiveData 
+This trial CQG connection will expire after some time, and then you will have two options. The 
+first option will be to create a new trial using a different email address. The second option will 
+be to start paying monthly fees for the data feed.  
+I don’t think there is a better way to get free Futures data anywhere without limitations. 
+If you need a connection for any specific trading instrument, then the best way is to email 
+NinjaTrader support directly and tell them what you need. They will help with any questions 
+and give you a quote for that particular data feed connection. 
+They usually respond quickly, and they are very helpful overall. You can contact them via email 
+here: platformsupport@ninjatrader.com 
+15 
+ 
+Where to Get Order Flow 
+If you search the internet, you will discover many Order Flow software options available. The 
+price ranges from around $100 to $5,000, with some costing even more! 
+Let’s first talk about the cheap ones. As with many things in this world, here also applies: “You 
+buy cheap, you get cheap.” If you manage to purchase Order Flow for $100 somewhere on 
+the internet, don’t expect the functionality to be any good. You also can’t expect any help or 
+service from the software provider either. 
+The other extreme is Order Flow software for thousands of dollars. In my experience, those 
+are full of many tweaks and features a real trader does not really need. They are there only 
+to justify the high price. Also, in my experience, such software is often developed by coders 
+who are not real traders. They don’t know what an Order Flow trader really needs. Those guys 
+usually code any feature they can think of (useful or not), and they add it to their software. 
+This way, their Order Flow looks full of cool features to justify the higher price. 
+The ideal solution is to get your Order Flow software from a real trader who developed it by 
+working hand in hand with the software developer.  
+When I was working on my Order Flow software, I made sure of two things: First, the core of 
+the Order Flow was 100% working, was well optimized, and worked with various trading 
+instruments. Second, the unique features my Order Flow had were all useful and helpful in 
+real trading. My software has no redundant features or added black-box indicators, of which 
+nobody really knows what they do or how they are calculated. I am really proud of the special 
+features we built into the software, and I cannot wait to show you later in this book! 
+If you decide to get my custom-made Order Flow software (along with further Order Flow 
+training), you can get it here:  
+https://www.trader-dale.com/order-flow-indicator-and-video-course/ 
+ 
+ 
+16 
+ 
+What Instruments Can You Trade with Order Flow? 
+Order Flow is best used for day trading. The most popular markets are: 
+• Currency Futures / Forex 
+• Indices Futures (S&P 500, Nasdaq, Dow Jones, DAX…) 
+• Oil, Metals (Gold…) 
+• Stocks 
+I use Order Flow mostly for currency Futures. As I mentioned before, I do my analysis on 
+NinjaTrader 8 using currency Futures. I then execute the trades with my Forex broker in the 
+spot Forex market.  
+ 
+Which Trading Instrument Should You Start With? 
+I recommend starting with just one trading instrument, for example 6E (EUR Futures), and 
+focusing solely on that. The reason is that every trading instrument behaves differently. Every 
+instrument or market has a different average volume traded, different times when it is most 
+active, different reactions, etc. It takes a lot of time just to master one instrument!  
+Professional day traders often focus only on one trading instrument they have mastered and 
+which they trade. When starting, I don’t see an advantage to choosing many markets as it will 
+just complicate the learning process. 
+I focus primarily on the 6E (EUR Futures). This is where I feel most comfortable and where I 
+have by far my best trading results. 
+ 
+Order Flow: Forex vs. Futures 
+“Why do we need to use Futures instead of Forex?” That’s a good question I get quite often. 
+The distinction between these two is this:  
+17 
+ 
+Futures: Is centralized, which means that everybody on the planet sees the same price and 
+volumes traded. Most importantly, Futures allow us to see how much volume was traded on 
+the Bid as well as the Ask. 
+ 
+ 
+ 
+Forex: Is decentralized, which means that only people who use the same data feed provider 
+see the same price and volumes. Data from each data provider can differ a bit. Not too much, 
+but the difference is there. The main disadvantage to Futures is that Forex providers are 
+unable to distinguish Bid and Ask (or if they do, they do it very badly). So, the best you can 
+get is Total volume (= sum of Bid + Ask). 
+ 
+18 
+ 
+Transferring Trading Levels from Currency Futures to Forex 
+Because I do my analysis on currency Futures but then execute my trades in the Forex market, 
+I need to transfer my Support/Resistance levels from Futures to Forex. 
+Transferring levels from EUR and AUD Futures to EUR/USD and AUD/USD (Forex) is pretty 
+simple. You place the two charts next to each other, visually compare, and then transfer the 
+level from left to right. It is pretty simple to find the level because the correlation is virtually 
+100 % (the charts look the same).  
+ 
+Transferring levels gets more challenging with the CAD, JPY, and CHF Futures because the 
+correlation is -100 %, which means the charts are inverse. Also, one pip on Futures doesn't 
+equal one pip on Forex. With CAD, JPY, and CHF futures, I still transfer the levels "visually," 
+but you need to imagine the Forex chart is reversed. It takes some time and effort to do this 
+a few times a day, but with some practice, you will be able to do it quickly. It’s very similar to 
+learning to ride a bike; once your brain gets it, it gets it! 
+19 
+ 
+ 
+ 
+Order Flow – Market Participants 
+Most people get confused when they open an Order Flow chart for the very first time. There 
+is no shame in that. Order Flow shows so much information that it is easy to get overwhelmed 
+if you don’t know what to look for! Don’t worry though; by the time you have finished this 
+book, you will be able to read Order Flow without getting a headache :) 
+Let’s start by going through the basic stuff, like what Order Flow shows and how to read it. 
+ 
+Passive vs. Active (Aggressive) Market Participants 
+To learn what is going on in the Order Flow chart, you first need to understand one 
+fundamental thing: the distinction between passive and active market participants. This may 
+sound like too much theory, but this piece of information is vital. If you are not sure you got 
+it the first time, go through it again. If you don’t get this point now, you will be lost later. 
+Ready? Here we go! 
+ 
+20 
+ 
+Passive Market Participants 
+Passive market participants are traders who enter their trade with a limit (pending) order. 
+They do not chase the market. They wait for the price to come to them and then they enter 
+their trades only for the price they want (or better). 
+Every subject in the market can be a passive participant. It does not matter if it is a bank, a 
+pension fund, a hedge fund, or a private trader like you or me. It is merely everybody who 
+enters a trade with a limit order. If you place a limit order in your trading platform, you are a 
+passive market participant.  
+When the price hits the limit order you placed in the market, the order gets filled, and you 
+get into the trade (you have just opened a trading position). This trading position will show 
+on the Order Flow footprint. 
+If you open a LONG position with a limit order, then it will appear on the BID side of the 
+footprint (on the left). 
+If you opened a SHORT position with a limit order, then it will appear on the ASK side of the 
+footprint (on the right). 
+ 
+So far, so good? This will make things a bit more complicated: 
+ 
+21 
+ 
+Active Market Participants 
+Active market participants are traders who enter their trades with market orders. If you press 
+a market Buy or Sell, then you are an active market participant. Your position will get filled 
+immediately. 
+No matter where the price currently is, no matter where exactly the trade is going to be filled, 
+aggressive participants just want in. Now! Even if this means risking a slippage (the trade 
+won’t open precisely at the price where they pressed the Buy/Sell). 
+A market order is useful in situations where there is no time to wait to get your whole position 
+filled exactly at the price you wanted. For example, this could be when there is a quick price 
+movement that you don’t want to miss. 
+If you open a LONG position with a market order, it will appear on the ASK side of the 
+footprint (on the right). 
+If you open a SHORT position with a market order, it will appear on the BID side of the 
+footprint (on the left). 
+ 
+ 
+22 
+ 
+Active and Passive in One Chart 
+The distinction between passive and aggressive market participants is what makes so many 
+people confused. It is the main reason they cannot use Order Flow properly and struggle to 
+make money with it, which is why I stress the importance of this point! 
+Let me give you two more pictures that sum this up. If you are not 100% confident with where 
+the passive and aggressive traders show on the footprint, then I suggest you print those 
+pictures where you can see them while trading. 
+The picture below shows two identical footprints and the two ways you can interpret them. 
+ 
+Let me put all that into one footprint that sums this all up: 
+ 
+23 
+ 
+What the picture above says is this: 
+• BID: Shows aggressive Sellers and passive Buyers. 
+• ASK (Offer): Shows aggressive Buyers and passive Sellers. 
+If you understood this, then your first question will probably be, “How am I supposed to know 
+if the number that just appeared on the ASK is from a passive Seller or an aggressive Buyer?” 
+I am afraid you will not like the answer as there is no way to know with absolute certainty! 
+The good news is, in this book, I am going to teach you how to make a reasonable estimate, 
+which will allow you to make the correct assumption in most cases. Not in all cases—I do not 
+teach magic as I warned you already.  
+ 
+Bigger Perspective (BONUS) 
+To put things into a bigger perspective, let me show you one more thing. Maybe you have 
+seen some Volume Profile indicators with two colors and the developers told you that one 
+color shows Sellers and the other color shows Buyers. Like this one, for example: 
+ 
+If somebody tells you such a thing, then they clearly don’t know what they are talking about.  
+24 
+ 
+Based on what I just taught you, you now know that when volumes appear on BID, they can 
+be both aggressive Sellers or passive Buyers. And when volumes appear on the ASK, they can 
+be both aggressive Buyers or passive Sellers! If somebody tells you that “green” means Buyers 
+and “red” means Sellers, they are telling you a half-truth. 
+ 
+Order Flow – Basic Chart Description 
+In this chapter, I am going to describe standard Order Flow software and describe its primary 
+interface. You can apply this to most of the common Order Flow software as the core should 
+be the same for each of them. 
+ 
+Footprints 
+The Order Flow does not show standard candles, but it shows FOOTPRINTS. 
+A footprint shows not only Open, High, Low, Close as standard candles do, but it also shows 
+orders that got traded within that candle. 
+Orders are placed on Bid or on Ask. When a BUYER enters a Long trade (with a market order), 
+then his position shows on the ASK side of the footprint. When a SELLER enters a Short trade 
+(with a market order), his position shows on BID. 
+This is how the Order Flow chart is drawn: 
+ 
+25 
+ 
+Green/Red Cells 
+Inside every footprint there are green or red cells. 
+The cell is GREEN if the number on the Ask is larger than the number on the Bid.  
+It is RED when the Bid is larger than the Ask. 
+Simply put, this represents the strength of Buyers versus Sellers.  
+However, as you learned in the previous chapter, this is not always true, and there is much 
+more to it. But for the sake of keeping this part simple, let’s leave it at that and revisit it when 
+we talk about Order Flow strategies. 
+Usually (not always), the bullish footprints are primarily green (stronger Buyers) and the 
+bearish footprints are primarily red (stronger Sellers). 
+ 
+ 
+High Volume Nodes (HVN) 
+Possibly, the most important place in any footprint is the High Volume Node. It represents 
+the place where the heaviest volumes were traded, a place where the institutions were the 
+most active. It is marked by a black outline, making it easily visible at first sight. 
+If there are more Heavy Volume Nodes at the same price, in two or more consecutive 
+footprints, then my proprietary Order Flow software will make it in yellow. Price levels like 
+these represent Support/Resistance zones. 
+26 
+ 
+ 
+ 
+Delta 
+Below each footprint (the place could vary depending on the software you use) there is a 
+number that is either green or red. 
+It is GREEN (positive) when more volume is executed at the Ask (in that whole footprint). 
+It is RED (negative) when more volume is executed at the Bid (in that whole footprint). 
+This essentially tells you who is stronger in that footprint—Buyers or Sellers. Bullish footprints 
+have a positive Delta (GREEN). Bearish footprints typically have a negative delta (RED). This 
+holds true primarily in trending markets.  
+If there is a rotation, then you cannot rely on this as much. The reason is that in a rotation, 
+big institutions usually enter their trades both with market and pending orders. They combine 
+these two types of orders in an effort to mask their true intentions. 
+27 
+ 
+ 
+What should grab your attention is when you see a bullish footprint with a negative Delta or 
+a bearish footprint with a positive Delta.  
+A bullish footprint with a negative Delta tells you this: The price is rising, but Sellers are 
+entering their Shorts and they are stronger than the Buyers.  
+A bearish footprint with a positive Delta tells you this: The price is falling, but Buyers are 
+entering their Longs and they are stronger than the sellers. 
+Both those scenarios represent a warning that a price reversal might happen (price reverses 
+to follow Delta). 
+ 
+ 
+EXAMPLE: Price and Delta Divergence 
+Let me give you an example of a trade I had a couple of days ago on EUR Futures: 
+1. I had identified a strong level of Resistance on the EUR/USD using Volume Profile. I 
+published this Resistance level a week ago publicly on my website. 
+2. I waited almost a week until the price reached this Resistance. 
+28 
+ 
+3. When it did, there was a strong uptrend the whole day. It would be risky to enter a 
+Short trade from Resistance against this strong uptrend. For this reason, I used my 
+Order Flow software to identify precisely when Sellers started showing up around this 
+Resistance. 
+4. In the Order Flow, I looked at 6E 12-20 instrument, which is EUR futures. It 100% 
+correlates with EUR/USD (Forex), where I place my trades. The reason I looked at 
+Futures was that I needed to see the separate Bid x Ask volumes and Delta (which 
+Forex does not show). 
+5. When the price reached the volume-based Resistance, there was a significant 
+divergence between price and Delta. Price was rising, but Delta was falling! This meant 
+that even though the price was going up, strong and aggressive Sellers were jumping 
+in more and more! This is one of my favorite trade confirmations, so I jumped in the 
+Short trade. 
+6. I took a 10 pip Take Profit quite easily. I didn’t want to try to take more out of this 
+because the EUR was in a strong uptrend. Trading Shorts against a strong uptrend is 
+risky, so it was better to take a smaller profit and quit the trade. 
+This is what I saw when I entered the short trade (price rising, Delta negative).  
+* BTW. This picture shows footprints with Total Volumes (sum of Bid + Ask). 
+ 
+29 
+ 
+This was the reaction: 
+ 
+There was a bit more to this trade, which I will not mention here for the sake of simplicity. 
+What I want you to focus on is the divergence between rising prices and falling Delta. That 
+was what predicted the turning of the price. 
+If you would like to see the whole trade and how it went in real-time, then you can watch the 
+video where I recorded it all. It is on my website, and you can access it using the link and 
+password I gave you at the beginning of this book. Enjoy! 
+ 
+Footprint Summary 
+The panel at the bottom of the Order Flow chart shows a summary of each footprint. 
+You can set it in any way you want to show only the information you need for your strategy. 
+It is best not to have too much summary info there and solely focus on the most important 
+things. 
+Here is a picture that shows the whole summary panel: 
+30 
+ 
+ 
+Such a panel is quite standard for much Order Flow software. Developers like to boast of how 
+many useful things it shows. The truth is you won’t need all those features as they distract 
+from the more critical aspects. I personally only use Delta, Cumulative Delta, and Volume. It 
+gives me this quick overview info: 
+Delta: Shows whether there were stronger Buyers or Sellers. 
+Cumulative Delta: Shows Delta changes throughout the whole day. 
+Volume: Shows the accumulative volume of each footprint. 
+The screenshot below shows my summary settings: 
+ 
+31 
+ 
+Volume Profile 
+My Order Flow software has its own Volume Profile. It is a Daily Volume Profile that shows 
+the volume distribution throughout the whole day. 
+This is a significant feature because it shows you the bigger picture, which is critical when 
+trading with Order Flow!  
+The BLUEISH/GREEN color on the Volume Profile represents orders traded on the Ask, and 
+the RED color represents orders traded on the Bid. 
+Combining Volume Profile with Order Flow is my favorite intraday trading approach. I will talk 
+more about it later in this book. 
+ 
+ 
+ 
+32 
+ 
+TD Order Flow – Special Features 
+Here I will continue describing more useful Order Flow features. But this time, the features 
+won’t be standard; instead, they are unique to my Order Flow software. 
+ 
+Order Flow for Forex 
+One of my Order Flow software's most unique features is that you can use it for trading Forex. 
+This is not very common because Order Flow is primarily used with centralized data (Futures). 
+Still, NinjaTrader has a good Forex data feed with reliable volume information. We were able 
+to use this and adjust the Order Flow to work even with Forex! 
+The Forex data they prove does not give Bid and Ask volume, only Total Volume (= sum of Bid 
+and Ask). For this reason, you cannot use all the Order Flow functions when trading Forex 
+(functions using Bid and Ask). Still, the Volume data is extremely useful, and the Order Flow 
+gives you a tremendous edge even without separate Bid and Ask volume. 
+Order Flow used with Forex Volume data looks like this: 
+ 
+Every cell shows volumes that were traded at the given price level; the heavier the volume at 
+a given price point the darker the shade. 
+33 
+ 
+Volume Clusters 
+When trading with the Order Flow, it is very important to pay attention to heavy volume areas 
+as well as low volume areas. This would be almost impossible if you just looked at the numbers 
+in each cell without having any visual help. 
+For this reason, I designed my software to recognize heavy volumes and use darker colors to 
+make the heavy volume areas stand out. This way, you can immediately identify heavy volume 
+areas at a glance. 
+When there is an area that is way darker than the surrounding areas, it marks a place where 
+the BIG trading institutions and their algorithms were most likely actively trading. 
+Those are critical areas to keep track of as they often represent strong Support and Resistance 
+zones. 
+ 
+Those darker and lighter shades are also used on the Bid x Ask visualization as you can see in 
+the chart that follows. 
+ 
+ 
+ 
+34 
+ 
+The heavier the volumes the darker the color: 
+ 
+ 
+Multiple High Volume Nodes (HVN) 
+A very important place in every footprint is the High Volume Node. It is the place where most 
+of the volumes got traded (Bid and Ask combined). 
+An extremely strong level is formed when two or more High Volume Nodes meet at the same 
+price in consecutive footprints. When two nodes meet, I call it a Double Node, when it is three 
+nodes, then a Triple Node, etc… 
+My software automatically detects those Multiple HVNs and highlights them in yellow. This 
+way, you can quickly identify them at first sight. 
+Those Multiple HVNs are very significant in my Order Flow analysis because they often 
+represent strong Support and Resistance zones. 
+35 
+ 
+ 
+ 
+Imbalances 
+Imbalances are a great way of tracking market sentiment. Only with Order Flow will you be 
+able to see this type of market detail! 
+An Imbalance is when Buyers are way more aggressive than Sellers or when Sellers are more 
+aggressive than Buyers. 
+If Buyers are way more aggressive than Sellers (Ask is 300% or larger than the Bid), then the 
+number on the Ask is printed in BLUE. 
+If Sellers are more aggressive than Buyers (Bid is 300% or larger than the Ask), then the 
+number on the Bid is printed in BLUE. 
+Bid x Ask Order Flow is compared diagonally, which means that Imbalances are compared as 
+shown below (this is also how you read the Order Flow footprint—diagonally): 
+36 
+ 
+ 
+The picture above shows two Imbalances. One Imbalance is in the second row and the other 
+one is in the third. The reason is: 13 is 300% or more than 2, and 61 is 300% or more than 14. 
+You will often see Imbalances at the start of a strong and aggressive trend and within the 
+trend itself. 
+ 
+ 
+Stacked Imbalances 
+Stacked Imbalances are three or more cells with imbalances on top of each other. Learning to 
+spot these areas is extremely important to us traders because they often represent strong 
+Support and Resistance zones. 
+37 
+ 
+Stacked Imbalances are a sign that one side of the market (Buyers or Sellers) is dominating 
+and in control. Those Buyers or Sellers are really strong, aggressive, and determined to push 
+the price their way. 
+My Order Flow software automatically highlights areas with Stacked Imbalances. Those areas 
+represent strong Support and Resistance zones. 
+ 
+ 
+Unfinished Business 
+Another unique feature of my Order Flow software is that it automatically detects Unfinished 
+Businesses (Failed Auctions). 
+Unfinished Business represents a market imperfection. It shows that the high or low, which 
+was just formed, was not formed properly. 
+What do I mean by “formed properly”? 
+Every footprint represents an auction process. This process needs to end in a certain way. A 
+properly formed high needs to have 0 contracts traded at the Bid, and a properly formed Low 
+needs to have 0 contracts traded on the Ask. 
+38 
+ 
+When the market turns from a new low or high without this happening, it is called Unfinished 
+Business (or a Failed Auction). 
+It is an imperfection that the market tends to fix. The price has a tendency to revisit such 
+places and “finish the business.” You can think of these areas as a sort of magnet to the price. 
+My Order Flow automatically detects these areas and draws a line there. This line is left in 
+place until the price revisits it and fixes this market imperfection.  
+ 
+Let me give you a live trading example from one of my recent trades on EUR Futures. 
+ 
+EXAMPLE: Unfinished Business 
+I was in a Short trade, and I was deciding whether to take a 10 pip profit or take a half profit 
+at both 10 and 20 pips. Because there was Unfinished Business where the chart had previously 
+turned, I decided to take just the 10 pip profit. It would have been risky to try to go for more 
+because the Unfinished Business could work like a magnet and drive the price upwards 
+(against my Short).  
+ 
+ 
+39 
+ 
+Here is a screenshot from the live session video: 
+ 
+The picture shows the Unfinished Business (the green dotted line) and a red arrow, which I 
+drew to demonstrate what could happen there. 
+Later, the Unfinished Business did end up working as a magnet, and the price went upwards 
+to test it as shown here: 
+ 
+This allowed me to quit the trade with a profit before the price would have turned against 
+me. 
+ 
+40 
+ 
+The first thing many people think when they hear about Unfinished Business is that this is the 
+Holy Grail. Unfortunately, it does not work like that. The reason is that the price could move 
+quite a significant distance away from the Unfinished Business without actually testing it.  
+In my trading, I don’t rely on the Unfinished Business indicator too much. Instead of a Holy 
+Grail, I consider it a small helper when making trading decisions as in the trade illustrated 
+above. 
+ 
+Trades Filter 
+This unique feature filters out all the noise from the market and leaves only the biggest trades 
+(trades of the BIG guys we want to track). 
+It makes the Order Flow easy to read, and you can be sure you won’t miss any significant 
+market action! When the BIG guys are present, it will show on the Trades Filter. 
+You can set the Filter anyway you like—depending on how much “noise” you want to filter 
+out. I personally prefer to set it in a way that only the most significant trading orders show. 
+This means that on EUR Futures (my favorite day trading instrument) I have the Trades Filter 
+set to 25. This means it only shows executed trades that were 25+ contracts. 
+You may say that 25 contracts are not that much and you are right. But you need to consider 
+this: Institutions prefer to enter their trading positions using Iceberg orders. This means that 
+they open positions with multiple orders rather than with one single order like a retail trader. 
+But when there is not much time, and the institutions need to get into their trade quickly, 
+they don’t have the luxury of Iceberg orders and they need to enter their trades using bigger 
+position sizes. Those larger orders are the ones we track with the Trades Filter. 
+Later in this book, I will show you an excellent trading strategy based solely on the Trades 
+Filter. 
+41 
+ 
+ 
+ 
+Cumulative Delta 
+This is a separate indicator, which is usually not a part of Order Flow software. But it works so 
+nicely with the Order Flow that it would be a shame not to use these two together! For this 
+reason, I decided to add this standalone indicator to my Order Flow software so you can use 
+them together. 
+The Cumulative Delta prints the difference between the Bid and Ask. You can think of it this 
+way (even though it is not 100% correct, as you have already learned): Cumulative Delta 
+identifies the difference between Buyers and Sellers. 
+If there are more aggressive Buyers jumping in, then the Cumulative Delta is rising. If there 
+are more aggressive Sellers than Buyers, then it is falling. 
+It is best to watch the Cumulative Delta around strong Support and Resistance zones. If strong 
+Buyers or Sellers start to enter their trading positions there, then Delta will show you! 
+What I really like is to look for divergences between price and Delta on the 1 Minute chart. 
+ 
+42 
+ 
+EXAMPLE:  Cumulative Delta 
+The price is heading downwards, but the Cumulative Delta is going up. This tells me that even 
+though the price is going down, there are Buyers entering Long and the price will most likely 
+reverse and turn upwards. 
+It is best to look for price x Delta divergences around Support and Resistance zones. 
+ 
+ 
+ 
+43 
+ 
+Order Flow – Trading Workspace 
+Since you now know what the Order Flow shows and you are familiar with its major features, 
+let me show you what my trading workspace looks like. You can set yours up exactly the same 
+way as I have it. If you shoot me an email (contact@trader-dale.com) I can also send you my 
+workspaces so you don’t need to set them up yourself. 
+Let me now show you what my Order Flow screen looks like: 
+ 
+My Order Flow screen shows four charts. Those charts are linked together so they always 
+show the same trading instrument. 
+ 
+Top left chart: This one shows the bigger picture. It shows the 30 Minute footprint. The cells 
+in each footprint show “total cell volume” (Bid + Ask). Below each footprint (the green or red 
+number) is the footprint’s Delta. 
+On the left side, there is the Daily Volume Profile. In the summary below, I have Delta, 
+Cumulative Delta, and Volume. 
+Top right chart: This one is a more detailed chart for spotting the orders as they are filled in 
+the market. I use it for trade entries and exits. It is a 5 Minute chart, which shows the Bid and 
+44 
+ 
+Ask in each cell. Each footprint also has Delta printed below. The trade summary at the 
+bottom shows Delta, Cumulative Delta, and Volume. 
+Bottom left chart: 30 Minute Order Flow chart with Trades Filter and Daily Volume Profile on 
+the left. I use this chart to filter out the noise and to look for the big trading orders. 
+Bottom right chart: Shows 1 Minute price chart at the top and 1 Minute Cumulative Delta 
+chart at the bottom. 
+ 
+This workspace allows me to see all the important things that are going on in the market. 
+I can see the big picture with the 30 Minute Volume chart and Trades Filter as well as the 
+more granular details on the 5 Minute Bid x Ask chart and on the Cumulative Delta chart. 
+ 
+ 
+45 
+ 
+Order Flow – Trading Setups 
+In this section, I am going to show you five of my favorite Order Flow trading setups. You can 
+trade these as standalone setups, which means that they are strong just on their own. There 
+is no need to combine them with any other setup, nor do you need to look for any additional 
+trading confirmation (you can do that, but it is not a must). Let’s get to it then! 
+ 
+Trading Setup #1: Volume Clusters 
+This setup is based on trading significant areas of heavy volume (Volume Clusters), which 
+occurred either in a trend or in a strong rejection of higher/lower prices.  
+Such heavy volume areas are places where the BIG guys (institutions) and their trading 
+algorithms placed a large portion of their orders. 
+Let’s first talk about the situation when the Volume Cluster occurred within a trend. 
+*This strategy does not use Bid x Ask, only the Volume setting. Because of this, you can trade 
+it also on Forex (still, I recommend doing your analysis on Futures). 
+ 
+Volume Clusters (within a TREND) 
+The exact steps to follow are: 
+1. Set your Order Flow software to show Volumes (not Bid x Ask). This will make it way 
+easier to identify heavy volume zones. This way, the Order Flow will show shades of 
+grey and the heavy volume areas will stand out more. 
+2. Find a trend and look for dark grey areas (heavy Volume Clusters) that stand out. 
+Those areas represent heavy volumes (institutional activity).  
+3. You need to see the price move away from the Volume Cluster, making at least one or 
+two whole footprints (candles) above or below the heavy volume area. I like to use 
+the 30 Minute footprint chart for this. 
+4. Then you need to wait for a pullback. When the price returns back to this heavy 
+volume area, you enter your trade. 
+46 
+ 
+5. Your trade entry should be at the beginning of the Volume Cluster or at the place 
+where the volumes were the heaviest (within that Volume Cluster). 
+6. If the heavy volume area was formed in an uptrend, then you go Long. If it was formed 
+in a downtrend, you would look to go Short. 
+ 
+ 
+LOGIC BEHIND THIS 
+Let me describe the logic behind this setup with the picture above. First, there was an 
+uptrend, and Buyers were pushing the price upwards. Then they started to add massively 
+to their Long positions (around 1.0880). We can see this place nicely with the Order 
+Flow—that’s the Volume Cluster. From this place, the price continued to move upwards. 
+The Buyers were still dominating the market and they were pushing the price up. When 
+the price made it back into this Volume Cluster again, those Buyers wanted to defend their 
+47 
+ 
+Long position, which they entered in the Volume Cluster. As a result, the Buyers began 
+aggressively buying again (with Market Orders) to push the price away from this critical 
+level. 
+Another aspect that helped drive the price upwards from the Volume Cluster was Sellers 
+closing out their Short trades. When the price made the pullback to the Volume Cluster, 
+it was the Sellers who drove it there. Likely, those Sellers knew about the strong Volume 
+Cluster around 1.0880. They knew that strong Buyers were adding to their Longs massively 
+there and that it was an important level for them. So, instead of risking a fight with strong 
+Buyers, the Sellers quit their Short trades as the price reached the Volume Cluster. It’s 
+important to understand that when Sellers close their Short trades, they need to close 
+them with a Long order. In this case, this added to the Longs of the aggressive Buyers who 
+were defending the Volume Cluster. 
+ 
+TWO FACTORS 
+In the end, two factors drove the price upwards from the 1.0880 Volume Cluster: 
+#1 factor: Buyers defending their Long Position 
+#2 factor: Sellers quitting or closing out their Short Position 
+We can’t really tell which of these factors played a bigger role (because both Buyers and 
+Sellers used Buy Market Orders—the same orders). The important thing is that both these 
+factors were pushing the price the same way—upwards. 
+This kind of logic is also used in my other Order Flow trading setups. It does not apply only 
+to the Volume Cluster setup. 
+ 
+ 
+48 
+ 
+EXAMPLES: Volume Clusters (within a TREND) 
+Let me follow with a couple of examples of the Volume Cluster setup: 
+Example #1: Volume Cluster (within a trend) 
+ 
+ 
+Example #2: Volume Cluster (within a trend) 
+ 
+49 
+ 
+Example #3: Volume Cluster (within a trend) 
+ 
+ 
+Example #4: Volume Cluster (within a trend) 
+ 

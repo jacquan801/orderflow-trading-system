@@ -1,0 +1,165 @@
+No BS Day Trading - Reading the Cumulative Volume Proﬁle
+The cumulative volume proﬁle column shows the total amount of contracts which have been traded 
+at each price throughout the day. At times, it can offer some good clues about future market direction. I 
+discuss it in both the basic and intermediate courses but newer traders often misunderstand how it can 
+be used effectively as an indicator. I wanted to cover the "proﬁle step" concept in more detail and share 
+some advanced strategies which revolve around the idea. 
+Do not confuse the cumulative volume proﬁle with the traditional Market Proﬁle. The Market Proﬁle 
+chart is the one that is more time based and has the ABCD stuff going on all over the place. There is 
+plenty of information about it all over the web if you're interested in researching it further. I do not use it 
+because I feel like placing too much focus on the Market Proﬁle can change your focus from the shorter 
+term to the longer term and that can be dangerous when the market is moving quickly. It can also 
+prevent you from seeing price action within the bid/ask and current prints which may tip you off to an 
+entry or exit you would not see on the Market Proﬁle. However, the Market Proﬁle chart can show you 
+where high volume and low volume areas were on previous days. Those high volume areas from 
+previous days may play a role in the current day's action. This is the same as using a bar chart to remind 
+you of obvious support and resistance areas which you know the whole world will be watching. With time 
+and experience, you will begin to see how you can often remember those things without needing to 
+reference a chart because you are building a chart in your head every day.
+In a nutshell, the volume proﬁle shows you where there is a lot of interest from both buyers and 
+sellers and where there is very little interest from one side. This is important because if the market 
+moves on a wave of orders which encounter very little resistance at certain prices, those are the prices 
+where there is clearly no interest from the opposing side and you, as a person attempting to read this, 
+will never be caught fading at those prices and subsequently getting run over by a train. You'll know that 
+you only want to be going with the trend in that area. Those are also the areas where you can make the 
+fast, easy money when you are on the side which has the momentum.
+The proﬁle can also be used to help you identify very clear ranges along with support and 
+resistance points. If you see a lot of volume trading between four prices and hardly any trading outside 
+of those prices, there is no reason to try a breakout trade at that point in time. You may as well 
+participate in scalping out ticks within the range (or remaining ﬂat) until it is clearly proven that buyers or 
+sellers are now willing to push the market outside of that range with heavy volume and hold it outside of 
+that range with heavy volume. 
+There are times when the proﬁle can help you determine possible entries and exits and/or areas 
+where there should be good action and there are times when what you are seeing on the proﬁle isn't 
+going to help you determine anything. I think many people put too much emphasis on the volume without 
+watching the price action or trying to get a feel for the context of the situation. This is probably partly due 
+to the gaining popularity of Market Proﬁle charts. Yes, the volume proﬁle can be important but you have 
+to view it as only one part of the equation. Heavy volume and light volume areas do not necessarily have 
+to mean anything or have an impact. It all depends on what's going on in the moment. 
+I have included some illustrations with this document to help you with the visual aspect. The 
+illustrations are contained within this document but I have also included them separately in the folder so 
+you can open one and look at it while reading the text. For example, right now I would recommend that 
+you open the separate ﬁle, "illustration 1", to view while you read through these ﬁrst explanations and 
+then do the same thing with each subsequent section. This will prevent you from having to scroll down 
+and scroll up while alternating between the explanation and the visual. Within the folder, there is also a 
+video which covers all of this in greater detail. I wanted to add the document so you would have a quick 
+visual reference when you want to revisit the ideas. 
+Understanding steps - Important or not important
+The ﬁrst thing I want to cover is the idea of the "step in the proﬁle". A "step" is an area where a 
+signiﬁcantly larger amount of volume has traded at one price than at the next price. For example, in 
+illustration 1, you will see that 18,908 had traded at the price of 126'045 while only 8,746 had traded at 
+the price of 126'050. That is a difference of over 10,000 contracts. That is signiﬁcant at that juncture 
+because even less size has traded at 126'055 and still less at 126'060. That is what I refer to as 
+"progressive downward steps". The volume gets lower and lower from price to price. This is the type of 
+area where a break through the step in the proﬁle can sometimes lead to a nice momentum move. As 
+always, the context plays a role in determining what to do but you rarely want to fade a breakout in those 
+types of areas. 
+Moving down illustration 1, you will see a step between 126'020 and 126'025 of nearly 15,000 
+contracts. While that is a signiﬁcant step in volume, this is not an area of progressive downward steps. It 
+is an area where there is a range of high volume which runs into a range of even higher volume. You can 
+see that 17,000 to 20,000 contracts traded at each price between 126'045 and 126'025. You can then 
+see that those numbers are higher from 126'020 down. So these are two range areas which run into one 
+another. Sometimes those steps are important and sometimes not. What often happens is the market 
+will move from one range to the next and then retrace back and forth between the ﬁrst few prices in each 
+range area. Eventually, one side wins out and the market moves fully into one range without retracing 
+into the other. 
+Further down, you will see that I point out two steps in volume which are completely unimportant. 
+The step from 125'310 to 125'315 and the step from 125'305 or 125'295 to the price of 125'300. While 
+there is signiﬁcantly less volume from one price to another, they all run together in a heavy volume 
+range. The 20,555 at 125'300 has 30,000+ on both sides of it and those numbers have multiple 20,000+ 
+prices on both sides of them. It just happened to be an area where, at the time, less traded there. But 
+that was earlier in the day, the market has moved away from there and if it were to get back to that price, 
+there would be no signiﬁcance due to those particular steps. 
+Finally, at the bottom of the illustration, you see another area of progressive downward steps from 
+125'285 to 125'275 which is the low of the day. If the market easily moves through the bids at those 
+prices, you will often see it break to new lows. If you see heavy volume supporting at 125'285 and 
+125'290 with no contracts getting through to 125'280, then you will often see that kind of market not 
+break the lows for some time and just sit in a small range for minutes or even hours.
+Illustration 1
+Peaks, valleys and pressure points
+When looking at the volume proﬁle column, you will often hear me refer to what I call "peaks and 
+valleys". It simply means areas of higher volume vs areas of lower volume. If you look at illustration 2, 
+you can see that there is a peak at the prices of 20.50 and 20.75 (we can't see beyond that) and there is 
+another peak at the prices between 17.50 and 16.25. In between, there is a valley where the volume is 
+substantially less at every price between 20.25 and 17.75. This illustration and illustration 3 were taken 
+from the starter video "Adapting to the ES". 
+Peaks usually act as some kind of support or resistance. The valley is often an area where no type 
+of solid read can be made. For example, in illustration 1, if you were to either buy or sell at the current 
+price of 19.00, there is no information in the proﬁle which can help you determine direction from that 
+point. You are smack dead in the middle of a light volume range which also happens to be a valley 
+between two peaks. It's a nightmare from a risk to reward perspective because you know the market 
+could easily press to either one of those peaks and you can't legitimately exit until it has moved past the 
+peaks. So if you're long at 19.00, you can't legitimately blow out unless the market gets through the low 
+of the day because the market could drop to 17.00, ﬁnd support and then shoot to 20.50. The reverse 
+holds true if you're short from 19.00. You can't legitimately blow out unless the market gets through 
+21.00 or higher because it may touch 20.50, reverse and drop to 17.00. 
+Do you see how this is a problem? You have no well deﬁned risk points and your stops are too far 
+away from your entry. You could tighten your stops to 4 or 5 ticks but if you do that, you are usually just 
+giving away money because the market is bound to range and you're going to get whipsawed on every 
+swing. I always try to avoid valleys entirely. I will play in a peak type area if I think there is good support 
+or resistance in that area or I may play for a move from a peak to a valley looking for the break through 
+the step in the proﬁle and a move through the progressive downward steps. But you will not see me 
+enter a trade in the middle of a valley unless I see some price action which seriously conﬁrms a bias. In 
+this scenario, you would never see me sell or buy at 19.00. There is no edge in a trade like that. 
+Illustration 2
+A pressure point is a spot where the market blazes through a couple prices on extremely light 
+volume and never looks back. In illustration 3, you can see a clearly deﬁned pressure point area at the 
+prices of 15.25, 15.00 and 14.75. Notice how little volume traded there. As you will see in the "Adapting 
+to the ES" video, the market snapped through these prices with zero resistance. We, as scalpers, are 
+always trying to identify potential pressure points. Prices where a lot of stop orders will instantly be 
+triggered to execute and there will be almost no volume on the other side which is willing to absorb those 
+orders. It's the easiest money there is when it works. This is why I emphasize the "before she goes" or 
+"as she goes" setups rather than the "after she goes" setup. If you are in the trade before or as the 
+pressure point is reached, you get paid very quickly and with very little risk as the market cracks that 
+point. 
+Once it moves through the pressure point, you then begin looking for the absorption and back 
+ticking. You're looking for another peak to start forming. There will almost always be more size a few 
+ticks away from the pressure point. The important thing to note is whether or not the market is retracing 
+back into that pressure point. As long as the point is holding, you can conﬁdently hold the trade, at least 
+on the initial run. You can look for another wave of movement. But if the market appears to run into a 
+wall and you see lots of back ticking and size which is starting to form a substantial peak, that is when 
+you exit. You should also usually exit if it quickly retraces back into the pressure point and holds there. 
+That pressure point is your barrier.
+Illustration 3
+Watching a proﬁle step develop and going with the power
+While I obviously never guarantee anything, what I'm about to show you is one of the most reliable 
+entries I have found over my years of trading. You will need to watch the included video to better 
+understand this but I will explain it as much as possible here.
+The gist of it is this: If you notice a lot of heavy volume trading at a price and it appears as though not 
+even a 1 lot can get through that price, the market often holds there for quite some time. It works well 
+with both breakout action and range action. Sometimes a few contracts will get through the price but the 
+important thing is how many contracts get through and how quickly does the market bounce back to the 
+holding price. 
+In this example, you will see how it plays out during a break to new highs. If you look at illustration 4, 
+you will see that the market is approaching highs. You rarely ever want to fade at the exact overnight 
+high or low so you have to be buy side biased in this area.
+Illustration 4
+In illustration 5, you will see the market made new highs. It easily moved through 127'220 and 
+127'225 and then an enormous amount of size began trading at 127'230. The prices or 220 and 225 
+could be considered a pressure point. The critical thing to note here is that even though 11,264 contracts 
+have traded at 127'230 and the market appears to have hit a wall, no sell orders are hitting back into 
+127'225. Everything is trading at one price. This is often due to spread traders adjusting. For whatever 
+reason, the sellers at 230 are willing to sell thousands at 230 but they do not want to sell any at 225 or 
+are simply incapable of hitting 225 because the buy orders at 230 will not yield for one second. 
+This is a weird treasury market phenomena. You will see similar type action in other markets at times 
+but this kind of size trading at one price without anyone trying to pay up or down is almost exclusively a 
+treasury market thing. I can't fully explain why it happens but it does and that's all I need to know. 
+When you see this, you want to go with the power which in this case, is the buy side because the 
+market has just snapped highs. Take note of the these numbers: 11,264 at 127'230 and 1360 at 127'225. 
+Illustration 5
+In illustration 6, you will see these numbers have changed. 14,628 at 127'230 and 1376 at 127'225. 
+Another 3,364 contracts traded at 230 while only 16 contracts could get through and trade at 225 again. 
+You will also see that the market continued to move up from that point. 
+Illustration 6
+If you will look back at the ES sample in illustration 3 and watch the "Adapting to the ES" video, you 
+will notice a similar type thing between 14.50 and 14.75/15.00. There was a lot of buying going on 
+between 13.00 and 14.50 but for some reason, buyers simply could not get through to that pressure 
+point again. It's a variation on the same theme. 
+Over the long term, this setup is solid. It does, on occasion, not work and when that happens, you 
+will lose a few ticks as it retraces into the pressure point area but your reward to risk is always 1:1 or 
+greater and the win percentage tends to be very high. This is not a 1 or 2 tick scalp type trade. You 
+usually see another decent push of at least 4 to 6 ticks. And when it doesn't work, there is often a 
+contextual issue that is contributing to it. A news event or a major technical analysis level or something is 
+causing a lot of havoc and the volume gets almost too weird. You may see something like 30,000 
+contracts trade instead of 14,000. That in itself can give you a clue that something may be wrong and in 
+those instances, you can actually just scratch it rather than hold for a 3 or 4 tick loss.

@@ -1,0 +1,387 @@
+NQ 
+TRADING
+A COMPLETE GUIDE ON DAY-TRADING NQ USING ORDER 
+FLOW READING TECNIQUES
+By Nic Brunelli
+1
+©ScottPulciniTrader, LLC. All Rights Reserved
+©ScottPulciniTrader, LLC. All Rights Reserved
+2
+DISCLAIMER
+• We Are Not Financial Advisors or a Broker/Dealer: Neither Scott PulciniTrader.com nor any of its officers, employees, 
+representatives, agents, or independent contractors are, in such capacities, licensed financial advisors, registered investment 
+advisers, or registered broker-dealers. ScottPulciniTrader.com does not provide investment or financial advice or make investment 
+recommendations, nor is it in the business of transacting trades, nor does it direct client commodity accounts or give commodity 
+trading advice tailored to any particular client’s situation. Nothing contained in this communication constitutes a solicitati0on, 
+recommendation, promotion, endorsement, or offer by ScottPulciniTrader.com of any particular security, transaction, or investment. 
+• Securities Used as Examples: The security used in this example is used for illustrative purposes only. ScottPulciniTrader.com is not 
+recommending that you buy or sell this security. Past performance shown in examples may not be indicative of future performance. 
+• Return on Investment “ROI” Examples: The security used in this example is for illustrative purposes only. The calculation used to 
+determine the return on investment “ROI” does not include the number of trades, commissions, or any other factors used to 
+determine ROI. The ROI calculation measures the profitability of investment and, as such, there are alternate methods to 
+calculate/express it. All information provided are for educational purposes only and does not imply, express, or guarantee future 
+returns. Past performance shown in examples may not be indicative of future performance. 
+• Investing Risk: Trading securities can involve high risk and the loss of any funds invested. Investment information provided may not 
+be appropriate for all investors and is provided without respect to individual investor financial sophistication, financial situation, 
+investing time horizon, or risk tolerance. This Material may not be reproduced or distributed, in whole or in part, without prior 
+written permission of ScottPulciniTrader.com. Any other reproduction or distribution, in whatever form and by whatever media, is 
+expressly prohibited without the prior written consent of ScottPulciniTrader.com
+Reproduction, adaptation, distribution, public display, exhibition for profit of this material is prohibited under penalty of law.
+WHY 
+TRADE THE 
+NQ?
+©ScottPulciniTrader, LLC. All Rights Reserved
+3
+NQ is a very thin product. It moves fast, and 
+provides lots of opportunities even in slow 
+times
+NQ can trend. Gives big opportunities for trend 
+traders
+NQ can swing aggressively. That gives many 
+opportunities for contrarian traders
+NQ likes to gravitate around certain levels and 
+behave with patterns that tends to repeat  
+PART ONE: 
+ORDERFLOW 
+PATTERNS
+©ScottPulciniTrader, LLC. All Rights Reserved
+4
+ 
+UNDERSTANDI
+NG HOW 
+PRICE MOVES
+©ScottPulciniTrader, LLC. All Rights Reserved
+5
+In order to find high probability trades, we need to to 
+understand how and why price moves from one level 
+to another, how are swings created.
+Price is attracted to liquidity. Liquidity is provided by 
+resting orders on the Limit Order Book from passive 
+buyers/sellers.
+Aggressive participants market buy or sell taking the 
+liquidity provided by the passive participants.
+When the predominant side of aggressive participants 
+runs out of steam, most likely the other side will come 
+into play, creating the market swings.
+EXAMPLE
+©ScottPulciniTrader, LLC. All Rights Reserved
+6
+BOOK 
+IMBALANCE
+©ScottPulciniTrader, LLC. All Rights Reserved
+7
+Another factor that moves prices is 
+the intent of trade. A large book 
+imbalance can skew the auction 
+causing the best bid/ask to move 
+away.
+NQ tends to move too fast to be 
+able to spot 1 tick imbalances, but 
+it’s important to understand market 
+dynamics and how participants 
+interact between one another.
+EXAMPLE
+©ScottPulciniTrader, LLC. All Rights Reserved
+8
+ABSORBTI
+ON vs 
+EXHAUSTI
+ON
+©ScottPulciniTrader, LLC. All Rights Reserved
+9
+Exhaustion: lack of buying/selling activity from 
+the aggressive players. Easily detected in the 
+microstructure, often, but not always can 
+determine a change of direction in the price. 
+When there’s a exhaustion from the buyers 
+activity, is often followed by aggressive sellers, 
+pushing price down and vice versa.
+Absorption: when all market orders gets 
+absorbed by the resting orders in the book, 
+causing the price to stop and often reverse 
+course.
+EXHAUSTION 
+EXAMPLE
+©ScottPulciniTrader, LLC. All Rights Reserved
+10
+ABSORBTION 
+EXAMPLE
+©ScottPulciniTrader, LLC. All Rights Reserved
+11
+KEEPING A 
+TIGHT RISK
+©ScottPulciniTrader, LLC. All Rights Reserved
+12
+To trade successfully, we need to keep our risk in 
+control. Getting out of a losing trade soon is key, as 
+well as letting a profit run
+By understanding how price swings develop, with 
+absorption, exhaustion, and book imbalances, we can 
+identify high probability entries while keeping a very 
+tight stop loss
+NQ likes to travel on average 4-6 points per swing and 
+can often run in blocks of 10 points. Entering in a 
+trade with a risk of 1-2 points is our goal in order to 
+have an optimal risk/reward. The orderflow patterns 
+described will meet our criteria
+ABSORBTION 
+ENTRY EXAMPLE
+©ScottPulciniTrader, LLC. All Rights Reserved
+13
+EXHAUSTION 
+ENTRY EXAMPLE
+©ScottPulciniTrader, LLC. All Rights Reserved
+14
+BOOK 
+IMBALANCE 
+ENTRY
+©ScottPulciniTrader, LLC. All Rights Reserved
+15
+PART TWO: NQ LEVELS
+©ScottPulciniTrader, LLC. All Rights Reserved
+16
+ADDING A 
+LAYER OF 
+PROBABILIT
+Y
+©ScottPulciniTrader, LLC. All Rights Reserved
+17
+During the trading day, the described setups happen 
+countless times. Often opposing each other. Should we 
+take all of them?
+If we were to take every single setup, we could be 
+stopped out too many times, so we need to add a layer 
+of probability in our favor by selecting the best trades
+NQ likes to travel and react in particular around certain 
+levels that repeat over time
+By entering in trades using order flow setups that occur 
+around those levels, we increase the odds in our favor.
+THE 
+PRIMARY 
+LEVELS: 
+50s and 
+00s
+©ScottPulciniTrader, LLC. All Rights Reserved
+18
+The 50s and the round levels tend to be pivotal 
+areas, with strong long term liquidity often sitting 
+here
+Order flow patterns found close to these levels can 
+provide very strong opportunity for complete 
+reversal
+If the price is experiencing a run (or a drop) from 
+the previous level above or below, often times it will 
+get close to the level but reverse prior touching it. 
+If the price breaks above or below these level, often 
+times there will be a pull back and re-test and/or 
+gravitate around them
+EXAMPLE 
+TRADE 
+©ScottPulciniTrader, LLC. All Rights Reserved
+19
+50 and 
+RETEST
+©ScottPulciniTrader, LLC. All Rights Reserved
+20
+THE 20 
+MULTIPLES
+©ScottPulciniTrader, LLC. All Rights Reserved
+21
+When falling from 00, price often will stop a 60 before reaching 50
+When pushing above the 00s, price often will reach 20 before a pause
+Between 20 and 40 the price often tends to range. 40 often tends to 
+stop prices before reaching 50
+The 20,40,60 and 80 
+As secondary type of levels, the multiple of 20 are often strong levels of 
+support/resistance, and very often some strong liquidity is sitting there
+LIQUIDITY 
+AREAS
+©ScottPulciniTrader, LLC. All Rights Reserved
+22
+LIQUDITY AT 40
+©ScottPulciniTrader, LLC. All Rights Reserved
+23
+LIQUIDITY AT 
+20
+©ScottPulciniTrader, LLC. All Rights Reserved
+24
+LIQUIDITY AT 
+80
+©ScottPulciniTrader, LLC. All Rights Reserved
+25
+©ScottPulciniTrader, LLC. All Rights Reserved
+26
+LIQUIDITY AT 60
+LIQUIDITY AT 80
+©ScottPulciniTrader, LLC. All Rights Reserved
+27
+©ScottPulciniTrader, LLC. All Rights Reserved
+28
+LIQUIDITY AT 40
+THE ACTION 
+AREAS
+• Between the primary and secondary levels there are 
+other areas where price tends to react. Strong 
+liquidity is not always seen here.
+• 05-06 / 10 / 15-18 / 25-26 / 30 / 36-38 / 46-48 / 55 / 
+66 / 75-76 / 88 / 95-96
+• When getting involved in a trade after an order flow 
+pattern, better make sure it is at one of those levels 
+for higher probability of success.
+• If the price experiences a 10 points move, higher 
+chances are to have a retracement from one of those 
+levels 
+©ScottPulciniTrader, LLC. All Rights Reserved
+29
+©ScottPulciniTrader, LLC. All Rights Reserved
+30
+©ScottPulciniTrader, LLC. All Rights Reserved
+31
+©ScottPulciniTrader, LLC. All Rights Reserved
+32
+©ScottPulciniTrader, LLC. All Rights Reserved
+33
+PART THREE: TREND 
+OR RANGE?
+©ScottPulciniTrader, LLC. All Rights Reserved
+34
+ADDING 
+YET 
+ANOTHER 
+PROBABILI
+TY LAYER
+35
+• We understand how price moves. We 
+understand how NQ in particular moves 
+around certain levels. Is that enough?
+• Getting into trades when the price is 
+trending or in a range will add another level 
+of probability in our favor
+• Trend lines will help define high probability 
+and low-risk entries in during range-
+expansion times
+• Volume Profile will help finding high 
+probability and low-risk entries during 
+range-compression times
+©ScottPulciniTrader, LLC. All Rights Reserved
+©ScottPulciniTrader, LLC. All Rights Reserved
+36
+©ScottPulciniTrader, LLC. All Rights Reserved
+37
+©ScottPulciniTrader, LLC. All Rights Reserved
+38
+TRADING RANGE AFTER A 
+SWEEP 
+©ScottPulciniTrader, LLC. All Rights Reserved
+39
+©ScottPulciniTrader, LLC. All Rights Reserved
+40
+PART FOUR: ADDITIONAL 
+ORDER FLOW PATTERNS
+SPOOFING
+LAYERING
+BOOK FLIPPING
+ICEBERGS
+©ScottPulciniTrader, LLC. All Rights Reserved
+41
+SPOOFING
+• A spoof order is an attempt to skew the acution by 
+placing a large limit order on the book with no real 
+intention of being executed
+• Usually spoofs appear randomly in the LOB during the 
+course of the day for a very short time
+• Usually they try to move the price in a certain 
+direction
+• Look for a move back towards the spoof 
+©ScottPulciniTrader, LLC. All Rights Reserved
+42
+©ScottPulciniTrader, LLC. All Rights Reserved
+43
+©ScottPulciniTrader, LLC. All Rights Reserved
+44
+©ScottPulciniTrader, LLC. All Rights Reserved
+45
+LAYERING
+• Layering is typically another form of spoofing, done 
+on a multiple level
+• However it is hard to say if it has manipulative 
+reasons. Sometimes a market participant distributes 
+orders on multiple levels with real intentions of being 
+executed by having priority in the queue.
+• When appearing at the high or low of the day can 
+likely mean a reversal, look for signs of exhaustion on 
+the other side
+©ScottPulciniTrader, LLC. All Rights Reserved
+46
+©ScottPulciniTrader, LLC. All Rights Reserved
+47
+©ScottPulciniTrader, LLC. All Rights Reserved
+48
+BOOK 
+FLIPPING
+• Often seen during trends. Limit orders getting pulled 
+on one side and added to the other side, fueling the 
+price momentum
+• Orders can be pulled and added, or executed and 
+immediately added on the other side of the book
+• Sometimes hard to detect as they are getting pulled 
+right before the price reach
+• Big orders are easier to spot and more reliable as 
+confirmation of momentum.
+©ScottPulciniTrader, LLC. All Rights Reserved
+49
+©ScottPulciniTrader, LLC. All Rights Reserved
+50
+©ScottPulciniTrader, LLC. All Rights Reserved
+51
+ICEBERG 
+ORDERS
+• The order book shows only a small portion of the full 
+order. Once that small portion gets filled, immediately 
+the remaining part of the order gets submitted
+• It’s often used by big players to hide their bigger size 
+from the book, and not skew the auction
+• Can be used to determine big players intentions in 
+some markets, however it provides little to no use on 
+NQ
+©ScottPulciniTrader, LLC. All Rights Reserved
+52
+©ScottPulciniTrader, LLC. All Rights Reserved
+53
+PUTTING IT 
+ALL 
+TOGETHER
+• In the early stage, avoid the first half an hour of the 
+day because it will be too fast. There are really a lot of 
+opportunities during the day, you don’t need get 
+involved when the market is still undecided
+• After the first half an hour check the situation. Is the 
+market trending or is it ranging?
+• If it’s a range day, look for exhaustions at the edges of 
+the Volume Profile when entering the trade, and look 
+for a target at POC of VWAP.
+• If it’s a trend day, look for reversal patterns on the 
+trendline and NQ levels, as well as consolidation 
+range patterns.
+©ScottPulciniTrader, LLC. All Rights Reserved
+54
+MORE TO 
+CONSIDER
+• ALWAYS get out immediately if volume on the other 
+side comes in. When you least expect it, a reversal 
+can come against you and never come back. 6-10 ticks 
+stop is enough if the entry was good.
+• Consider being done after 30 minutes of trading. We 
+tend to lose focus and discipline after some time and 
+may not be taking good decisions. 
+• Do not listen to noise from outside sources. The 
+relationship between buyers and sellers in that exact 
+moment is all you need to focus on.
+• NEVER expect anything from the market. No bias. 
+Only look for high probability setups with tight risk.
+©ScottPulciniTrader, LLC. All Rights Reserved
+55
+EXERCISE
+S
+©ScottPulciniTrader, LLC. All Rights Reserved
+56

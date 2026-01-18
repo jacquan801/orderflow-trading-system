@@ -1,0 +1,681 @@
+What Are Supply and Demand Zones in Trading?
+Price moves because of imbalances between buyers and sellers, and supply and demand zones mark where these 
+imbalances are likely to occur. A demand zone is where price has previously moved aggressively upward, signaling 
+strong buying interest. A supply zone is where price has dropped sharply, revealing strong selling pressure.
+Identifying Supply and Demand Zones
+•Demand Zone: A fresh area where buyers previously overwhelmed sellers, causing a strong upward move.
+•Supply Zone: A fresh area where sellers previously overpowered buyers, leading to a sharp drop in price.
+•The best zones are untested, meaning price has not returned to them yet.
+•The stronger the move away from a zone, the stronger the imbalance, increasing the likelihood of a reaction when price 
+revisits.
+Course Material 
+•
+What IS and what is NOT supply & demand
+•
+The logic behind a supply and demand zone
+•
+Types of zones (PV’s & CP’s)
+•
+Structure of a zone
+•
+How to trade a zone (entry, stop loss, take profit)
+•
+Placing an order
+•
+How to draw a zone
+•
+Which timeframe should you trade?
+•
+Multiple timeframe analysis 
+•
+How to qualify a zone
+•
+Confirmation trading using supply and demand zones
+•
+Set and forget trading using supply and demand zones
+•
+Odds Boosters (Strength of move, liquidity)
+•
+Trading Psychology 
+What is NOT a Supply | Demand Zone? – Common Mistakes 
+A common misconception is that supply and demand zones are just highs and lows of price. While 
+every candle represents supply and demand, a true zone is different.
+•A valid supply and demand zone MUST show a strong imbalance, meaning price moves away 
+aggressively with little hesitation. This indicates institutions or large market participants stepped in, 
+creating a significant shift in supply and demand. Weak moves away suggest there wasn’t enough 
+buying or selling pressure to make the zone significant
+•We do NOT cut through candles when mapping out or supply and demand zones
+FIG 1
+FIG 2
+FIG 1
+FIG 2
+This is just mapping out the highs and lows  
+What is NOT a Supply | Demand Zone? – Supply and Demand is NOT Support and Resistance 
+Resistance 
+Supply 
+Basing
+Strong move
+Every supply and demand zone has 2 key elements: BASING and a STRONG/FAST MOVE AWAY. This is what 
+separates supply and demand zones from simple support and resistance levels. Unlike support and resistance, which 
+focus on general price areas, supply and demand zones require specific candle formations to confirm the presence of 
+institutional buying or selling pressure.
+What is the LOGIC behind a supply and demand zone? – Why this strategy makes LOGICAL sense!
+Supply and demand zones are not created intentionally by banks and institutions, but they do leave 
+footprints on a price chart inadvertently . These zones form because only large players with millions of 
+dollars can generate the explosive moves that define supply and demand imbalances.
+These are the 2 parts of a zone 
+Formation of the Basing
+•Begins when price is in equilibrium, meaning buying and selling are balanced, leading to a range bound market 
+where supply and demand is balanced 
+Breakout from Equilibrium
+•The second part of the zone forms when buyers exhaust sellers, and price breaks out of the range, shooting off in 
+one direction. (next slide)
+This is PHASE 1 of creating a 
+demand zone. 
+Price is ranging at an 
+equilibrium where supply and 
+demand are almost balanced 
+Formation of the Basing
+What is the LOGIC behind a supply and demand zone? – Why this strategy makes LOGICAL sense!
+Breakout from Equilibrium
+Breakout of Equilibrium – Demand Zone
+•
+Price ranges as buyers and sellers battle for 
+control. Sellers try to push price down, but 
+the buyers (banks and large players) absorb 
+the sell orders and eventually overpower 
+them.
+•
+This leads to a sharp price move up, 
+marking the breakout point as a key demand 
+zone. This is the footprint left on the chart 
+by the large players, showing where the big 
+players took control.
+This is PHASE 2 of creating a 
+demand zone. 
+Buyers were OBJECTIVELY 
+stronger than sellers, causing a 
+strong move up
+What is the LOGIC behind a supply and demand zone? – Why this strategy makes LOGICAL sense!
+The Return to the Zone – Unfilled Orders
+•
+When price moves away FAST from equilibrium, there were so many buyers that price shot up, leaving 
+unfilled buy orders. The logic behind why we buy the pullback to a zone is that we are buying at a 
+place where the banks and large players OBJECTIVELY were buying before, and since there was such 
+a fast move away, there are unfilled orders left there. 
+•
+We are trying to get in on the 2nd move, where the banks and large players have left over buy orders 
+they want to be filled that couldn’t be filled before
+This is where the leftover 
+buy orders are sitting
+at, and this is also where 
+WE buy as supply and 
+demand traders
+Types of Supply and Demand Zones (1)
+FIG 1
+FIG 2
+Rally
+Base
+Drop
+Base
+Drop
+Rally
+FIG 1
+FIG 2
+A Rally-Base-Drop Supply Zone
+A Drop-Base-Rally Demand Zone
+Supply 
+Demand 
+1.Valleys & Peaks (VP’s)
+1. Usually found at the tops and bottoms of price movements.
+2. These are clear swing points where price strongly reverses.
+3. Often reactions to previous zones 
+There are 2 Types of formations 
+1. Drop-Base-Rally (DBR) – For Demand
+2. Rally-Base-Drop (RBD) – For Supply
+Types of Supply and Demand Zones (2)
+2. Continuation Patterns (CP’s)
+1. Usually found in the middle of price
+2. They indicate a pause in momentum, rather 
+than a reversal of price
+3. Often found as a single candle basing
+There are 2 Types of formations 
+1. Rally-Base-Rally (RBR) – For Demand
+2. Drop-Base-Drop (DBD) – For Supply
+FIG 1
+FIG 2
+Drop
+Base
+Drop
+Base
+Rally
+Rally
+FIG 1
+FIG 2
+A Drop-Base-Drop Supply Zone
+A Rally-Base-Rally Demand Zone
+Both  of these trades were called out before, in the Daily Market Breakdown Videos
+Clips taken from the Daily Market Breakdown Videos
+Structure of a Supply & Demand Zone (1) – The Basics
+Each supply and demand zone consists of two key levels:
+•Proximal Line: The lower line for supply | The upper line for demand
+•Distal Line: The higher line for supply | The lower line for demand
+The area between the proximal and distal lines represents the supply or demand 
+zone. The best zones show strong moves away, confirming a significant 
+imbalance
+Proximal Line
+Distal Line
+Supply   Zone
+Distal Line
+Proximal Line
+Demand   Zone
+Structure of a Supply & Demand Zone (2) – The Basing
+•The basing area is where price consolidates before a strong 
+move away.
+•The best bases are tight and well structured, typically 
+consisting of 1 to 4 candles.
+•Wide and messy bases with too many candles suggest 
+weaker imbalances and should be avoided.
+A lot of basing 
+candles in this 
+zone, and they are 
+not well 
+structured.. very 
+messy
+Only 4 basing 
+candles, and the 
+structure is very 
+uniform and 
+clean looking
+Poor Basing
+Good Basing
+Structure of a Supply & Demand Zone (3) – The Move Away
+•Poor Move Away 
+•
+Price drifts away slowly with choppy price action.
+•
+No strong momentum or decisive breakout.
+•
+Often results in a weak reaction when price returns.
+•Decent Move Away 
+•
+Clear directional move with strong momentum.
+•
+Multiple consecutive candles in the same direction.
+•
+Shows a solid imbalance but not the strongest reaction.
+•A+ Move Away
+•
+Explosive move away with large-bodied candles.
+•
+No hesitation or wicks in the breakout.
+•
+Signifies a strong imbalance and high probability reaction on return.
+•Gap Move Away
+•
+Price gaps up or down from the zone without trading through it.
+•
+Indicates extreme supply or demand imbalance.
+•
+Often leads to strong reactions 
+*The best zones are created by the best moves away. A weak move away 
+means the zone is less likely to hold on a retest.
+*The worst zones can work, and the best zones can fail. It is all a probability
+game and letting your R:R work out in the long run
+FIG 1
+FIG 2
+FIG 3
+FIG 4
+FIG 1
+FIG 2
+FIG 3
+FIG 4
+Poor
+Gap
+Decent
+A+
+Structure of a Supply & Demand Zone (4) – Different Types of Zones
+•
+Supply and demand zones won't always look the same, basing formations can vary depending on market conditions
+•
+Some zones will have tight consolidation, while others may have wicks rejecting a level multiple times before the 
+move away. Here are some examples of different basing structures you might encounter.
+•
+My favorite basing is when the zone has 1-2 candles 
+Doji Candle Basing (not my favorite)
+Multiple Candle Basing – Messy
+Single Candle Basing – My Favorite
+Trading a Supply/Demand Zone (1) - Entry
+There are two main ways to enter a trade when price returns to a 
+supply or demand zone 
+1. Pending Limit Order (Best Entry Method)
+•Place a limit order just right before the proximal line of the zone.
+•This allows you to enter automatically when price taps the zone.
+•Ensures you get the best possible risk-to-reward ratio.
+2. Market Order (If You're Late)
+•If price has already entered the zone, you can enter manually with a 
+market order.
+•This method requires quick execution and is not advised. You may 
+get a slightly worse or even better entry, but the setup is still valid.
+Using a limit order ensures precision, while a market order is useful 
+when reacting in real time. Always manage risk properly by setting a 
+stop loss outside the zone.
+Pending Limit Buy Order
+Trading a Supply/Demand Zone (2) – Stop Loss
+Standard
+Standard Stop Loss Placement
+•Place stop loss just below the demand zone for long 
+positions. And above the supply zone for short positions
+•A wider stop loss gives more room for price action but 
+lowers your Risk-to-Reward (R:R) ratio
+•A tighter stop loss increases your R:R but might get hit by 
+normal market fluctuations
+Wide
+Very Conservative
+*There is no right or wrong when it comes to stop loss 
+placement, some prefer standard, and some prefer a very 
+conservative stop loss
+*It is important that you backtest this when you start to 
+backtest your supply and demand strategy, from there you 
+can decide which stop loss size you will pick for the trades 
+that you take
+Trading a Supply/Demand Zone (3) – Take Profit
+Take Profit Strategies
+•Standard R:R (Risk-to-Reward)
+A simple approach where you set a fixed R:R ratio (e.g., 1:1, 1:2) and take profit 
+once that ratio is reached. This provides clarity and a consistent strategy, 
+ensuring you stick to a predefined risk level.
+•Target Opposing Zones
+You can choose to target the nearest opposing demand or supply zone. This 
+method takes advantage of price reversals at key levels, giving your trade a 
+natural exit point. The risk here is that price might not reach the zone, so you may 
+miss out on potential gains.
+•Target Opposing Structure (Previous High/Low)
+Another option is to target the previous high or low of price action. This strategy 
+focuses on the market's structural points, allowing you to exit once price has 
+moved through significant levels
+•No Take Profit (Trailing Stop)
+For traders looking for more flexibility, you can choose not to set a take profit and 
+instead trail your stop loss as price moves in your favor. This allows you to lock in 
+profits while still giving the trade room to run if the trend continues. The 
+challenge here is managing the stop and deciding when to lock in profit 
+manually.
+FIG 1
+FIG 1
+FIG 2
+FIG 3
+FIG 2
+FIG 3
+Opposing Supply Zone
+Opposing Structure High
+Risk:Reward
+Trading a Supply/Demand Zone (4) – Trade Management
+Trade Management: When to Move Your Stop Loss?
+There’s no universal answer for when to move your stop loss. It’s a matter of testing different methods to see what 
+works best for you and gives you the confidence to stick with your strategy. Here are some options 
+1.Don’t Touch the Stop Loss, Let the Trade Play Out
+Stick with your original stop loss and let the trade unfold naturally. This method requires trust in your setup and 
+strategy, ensuring that you don't intervene too soon and let the trade hit its natural conclusion.
+2.Move Stop Loss to Break Even After Achieving Certain R:R (e.g., 1:1)
+Once your trade reaches a certain R:R (e.g., 1:1), move your stop loss to break even. This approach is great for traders 
+targeting larger R:R ratios as it minimizes risk once the trade has made some favorable movement. But this can lead to 
+being stopped out too early and missing the move
+3.Move Stop Loss to 1/2 Risk After Achieving Certain R:R
+Once your trade hits a certain R:R, move your stop loss to half of your original risk (e.g., if you risked 1%, move it to 
+0.5%). This gives the trade more room to breathe while protecting you from a larger loss if price retraces.
+4.Move Stop Loss Along with Price
+As the price moves in your favor, adjust your stop loss accordingly. You can look for higher probability zones on lower 
+timeframes to place your stop just below, locking in profit while providing solid protection as the market moves.
+Remember: Never move your stop loss wider. You’ve already determined your risk before entering the trade, 
+widening the stop loss after entry increases exposure and is counterproductive to disciplined risk management.
+Trading a Supply/Demand Zone (5) – Using TradingView (1)
+Connect Your Broker to TradingView
+To place real trades directly from TradingView, connect your broker account to the platform. This integration allows 
+seamless order execution, chart analysis, and trade management all in one place. There are over 80+ brokers to 
+choose from that you can connect to TradingView. This is an easy way to place orders and manage trades!
+Trading a Supply/Demand Zone (5) – Using TradingView (2)
+Use the Risk-to-Reward Tool
+- TradingView offers a built in Risk-to-Reward tool that helps you set your stop loss and take profit 
+based on your desired R:R ratio. This tool is essential for visualizing your trade's potential 
+outcome before entering and ensures disciplined risk management
+Step 1: For longs, click on the ‘long position’ tool, 
+and for shorts, use the ‘short position’ tool. 
+- Move the risk reward and form your entry around 
+the zone, picking your stop loss placement, and 
+take profit placement as well
+Step 2: Once your entry, stop loss, and take profit 
+are all in the correct place, right click on the risk-
+reward tool and click on ‘Create limit order…” But 
+you must be logged into your broker for this to work
+Step 3: This will bring up the order panel. From here, 
+all you need to do is adjust your risk %. I always 
+recommend to risk no more than 1% of your 
+account. There is no need to adjust anything else, 
+because your stop loss, entry and take profit are 
+already implemented from the risk-reward tool
+Drawing a Supply/Demand Zone
+Proximal Line
+Distal Line
+After identifying your imbalance and the zone, the next 
+step is to precisely mark its boundaries. 
+For a demand zone, you draw the distal line at the 
+lowest wick of the basing candles, as this marks the 
+furthest point where buyers absorbed selling pressure 
+before price launched upward. The proximal line is 
+placed at the top of the body or wick of the basing 
+structure, representing the closest level where buyers 
+took control and initiated the strong move away.
+For a supply zone, the process is the opposite. The 
+distal line is placed at the highest wick of the basing 
+candles, marking the farthest point sellers defended 
+before price dropped aggressively. The proximal line is 
+set at the bottom of the body or wick of the basing 
+structure, identifying the nearest level where selling 
+pressure overwhelmed buyers.
+*The key is to capture the exact area where the 
+imbalance between supply and demand took place, 
+ensuring that your zones are drawn accurately for 
+effective trade execution.
+Drawing a Supply/Demand Zone – Size of the Zone
+Small Zone
+Medium Zone
+Large Zone
+In the 3 screenshots below, you’ll see the difference between a small, medium, and large demand zone. Each variation 
+impacts the risk-to-reward ratio in a unique way:
+•A small zone provides the best risk-to-reward ratio but has a higher chance of getting stopped out before price reacts
+•A medium zone offers a balanced approach, increasing the likelihood of execution while still maintaining a good risk-
+to-reward ratio
+•A large zone has the highest probability of getting filled but comes at the cost of a lower risk-to-reward ratio.
+*Choosing the right zone size depends on your risk tolerance and trading objectives.
+Trading Timeframes to Use (1) – Timeframe Combinations (Multiple Timeframe Analysis)
+Multiple Timeframe Analysis for Supply and Demand Trading
+In supply and demand trading, using multiple timeframes helps confirm setups and 
+align with the overall trend. Here’s how you can apply it to day trading and swing trading
+•Day Trading
+• 1m entry = 15m higher timeframe
+• 5m entry = H1 higher timeframe 
+• 15m entry = H4 higher timeframe
+•Swing Trading
+• H1 entry = 1D higher timeframe
+• H4 entry = 1W higher timeframe
+• 1D entry = 1M higher timeframe
+The Fractal Nature of Price
+Price is fractal, meaning the same supply and 
+demand principles apply across all timeframes. You 
+can trade whatever timeframes suit you, as the 
+market structure remains the same whether you're 
+on the 1m chart or the 1M chart.
+•There is no "best" timeframe to trade on. What 
+matters is finding the timeframe that aligns with your 
+lifestyle.
+•Whether you’re a day trader or swing trader, you 
+apply the same supply and demand concepts to any 
+timeframe you choose.
+•The key is consistency and understanding how price 
+behaves on the timeframe you're most comfortable 
+with.
+Trading Timeframes to Use (2) – Day Trading or Swing Trading?
+Trading Timeframes: Choose Based on Your Lifestyle
+Day Trader (Active Lifestyle)
+•If you can be at your computer for most of the day, consider being a day trader. You can enter trades on short 
+timeframes like the 1m, 5m, or 15m, capitalizing on intraday price movements
+• This style requires quick decision making and constant monitoring and can lead to higher stress levels because 
+everything is moving so fast.
+•I do not recommend beginner traders to day trade, I would be learning how to trade on swing trading timeframes, not 
+only because it is slower, but because it can help you learn how to be patient and wait for high quality setups to be 
+formed
+Swing Trader (Busy Lifestyle)
+•If you have a busier schedule and can’t monitor the markets constantly, swing trading might be a better fit. You can 
+enter trades on the H1, H4, or 1D timeframes, holding positions for several hours or days. 
+•This approach requires less time in front of the screen and is better suited for those with other commitments such as 
+kids, or a full-time job
+•This is the best approach to trading if you have a busy 9-5 job where you will have to enter trades on your phone while 
+you are working (just don’t get caught!!!!) 
+•If you are entering trades on the H1 or H4, sometimes it can take several hours or days to pull back to your zone, which 
+give you time to place trades when you get home from work, if you can’t be on your phone too much at work
+Multiple Timeframe Analysis – HTF Zone in Control
+ODDS BOOSTER
+(The timeframe sequence we will use for the examples will be the H1-1D)   [1D=HTF] [H1=ETF]
+Multiple Timeframe Analysis with Supply and Demand Zones
+Using multiple timeframes increases accuracy by aligning higher timeframe zones with 
+lower timeframe entries.
+➢This is one of the best ways of boosting your odds of the trade working out, because 
+you are aligned with the higher timeframe zones
+➢The higher the timeframe the zone is, the more power it has. For example, a 1W 
+demand zone is stronger than an H4 supply zone
+1. Identify Higher Timeframe Zones (HTF) [1D]
+•Map out supply and demand zones on your higher timeframe 
+•Wait for price to reach a key HTF zone before looking for trade opportunities
+2. Drop to Entry Timeframe (ETF) [H1]
+•Once price reaches the HTF zone, switch to your entry timeframe 
+•Look for fresh demand or supply zones on your ETF forming within, or near HTF zones
+HTF = Higher TimeFrame | ETF = Entry TimeFrame
+How to apply it
+Multiple Timeframe Analysis – HTF Zone in Control (2)
+ODDS BOOSTER
+(The timeframe sequence we will use for the examples will be the H1-1D)   [1D=HTF] [H1=ETF]
+1. Identify Higher Timeframe Zones (HTF) [1D]
+•Map out supply and demand zones on your higher timeframe 
+•Wait for price to reach a key HTF zone before looking for trade opportunities
+1D Demand Zone (HTF)
+We waited for price to 
+retrace to our HTF demand 
+zone. Once price touched 
+the proximal line, that was 
+our signal to go down to our 
+ETF to look for trades
+PATIENCE PAYS
+This stage of trading 
+requires discipline and 
+patience. Instead of 
+worrying about whether the 
+price will pull back, we 
+focus on executing our plan 
+without hesitation. Our job 
+is not to chase price or force 
+trades but to react when the 
+market presents a clear 
+opportunity.
+If a pullback happens, we 
+are ready with our entry 
+plan. If it doesn't, we accept 
+it and move on, knowing 
+that opportunities are 
+endless. Trading is a game 
+of probabilities, not 
+predictions, and mastering 
+patience is what separates 
+consistent traders from 
+impulsive ones
+Multiple Timeframe Analysis (1) – HTF Zone in Control (3)
+ODDS BOOSTER
+(The timeframe sequence we will use for the examples will be the H1-1D)   [1D=HTF] [H1=ETF]
+1D Demand Zone in Control (HTF)
+On our ETF, we noticed a 
+demand zone that was 
+formed right at the HTF 
+demand zone. Then as price 
+continued to move up, a 2nd 
+demand zone was formed 
+as well, offering us another 
+entry. 
+2. Drop to Entry Timeframe (ETF) [H1]
+•Once price reaches the HTF zone, switch to your entry timeframe 
+•Look for fresh demand or supply zones on your ETF forming within, or near HTF zones
+H1 Demand Zone (ETF)
+H1 Demand Zone (ETF)
+2 Ways to Qualify a Zone  
+For a supply or demand zone to be tradeable, it must break an opposing zone OR remove a 
+trendline, both are not required
+Break an Opposing Zone:  Demand zones must break a previous supply, and supply zones 
+must break a previous demand
+•Remove an Opposing Trendline: The zone is only valid if price breaks the trendline that 
+was supporting the previous trend
+ODDS BOOSTER
+FIG 1
+FIG 2
+FIG 2
+FIG 1
+Opposing Supply zone
+removed 
+Trendline Removed
+*IMPORTANT* - Zones must be FRESH! 
+• It Must Be a Fresh Zone: Price must not have returned to the zone yet, tested zones lose their 
+strength and reliability.
+-This confirms a true shift in market control, filtering out weak zones and ensuring high probability 
+trade setups.
+ODDS BOOSTER
+Fresh Demand Zone
+Tested Demand Zone
+Confirmation Entries (1) – How to Confirm Your Entry [Zone Removed]
+What Is Confirmation Trading with Supply and Demand?
+Confirmation trading is about using multiple timeframe analysis to refine trade entries. 
+Instead of blindly trading every higher timeframe zone, we look for lower timeframe zones 
+that form inside or near them.
+A valid confirmation setup must either:
+•
+Remove an opposing supply zone - showing that momentum has shifted
+•
+Remove a trendline - showing a change of trend
+We saw this image earlier in the multiple 
+timeframe analysis slide. This is a great 
+example of waiting for our higher timeframe 
+zone to take control, and then trading along 
+with that higher timeframe zone after 
+opposing supply was removed 
+Supply Removed
+Supply Removed
+Confirmation Demand Zone
+Confirmation Demand Zone
+Confirmation Entries (2) – How to Confirm Your Entry – [Trendline Removed]
+Trendline
+Trendline Removed
+HTF DEMAND ZONE
+When price contacted our
+HTF demand zone where the red
+circle is, that was our signal to look
+for a trendline break for a confirmation
+entry on our ETF 
+ETF DEMAND ZONE
+Set and Forget Entries (1) – No Confirmation Needed 
+A high-odds set and forget trade follows the trend and relies on fresh supply or demand zones without needing extra 
+confirmation. By aligning multiple timeframes, we increase the probability of a successful set and forget trade.
+A high-odds set and forget trade must:
+•
+Follow the higher timeframe trend
+•
+Have an entry timeframe trend in the same direction
+*This approach stacks confluences, making the zone more reliable while keeping execution simple.
+Higher Timeframe
+Entry Timeframe
+Higher timeframe uptrend
+Entry timeframe uptrend
+High-odds demand zone
+Odds Boosters (1) – Strength of the Move Away 
+What Is an Odds Booster?
+An odds booster increases the probability of a supply or demand zone holding by adding extra confluence. One of 
+the strongest odds boosters is the strength of the move away from the zone.
+A high-quality zone should:
+•
+Have an explosive move away, showing a clear imbalance in supply and demand.
+•
+Form a Marubozu candle as price leaves the basing, meaning little to no wicks, signaling strong momentum.
+The cleaner and stronger the departure, the higher the odds of the zone holding when price returns.
+Explosive large Candle
+ODDS BOOSTER
+Odds Boosters (2) – Liquidity Trap Before Zone
+One of the strongest odds boosters is when a 
+support or resistance liquidity trap forms right 
+before the zone.
+A high-quality zone should:
+•
+Have a clear support or resistance level 
+before the zone, where many traders place 
+entries.
+•
+Trap liquidity as traders enter too early, 
+meaning their stop losses sit right where our real 
+supply or demand zone is.
+•
+Use that liquidity to fuel our trade, as price 
+sweeps their stop losses and reverses from the 
+true imbalance.
+*This setup increases the odds of a strong reaction 
+when price reaches the actual supply or demand 
+zone.
+Stop Loss Orders
+ODDS BOOSTER
+Trading Psychology (1) – Handling Losses/Losing Streaks
+Trading Psychology & Losing Streaks
+Losing streaks are inevitable, even for the best traders. The key is to 
+understand that losses are part of a probabilistic game, not a reflection 
+of your skill in the moment.
+How to handle losing streaks:
+•
+Stick to your strategy – Deviating out of frustration leads to bigger 
+mistakes.
+•
+Trust the probabilities – A proven edge plays out over hundreds of 
+trades, not a handful. But make sure you have a backtested proven 
+trading strategy
+•
+Avoid revenge trading – Emotional decisions make losing streaks 
+worse.
+•
+Have data to show the average drawdown you can expect to have, and 
+the MAX drawdown you could expect to have.. So that when it happens, 
+you won’t be shocked and make bad emotional decisions 
+*Your success isn’t about avoiding losses, it’s about managing them while 
+staying disciplined
+*Losing is something that you can only be comfortable with after you have 
+lost a lot of trades. In other words, experience is the best teacher!
+Keep this chart on hand to 
+remind yourself
+Trading Psychology (2) – Profit Simulator 
+•
+This is my favorite tool to use to get an idea of what a specific winning % with a 
+specific R:R will look like. This helps me visualize my success and visualize what a 
+potential losing streak will look like. You just need to input your account size, your 
+win rate and your R:R and you can simulate any number of trades that you want 
+•
+I have no affiliation with this website
+www.winrate.io
+It even does a breakdown of EVERY trade, so 
+you can see your average losing streak
+Trading Psychology (3) – Realistic Expectations 
+Realistic Trading Expectations
+Many traders chase unrealistic returns, 
+influenced by online gurus showing massive 
+profits. In reality, if you can consistently beat the 
+stock market’s average return (8-10% per year), 
+you’re already ahead of most traders.
+What’s a realistic goal?
+ 20-30% per year is incredible if achieved 
+consistently.
+ Returns depend on frequency of trades & 
+risk management.
+ Most “gurus” online fake their profits to sell 
+a dream, it’s easy to manipulate screenshots & 
+account balances.
+*Long term consistency beats short term gains, 
+focus on learning how to trade FIRST, and the 
+money will naturally come if you know how to 
+trade.
+These are 2 great videos showing exactly how these fake trading gurus are faking
+their trading returns
+Trading Psychology (4) – Common Myths and Lies 
+Common Myths in Trading That Gurus Promote
+Social media is full of fake trading promises designed to sell you a dream. Here are some of the biggest lies traders fall for:
+ "$100 per day trading" – Markets don’t pay on a daily schedule. Profits fluctuate, and some days you won’t make money.
+ "Turn $50 into $50,000" – While possible, it’s extremely rare and usually involves reckless gambling, not trading.
+ "90% win rate" – Even top traders lose often. The key is risk management, not a perfect win rate.
+ "Quit your 9-5 with this strategy" – Trading success takes years, and most traders never replace a full-time income.
+If it sounds too good to be true, it always is. Real trading is about consistency, not get rich quick schemes.
+Here are some great examples of some 
+YouTube video thumbnails you come across 
+when searching “Trading for Beginners” on 
+YouTube. This is pure clickbait in order to 
+psychologically manipulate you into thinking 
+trading is simple and that you are going to 
+make hundreds of thousands of dollars. 
+BEWARE of people and videos like this

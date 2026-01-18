@@ -1,0 +1,595 @@
+ORDER FLOW
+ @axionfuturos
+www.axionfuturos.com
+G U Í A  P R Á C T I C A   
+AXION FUTUROS
+D E  C E R O  A   I N V E R T I R  C O M O  U N
+V E R D A D E R O  C R A C K  F I N A N C I E R O
+AXION FUTUROS
+.
+Copyright © 2023 por Germán G. Salazar.
+ORDER FLOW
+G U Í A  P R Á C T I C A   
+D E  C E R O  A   I N V E R T I R  C O M O  U N
+V E R D A D E R O  C R A C K  F I N A N C I E R O
+Contenido
+INDICE
+Introducción al Order Flow - El Origen. ........................................................................................                   
+La Importancia del Precio. ..........................................................................................................................                   
+La Importancia del Volumen. ...................................................................................................................                   
+Teoría de Subasta de Los Mercados. ..............................................................................................                   
+Representación Gráfica de La Oferta y Demanda de los Mercados. .............
+Que es el Order Flow. .....................................................................................................................................
+Que es el Footprint. ..........................................................................................................................................
+Estructura de la vela en el Footprint. .............................................................................................
+Órdenes Agresivas y Órdenes Pasivas. .........................................................................................
+Libro de Órdenes ASK vs BID. ..............................................................................................................
+Diferentes Tipos de Compradores y Vendedores. ............................................................
+Participantes Agresivos. ................................................................................................................................
+Participantes Pasivos. ......................................................................................................................................
+Importancia de los Participantes Agresivos y Pasivos. ................................................
+Niveles de Desequilibrio. .............................................................................................................................
+Desequilibrio Agrupado. ................................................................................................................................
+Qué Tipo de Gráficos se pueden utilizar con Footprint. ............................................
+Características comunes de una oportunidad para operar. ....................................
+Cómo puede ayudar el Order Flow en mi operativa. .................................................... 
+Una última palabra. ............................................................................................................................................
+1
+2
+3
+5
+5
+6
+7
+8
+8
+10
+12
+13
+15
+16
+17
+17
+19
+20
+22
+22
+Desde los años 1848 hasta el 2000 los traders profesionales se reunían en los llamados
+anillos o pits para comerciar los contratos de futuros de diferentes productos básicos en
+la CBOT y la CME.
+En los años 1848 a 2000, la Bolsa de Valores de Chicago (Chicago Board of Trade, CBOT)
+y la CME (Chicago Mercantil Exchange) eran una de las principales bolsas de futuros en el
+mundo. Durante ese período, la CBOT operaba principalmente como una bolsa pit (ring
+exchange) en la que los compradores y vendedores se reunían en una sala de trading
+para negociar contratos de futuros en productos básicos como granos, materias primas y
+energía. 
+El trading en la CBOT se llevaba a cabo a través de un sistema de subastas y ofertas
+públicas, donde los participantes presentaban ofertas y demandas en contratos de futuros.
+Los precios se determinaban por la interacción entre los compradores y vendedores, y los
+comerciantes podían ver y participar en las ofertas y demandas en tiempo real en la sala
+de trading. Además de la negociación en el pit, la CBOT también ofrecía servicios de
+compensación y liquidación para garantizar la seguridad y la integridad de las
+transacciones. 
+Es importante tener en cuenta que el mercado de futuros ha evolucionado
+significativamente desde los años 2000, y la CBOT Ahora fusionada, como CME Group ha
+adoptado muchas mejoras tecnológicas y operativas para mantenerse a la vanguardia. Hoy
+en día, la CBOT opera principalmente a través de un sistema electrónico de negociación, y
+los participantes pueden negociar desde sus computadoras y dispositivos móviles en todo
+el mundo por medios de plataformas de negociación online y herramientas volumétricas
+para seguir flujo de ordenes (order flow).
+Imagen 1 – Pozo de negociación de CBOT. Chicago, USA.
+1
+WWW.AXIONFUTUROS.COM
+INTRODUCCIÓN AL ORDER FLOW - EL ORIGEN 
+El precio es una de las piezas de información más importantes en el comercio. El precio
+es lo que hace que la gente quiera comprar o vender una mercancía. El cambio en el
+precio de un producto básico es el factor determinante entre una ganancia o una pérdida
+para los comerciantes.
+El objetivo de los comerciantes es comprar cuando el precio es bajo y vender cuando es
+alto. Eso es sentido común, Trading básico. Entonces, ¿por qué tanta gente pierde dinero
+en el trading?
+Cuando el precio de un producto comienza a moverse, debe haber una fuerza lo
+suficientemente grande detrás de él para superar su fuerza opuesta. Dicho de otra
+manera, tiene que haber más compradores que vendedores para que el precio suba o más
+vendedores que compradores para que el precio baje. Los participantes del mercado
+hacen que el mercado se mueva con sus actividades de compra o venta.
+Cuando el precio sale de un área puede determinar si el movimiento inminente será
+fuerte o débil. El hecho de que el precio se haya movido no significa que continuará en
+esa dirección. Saber CÓMO se movió el precio es importante para comprender la salud
+del mercado, si es fuerte o débil.
+Imagen 2 –Grafico de la plataforma online de comercio. Ninjatrader 8.
+2
+WWW.AXIONFUTUROS.COM
+LA IMPORTANCIA DEL PRECIO
+LA IMPORTANCIA DEL VOLUMEN
+¿Con qué frecuencia ha visto la acción del precio en un gráfico como el de arriba?
+Es fácil mirar un gráfico y ver una barra larga hacia arriba y pensar "todo el mundo está
+comprando". ¿Quieres comprar también? El mercado puede continuar al alza, lo ves todo
+el tiempo en el mercado. Sin embargo, no es raro que estas barras alcistas largas en un
+gráfico sean seguidas inmediatamente por unas barras bajistas largas. Pero hasta que
+mires el siguiente componente, el volumen, no puedes juzgar qué tan fuerte es el
+movimiento.
+Ahora bien, lo que es más importante, es quién está detrás del movimiento.
+El volumen también es una parte importante del arsenal de un trader, pero también es
+quizás uno de los menos comprendidos. Hasta ahora, la mayoría de los análisis de
+volumen se han realizado sobre el volumen total de la barra. El order flow desglosa el
+volumen por el monto negociado en el lado de la demanda y el monto negociado en el
+lado de la oferta. Ahora los traders pueden determinar si los compradores fueron
+agresivos o pasivos y si los vendedores fueron agresivos o pasivos, conceptos que
+veremos más adelante. El precio y el volumen vistos juntos ayudarán al comerciante a
+determinar el estado actual del mercado y si la oferta y la demanda están desequilibradas.
+Tradicionalmente el volumen se ha mirado y analizado después del hecho, no como está
+ocurriendo. En general, el volumen se trazaría a lo largo de la parte inferior y se usaría
+para confirmar una tendencia. 
+Imagen 3 –Grafico de candlestick – importancia del precio. Ninjatrader 8.
+3
+WWW.AXIONFUTUROS.COM
+El problema que siempre tuve al mirar el volumen de esta manera simplista y ya
+rudimentaria y no podía diferenciar entre los volúmenes negociados en la demanda y el
+volumen negociado en la oferta.
+Si observa el volumen de manera simplista en sí mismo, su significado tiene poco valor
+porque no sabe dónde está el precio en relación con la cantidad de volumen negociado.
+Una vez que comienza a observar el volumen internamente dentro de la propia barra en
+relación con el precio, comienza a comprender el impulso dentro del mercado. El
+volumen es quizás la información más importante a la hora de determinar la fuerza de
+una tendencia. Los mercados se mueven hacia arriba, hacia abajo o de forma lateral con
+el tiempo y el precio.
+¡Todo inicia en una subasta pública!
+Imagen 4 –Grafico de candlestick – importancia del volumen. Ninjatrader 8
+4
+WWW.AXIONFUTUROS.COM
+Ahora bien, todo inicia en un entorno que facilita la competencia entre compradores y
+vendedores. En un mercado de subastas, los compradores indican el precio máximo que
+están dispuestos a pagar por un activo, mientras que los vendedores expresan el precio
+más bajo al que se sentirían cómodos aceptando.
+Los analistas técnicos le dirán que el volumen es una medida de la fuerza de la
+tendencia actual del precio.
+TEORÍA DE SUBASTA DE LOS MERCADOS
+REPRESENTACIÓN GRÁFICA DE LA OFERTA Y DEMANDA
+La teoría de subasta de los mercados se utiliza para explicar cómo se determinan los
+precios en los mercados financieros. Según esta teoría, los precios en los mercados
+financieros se determinan a través de la interacción de los compradores y vendedores en
+el mercado. Cada participante en el mercado tiene su propia valoración y expectativa
+sobre el valor futuro de un activo, y el precio se forma a partir de la oferta y la demanda.
+La teoría de subasta de los mercados sugiere que los precios en los mercados
+financieros son el resultado de una serie de subastas, en las que los compradores y
+vendedores ofrecen y demandan activos. Los precios se mueven en la dirección de la
+oferta y la demanda, y las fluctuaciones en el precio representan el equilibrio entre la
+oferta y la demanda.
+Esta teoría es una forma útil de entender cómo funcionan los mercados financieros y
+cómo se determinan los precios. Sin embargo, es importante tener en cuenta que los
+precios en los mercados financieros pueden ser influenciados por una gran cantidad de
+factores, incluyendo las noticias económicas, la incertidumbre política y los cambios en
+las condiciones económicas globales.
+La teoría de subasta de los mercados financieros se puede representar a través de varios
+modelos y gráficos. Una forma común de hacerlo es a través de un modelo de oferta y
+demanda, en el cual se representan las curvas de oferta y demanda en un gráfico
+bidimensional, con la cantidad en el eje horizontal y el precio en el eje vertical.
+Imagen 5 –gráfica de la oferta y demanda de los mercados.
+La curva de oferta representa la cantidad de un activo que los vendedores están
+dispuestos a vender a un determinado precio, mientras que la curva de demanda
+representa la cantidad de un activo que los compradores están dispuestos a comprar a
+un determinado precio.
+5
+WWW.AXIONFUTUROS.COM
+En el equilibrio de mercado, donde la oferta y la demanda se igualan, se alcanza un
+precio de equilibrio en el que la cantidad ofrecida y la cantidad demandada son iguales.
+Otra forma de representar la teoría de subasta de los mercados financieros es a través
+de un modelo de liviano y pesado, que describe cómo los participantes más informados o
+"livianos" pueden influir en el precio de un activo a través de sus acciones de compra y
+venta.
+Esta otra forma se puede representar gráficamente en la distribución de Gauss, los
+valores se concentran alrededor de la media, y se dispersan a medida que nos alejamos
+de ella. La mayoría de los valores están cerca de la media, y los valores extremos son
+menos comunes. Esto se puede ver gráficamente en la forma de una campana simétrica,
+con la mayor parte de la masa de la distribución concentrada en el centro y
+disminuyendo hacia los extremos.
+Imagen 6 –Campana de Gauss, Curva de distribución normal.
+¿QUE ES EL ORDER FLOW?
+El Order Flow es un término que se refiere a la cantidad de compra y venta que se
+realiza en un activo en un momento determinado. Es decir, se refiere a la secuencia de
+órdenes que se realizan para comprar y vender un activo en el mercado. El Order Flow
+proporciona información sobre la oferta y la demanda de un activo en un momento
+determinado, lo que puede ayudar a los traders a tomar decisiones informadas sobre
+cuándo comprar y vender.
+El flujo de ordenes se puede medir de varias maneras, incluyendo el seguimiento de las
+órdenes que se están ejecutando en el mercado, así como el análisis de la actividad de
+compra y venta en los libros de órdenes. Además, el Order Flow se puede visualizar
+mediante gráficos especiales, como el Grafico de huella (Footprint) (Ver imagen 7), que
+muestra la actividad de compra y venta en un gráfico de precios como ordenes ya
+ejecutadas.
+6
+WWW.AXIONFUTUROS.COM
+¿QUE ES EL FOOTPRINT?
+El análisis del flujo de ordenes es una herramienta valiosa para los traders que buscan
+entender la dinámica del mercado y tomar decisiones informadas sobre cuándo comprar
+o vender un activo financiero. Al analizar el Order Flow, los traders pueden identificar
+patrones y tendencias en la actividad de compra y venta, lo que puede ayudarles a
+predecir la dirección futura de los precios.
+El Footprint es la representación visual de la actividad del Order Flow en un gráfico de
+precios. Es un tipo de gráfico que muestra la cantidad de compra y venta de un activo en
+un momento determinado, organizado por precio, volumen y tiempo dentro de la barra. 
+En el Footprint, los precios se agrupan en posición y colores para indicar la cantidad de
+compra (normalmente se muestran en la posición derecha de la barra y en color verde) o
+venta (normalmente se muestran en la posición izquierda de la barra y en color rojo) que
+se ha realizado a un precio determinado.
+Imagen 7 –Grafico de Footprint del futuro ES (SP500). Ninjatrader 8.
+El Footprint puede ser muy útil para los traders que utilizan el análisis de Order Flow, ya
+que proporciona una representación visual de la actividad de compra y venta que se está
+llevando a cabo en el mercado. Al analizar el Footprint, los traders pueden identificar
+patrones y tendencias en la actividad del Order Flow, lo que puede ayudarles a tomar
+decisiones informadas sobre cuándo comprar o vender un activo.
+Sin embargo, es importante destacar que el Footprint es una herramienta avanzada y que
+requiere una comprensión sólida de la dinámica del mercado, además de un conocimiento
+algo avanzado de la teoría de mercados como la ley de oferta y demanda, y el
+mecanismo del algoritmo de cruce de órdenes del mercado de futuros.
+7
+WWW.AXIONFUTUROS.COM
+ESTRUCTURA DE LA VELA EN EL FOOTPRINT
+La estructura de la vela con el grafico de huella se refiere a la representación gráfica de
+la actividad de compra y venta en un mercado financiero. En un gráfico de velas, la vela
+se divide en dos partes: el cuerpo y las mechas. El cuerpo representa el rango entre el
+precio de apertura y cierre durante un período determinado, mientras que las mechas
+representan el rango máximo y mínimo durante el mismo período.
+Imagen 8 –Estructura de la vela en el Footprint
+El Order flow se refiere a la dirección y volumen de las órdenes de compra y venta en
+un mercado financiero. Al combinar la información de Order Flow con la estructura de la
+vela, se puede obtener una representación visual de la actividad de compra y venta en
+un mercado y cómo está afectando el precio.
+ÓRDENES AGRESIVAS Y ÓRDENES PASIVAS
+Las órdenes agresivas y las órdenes pasivas son dos tipos de órdenes utilizadas en el
+trading. Una orden agresiva es aquella que busca llevar a cabo una transacción lo más
+rápidamente posible, ajustándose a los precios disponibles en el mercado. Por otro lado,
+una orden pasiva es aquella que busca obtener el mejor precio disponible para una
+transacción, pero no está dispuesta a sacrificar la rapidez para lograrlo.
+En el trading, es común que los traders usen una combinación de órdenes agresivas y
+pasivas para adaptarse a diferentes situaciones del mercado y lograr sus objetivos de
+trading. Por ejemplo, un trader puede colocar una orden agresiva en un momento en que
+el mercado está muy activo y se mueve rápidamente, pero colocar una orden pasiva en
+un momento en que el mercado está más tranquilo y es más probable que el precio
+deseado esté disponible.
+8
+WWW.AXIONFUTUROS.COM
+Es importante tener en cuenta que las órdenes agresivas y las órdenes pasivas pueden
+afectar la estrategia de trading de diferentes maneras, y es importante conocer las
+implicaciones de cada tipo de orden antes de utilizarlas.
+Para abrir y cerrar negociaciones los traders del mercado de futuros usan órdenes. Según
+el tipo de ejecución podemos diferenciarlas en órdenes a mercado (market order) y
+órdenes limitadas (limit order).
+Veamos una representación gráfica de una dinámica en el libro, los operadores que usan
+ordenes limitadas son los participantes que exponen sus órdenes en el libro anunciando
+su disposición a ofertar o demandar a un precio especifico. Los participantes que usan
+órdenes a mercado son los que llegan con la intención de comprar al precio dispuesto en
+la mejor última oferta o demanda.
+Imagen 9 –Órdenes pasivas (Órdenes limitadas – Limit Order).
+Cada orden que un operador inicia a mercado, esto se conoce como orden agresiva, ya
+sea de compra o venta, y esta se cruza con una orden opuesta limitada de compra/venta
+que está a la espera de ser llenada, lo que se conoce como orden pasiva, perteneciente
+a otro operador. (ver imagen 10).
+9
+WWW.AXIONFUTUROS.COM
+Imagen 10 –Órdenes agresivas (Órdenes a mercado – Compra a mercado).
+Las órdenes a mercado, también conocidas como órdenes agresivas, son órdenes que se
+ejecutan inmediatamente al mejor precio disponible en el mercado. Estas órdenes no
+tienen un precio límite específico y se utilizan para conseguir una ejecución rápida y
+efectiva.
+lo importante es entender que una orden agresiva inicia la negociación, es la que mueve
+el precio, y la que se cruza con una orden limitada opuesta. 
+Los mercados se mueven gracias a las compras y ventas a mercado que ejecutan los
+operadores adaptándose a los precios de órdenes limitadas que cumplen sus
+expectativas. 
+La visualización en el footprint nos muestra el volumen de transacciones cruzadas, a
+mercado contra limitadas, mostrando la presión que ejerce cada una.
+LIBRO DE ÓRDENES ASK vs BID
+El libro de órdenes es un registro electrónico que muestra todas las órdenes limitadas de
+compra y venta en un mercado. Las órdenes de compra limitada se conocen como BID y
+las órdenes limitadas de venta se conocen como ASK.
+10
+WWW.AXIONFUTUROS.COM
+Todas las órdenes limitadas emitidas por los operadores en un mercado determinado
+forman parte del libro de órdenes. En inglés esta herramienta se llama Depth Of Market
+(DOM), lo que se traduce a español como “profundidad de mercado”.
+Imagen 11 – Libro de Órdenes ASK vs BID.
+Las órdenes BID son aquellas que se utilizan para comprar un contrato de futuro a un
+precio determinado o mejor. Por ejemplo, si un inversor quiere comprar 28 contratos de
+futuros del mercado ES (SP500) a un precio de 4133,25, colocaría una orden BID a ese
+precio. Si hay un vendedor o varios vendedores que emitan órdenes a mercado que
+quiera vender contratos del Futuro ES (SP500 a ese precio, la transacción se realizará. 
+Las órdenes ASK son aquellas que se utilizan para vender un contrato de futuro a un
+precio determinado o mejor. Por ejemplo, si un inversor quiere vender 4 contratos de
+futuros del mercado ES (SP500) a un precio de 4133,50, colocaría una orden ASK a ese
+precio. Si hay un comprador o varios compradores que emitan órdenes a mercado que
+quiera comprar contratos del Futuro ES (SP500) a ese precio, la transacción se realizará.
+11
+WWW.AXIONFUTUROS.COM
+El libro de órdenes se actualiza en tiempo real y muestra todas las órdenes disponibles
+en el mercado. La profundidad del libro de órdenes, es decir, el número de órdenes
+disponibles en el libro de órdenes, puede variar dependiendo del mercado y del activo.
+Para los traders, el libro de órdenes es una herramienta valiosa para entender la dinámica
+del mercado y para tomar decisiones de compra y venta informadas.
+DIFERENTES TIPOS DE COMPRADORES Y VENDEDORES
+Todos los libros sobre el comercio de futuros dicen que el mercado es un juego de suma
+cero. Por cada comprador hay un vendedor. Esto es cierto, pero no todo el mundo opera
+en el mercado de futuros por las mismas razones.
+Es una creencia común que todos están operando en el mercado de futuros para obtener
+ganancias. Ese no es siempre el caso, a pesar de que la gran mayoría de las
+transacciones se realizan para obtener ganancias. Las operaciones de futuros podrían
+utilizarse como cobertura. Cuando alguien está largo en una materia prima subyacente,
+vende los futuros para cubrir su riesgo de precio. Los agricultores han estado haciendo
+esto durante siglos como una forma de seguro. Si la posición de futuros pierde dinero, no
+se preocupan tanto. Al igual que con el seguro de vida, no te sientes mal cuando sabes
+que no vas a morir y la familia no puede reclamar el dinero del seguro, hasta que se
+produzca el fallecimiento de la persona.
+Hay muchas otras razones por las que las personas realizan operaciones en los mercados
+de futuros que no tienen el único propósito de ganar dinero por sí mismos o sin un
+sesgo direccional. Una posición de gran tamaño puede ser parte de una operación de
+arbitraje en la que un operador está largo/corto en diferentes mercados, tratando de
+aprovechar las minúsculas diferencias de precios. Una operación puede ser parte de un
+diferencial entre mercados correlacionados. Hay muchas razones, demasiada diría yo, para
+mencionarlas solo en esta guía. Pero cada razón ayuda a explicar por qué un mercado
+puede facilitar el comercio tanto en la demanda como en la oferta y no moverse mucho.
+Como puede ver, hay varios tipos diferentes de compradores y vendedores. Ahora bien,
+como podemos ser capaces de distinguir entre ellos y que le ayude a comprender en
+parte lo que el mercado le muestra en cuanto a su dirección.
+¿Qué significa cuando hay un comprador agresivo? Significa que alguien compró en la
+oferta. Pagaron el precio de mercado para sacarnos de una posición.
+¿Qué significa cuando hay un vendedor agresivo? Significa que alguien vendió en la
+demanda. Vendieron en el mercado para entrar o salir de una posición.
+¿Qué significa cuando hay compradores pasivos? Significa que compraron al precio de la
+demanda. Un vendedor agresivo se lo vendió.
+12
+WWW.AXIONFUTUROS.COM
+¿Qué significa cuando hay vendedores pasivos? Significa que vendieron al precio de la
+oferta. Un comprador agresivo les compró.
+Generalmente encuentro que los compradores y vendedores agresivos son los que
+necesitan entrar en una posición. Es posible que no sepamos la razón por la que estos
+participantes están entrando en la posición de manera tan agresiva, pero cuando lo
+hacen, conducen a desequilibrios, lo que es una señal de que el mercado se está
+preparando para moverse.
+Los compradores y vendedores pasivos son menos agresivos, pero igual de importantes.
+Proporcionan apoyo y resistencia al mercado. Son los compradores en lo bajo y los
+vendedores en lo alto. Cuando un mercado no puede superar a un gran comprador
+pasivo, es una señal de que el mercado puede estar listo para cambiar.
+PARTICIPANTES AGRESIVOS
+En los viejos tiempos, cuando un mercado se movía sin una razón clara, los corredores
+decían "hay más compradores que vendedores" o viceversa. Sin embargo, el problema
+con eso es que simplemente no es cierto. No hay más compradores o vendedores. Lo
+que tenemos es diferentes tipos de compradores y vendedores. Hay compradores y
+vendedores agresivos y hay compradores y vendedores pasivos. Cada barra está
+compuesta tanto por compradores y vendedores agresivos como por compradores y
+vendedores pasivos.
+A lo largo de este guía, verás las palabras “compradores agresivos” y “vendedores
+agresivos”. Cuando un trader o un inversor está siendo comprador agresivo, está
+golpeando a la oferta o levantando la oferta. Esencialmente están pagando el precio de
+mercado para ingresar al mercado. Los participantes agresivos remueven a participantes
+pasivos con órdenes limitadas en reposo.
+Los compradores y vendedores agresivos están representados vendiendo en la demanda
+o comprando en la oferta. Están dispuestos a vender o comprar al precio de mercado
+porque quieren salir y quieren entrar.
+Un comprador agresivo es alguien que está dispuesto a pagar lo que pide el vendedor
+pasivo. Un vendedor agresivo es alguien que está dispuesto a vender al precio que
+ofrece el comprador pasivo. (ver la imagen 10).
+Cuando vea que grandes compradores o vendedores agresivos ingresan al mercado, debe
+observar lo que hace el mercado después. ¿El mercado se recupera? ¿Se vende? ¿Vacila?
+¿Se absorbe? Cuando hay compradores grandes y agresivos, el mercado suele
+recuperarse. Cuando hay grandes vendedores agresivos, el mercado generalmente se
+liquida. 
+13
+WWW.AXIONFUTUROS.COM
+Imagen 12 – Órdenes agresivas (Órdenes a mercado – Compradores agresivos).
+Es fácil confundir compras y ventas agresivas con desequilibrios de compra y venta. La
+diferencia es que para cada operación hay un comprador agresivo y un vendedor pasivo
+o un vendedor agresivo y un comprador pasivo, un participante será agresivo y el otro
+será pasivo; un desequilibrio de compra o venta no tiene por qué ocurrir. Se produce un
+desequilibrio cuando la relación de compra/venta está por encima de cierto nivel.
+Imagen 13 – Órdenes agresivas (Órdenes a mercado – Vendedores agresivos).
+Si el mercado no hace lo que se supone que debe hacer, es probable que se amplifique
+el movimiento contrario.
+14
+WWW.AXIONFUTUROS.COM
+PARTICIPANTES PASIVOS
+Por sí solo, mirar a los participantes agresivos y tratar de determinar la dirección del
+mercado es un poco difícil porque en cada operación hay un participante agresivo y un
+participante pasivo. Tienes que llevar la información en contexto al resto del mercado.
+Por supuesto, cada comprador debe encontrarse con un vendedor y ese es el tema del
+siguiente capítulo: participantes pasivos.
+Los participantes pasivos son aquellos que están dispuestos a sentarse en la demanda o
+sentarse en la oferta para entrar en un comercio. No están moviendo su precio para
+entrar en el mercado. Han decidido que en un nivel particular quieren comprar o vender
+y están dispuestos a sentarse allí hasta que se llenen. Los participantes pasivos
+ingresarán al mercado con órdenes limitadas. Los participantes agresivos intercambiarán
+órdenes limitadas de participantes pasivos.
+Imagen 14 – Participantes pasivos (Órdenes pasivas – demanda).
+la mayoría de los comerciantes les gusta observar lo que hacen los participantes
+agresivos, vigilar a los participantes pasivos puede ser extremadamente rentable ya que
+sus niveles a menudo pueden significar puntos de inflexión importantes en el mercado. 
+15
+WWW.AXIONFUTUROS.COM
+Los participantes pasivos suelen ser instituciones que pueden ayudar a establecer los
+máximos o mínimos de los precios. 
+Cuando el precio es demasiado bajo, intervienen y compran todo. Cuando el precio sube
+demasiado, venden todo lo que pueden. Cuando ve números grandes que se negocian en
+el lado de la demanda a un nivel bajo o números grandes que se negocian en el lado de
+la oferta a un nivel alto, generalmente son buenas indicaciones de instituciones o
+participantes pasivos.
+Imagen 15 – Participantes pasivos (Órdenes pasivas – oferta).
+LA IMPORTANCIA DE LOS PARTICIPANTES AGRESIVOS Y PASIVOS 
+Cuando el mercado comienza a moverse, se necesitan órdenes de mercado para subir o
+bajar el precio. Las órdenes limitadas no mueven el mercado. Para que el mercado suba,
+los traders tienen que comprar a precios posteriormente más altos. Para que el mercado
+baje, los traders tienen que vender a precios más bajos. 
+El mercado tiene que funcionar a través de niveles de compradores o vendedores
+pasivos, esto es básico y fundamental.
+16
+WWW.AXIONFUTUROS.COM
+NIVELES DE DESEQUILIBRIO
+El volumen negociado a un nivel de precio en el mercado puede estar equilibrado o
+desequilibrado. Cuando un nivel está desequilibrado, proporcionalmente hay más
+compradores o vendedores en ese nivel. Las proporciones más utilizadas son 300% y
+400%.
+¿Qué significa cuando hay un desequilibrio de compra? Significa que la cantidad
+comprada en la oferta es superior a una proporción establecida que la cantidad
+negociada en la demanda, generalmente 300% (3-1) o 400% (4-1). Puede que no sea un
+solo comprador, pueden ser varios, pero lo importante es que la cantidad negociada es
+mayor en la oferta que en la demanda.
+¿Qué significa cuando hay un desequilibrio de ventas? Significa que la cantidad vendida
+en la demanda es mayor que una proporción establecida de la cantidad negociada en la
+oferta, generalmente 300 % (3-1) o 400 % (4-1). Puede que no sea solo un vendedor,
+pueden ser varios, pero lo importante es que la cantidad negociada es mayor en la
+demanda que en la oferta.
+Así es como se ven los niveles de desequilibrio en un gráfico de Footprint:
+Imagen 16 – Niveles de desequilibrio (Imbalance).
+Los desequilibrios agrupados son niveles importantes a tener en cuenta al iniciar una
+posición. Cuando obtiene desequilibrios agrupados de 3 o más uno encima del otro, es
+una buena señal de una fuerte presión en el mercado y que el mercado continuará en
+esa dirección. Actúa de cierta forma como soporte y resistencia.
+DESEQUILIBRIO AGRUPADO
+17
+WWW.AXIONFUTUROS.COM
+Imagen 17 – Desequilibrio agrupado (STACKED IMBALANCE BUY).
+La razón por la que los desequilibrios agrupados son considerados buenos niveles de
+soporte y resistencia, ya que son niveles en los que el mercado se vendió agresivamente
+en una demanda o se compró agresivamente en una oferta. 
+En teoría, estos niveles de desequilibrio agrupados son niveles en los que los
+participantes querían ingresar agresivamente al mercado, por lo que cuando el mercado
+vuelve a probar esos niveles, los mismos participantes pueden aparecer nuevamente.
+Imagen 18 – Desequilibrio agrupado (STACKED IMBALANCE SELL).
+18
+WWW.AXIONFUTUROS.COM
+La belleza de los desequilibrios agrupados es que son excelentes entradas para
+operaciones de bajo riesgo. Muy a menudo, el precio retrocederá a una zona de
+desequilibrio agrupado antes de continuar en la dirección del desequilibrio.
+Durante el transcurso del día de negociación puede haber muchos desequilibrios
+acumulados. Habrá algunos que funcionarán maravillosamente, pero la mayoría fallará.
+Esto se debe a que necesitamos estrategias con más estructura con niveles claves y
+zonas de oportunidad generadas por los operadores de mayor capital, esto debemos
+combinarlo con otras herramientas para aumentar su efectividad, en nuestros
+entrenamientos de order flow te enseñamos como utilizarlos como parte de sistemas
+robustos y consistentes.
+QUÉ TIPO DE GRÁFICOS SE PUEDEN UTILIZAR CON FOOTPRINT
+Utilizo una variedad de gráficos diariamente en mi análisis de los mercados. No estoy
+atado a un tipo particular de gráfico. Hacerlo sería una tontería. Hay diferentes tipos de
+participantes en el mercado, desde el muy corto plazo hasta el muy largo plazo. 
+Hay tres tipos de gráficos que me gusta usar: gráficos de rango, gráficos de volumen y
+gráficos de tiempo. Aunque los tres tipos de gráficos tienen las mismas variables de
+precio, volumen y tiempo, cada gráfico tiene una ventaja lo que lo hace diferente y útil.
+Mi primera elección de gráfico a utilizar es un gráfico basado en la volatilidad, también
+conocido como gráfico de rango, donde el volumen y el tiempo son variables. Con un
+gráfico de rango, las barras se crean cuando el precio se mueve. Un gráfico de barras de
+10 rangos tendrá un tamaño de 10 tick. El precio tendría que moverse 10 tick para que
+se cree una nueva barra. Puede establecer la cantidad de tick que quiera. Las barras
+nuevas solo se formarán cuando se mueva el precio. Si el precio no se mueve o está
+atascado en un rango dentro de la barra, no se formará una nueva barra hasta que se
+mueva fuera de la barra. Cuando el precio se sale del rango establecido de la barra, se
+formará una nueva barra.
+La segunda opción de tipo de gráfico que uso son los gráficos basados en volumen
+donde el precio y el tiempo son las variables. Puede elegir cualquier cantidad de volumen
+para este tipo de barra. Cada barra tendrá aproximadamente la misma cantidad de
+volumen que se negocia en esa barra y cuando el volumen exceda la cantidad
+establecida, se formará una nueva barra. Cuando digo que cada barra tendrá
+aproximadamente la misma cantidad de volumen, por ejemplo, una barra de 5000
+volúmenes, una barra puede tener 4988 lotes mientras que la barra siguiente puede tener
+5012. Esto sucede cuando las operaciones se dividen entre barras. 
+Habrá ocasiones en las que se necesiten muchos niveles de precios para facilitar una
+operación de 5000 lotes y habrá ocasiones en las que se puedan negociar 5000 lotes sin
+mover casi nada el precio. Esta es información valiosa que se puede utilizar para tomar
+decisiones comerciales.
+19
+WWW.AXIONFUTUROS.COM
+CARACTERÍSTICAS COMUNES DE UNA OPORTUNIDAD PARA OPERAR
+Las oportunidades comerciales surgen cuando puede identificar los desarrollos del
+mercado a medida que ocurren. Cualquier forma de análisis de mercado solo es útil en la
+medida en que sea legible y confiable. Las oportunidades de trading deben ser fácilmente
+reconocibles y determinar la dirección del mercado. El footprint me permite ver
+rápidamente las oportunidades en desarrollo y vigilarlas a medida que se desarrollan para
+estar listo para negociarlas cuando se puedan confirmar.
+Ser un trader exitoso no es tan fácil como lo presentan los santos gurús del trading, se
+requiere mucho estudio y experiencia. La experiencia es un largo proceso de observar los
+mercados y aprender a reconocer las situaciones a medida que aparecen.
+A continuación, se muestran unas imágenes con ejemplos de situaciones reales donde se
+refleja el uso Order Flow a través de ordenes agresivas con zonas de desequilibrios
+agrupados.
+El tercer tipo de gráfico que observo son los gráficos basados en el tiempo en los que el
+precio y el volumen son variables.
+El gráfico de 5 minutos, sin embargo, para tener una idea de la importancia del volumen
+en el trading, necesita períodos en los que se negocie el volumen. Si el período de
+tiempo es demasiado corto, es posible que no haya suficiente volumen negociado para
+comprender lo que está sucediendo en el mercado. Los gráficos de un minuto son
+demasiado cortos, cinco minutos dan una mejor visión del mercado. Los gráficos basados
+en el tiempo son la forma en que la mayoría de los traders eligen ver el mercado.
+También me interesan los gráficos diarios, semanales y mensuales. Considero que los
+máximos y mínimos anteriores son importantes para observar y tener en cuenta al operar
+hoy.
+Imagen 19 – Footprint órdenes agresivas (STACKED IMBALANCE BUY).
+20
+WWW.AXIONFUTUROS.COM
+Otra situación de entrada basadas en un nivel de oportunidad para ir cortos en la subasta
+de la sesión USA y posterior confirmación una zona de agresión de órdenes a mercado
+mediante el footprint.
+Imagen 20 – Footprint órdenes agresivas (STACKED IMBALANCE SELL).
+El objetivo de rentabilidad y el control de riesgo de la operación se fundamentan en el
+footprint.
+¿CÓMO PUEDE AYUDAR EL ORDER FLOW EN MI OPERATIVA?
+Order Flow puede ayudarle a mejorar su operativa de varias formas. Primero, le ayudará a
+tomar mejores decisiones de trading al proporcionarle información detallada sobre el
+comportamiento actual del mercado y darle una idea de la fuerza de la tendencia y hacia
+donde se está moviendo el precio con mayor precisión. Además, le ayudará a optimizar
+su administración de riesgos al permitirle hacer un seguimiento de los cambios de
+precios, así como de los patrones de compra y venta, en tiempo real. Por último, le
+ayudará a encontrar nuevas oportunidades de trading mediante el uso de herramientas
+avanzadas para el análisis técnico y el análisis de sentimiento del mercado.
+Una última palabra 
+Un Day trader, no necesita temer a Algos o a las hienas de los mercados, que sacan un
+tick en una fracción de segundo con sistemas comerciales de alta frecuencia, debe
+enfocar toda su energía en desarrollar el sistema de trading con estrategias robustas, ser
+disciplinado respetar las reglas de su sistema y no bajar la guardia ante los stop loss que
+puedan saltar en su operativa diaria, es normal que salten los stop loss en cualquier
+estrategia, es normal que tengas días negativos o con ciertas perdidas, hay que recordar
+que las pérdidas son partes del sistema.
+22
+WWW.AXIONFUTUROS.COM
+Pero si tienes un buen porcentaje de operaciones acertadas y un buen ratio
+perdida/beneficio es clave para mantenerte en positivo, siempre digo esta frase “debes
+cortar rápido las perdidas y aumentar los beneficios, ningún sistema es perfecto”.
+Te invito a que visites nuestro sitio web,
+https://axionfuturos.com tenemos material que
+te puede servir y entrenamientos elites para day
+trading y scalping para que no detengas tu
+continuo crecimiento como un trader exitoso en
+los mercados.
+Equipo de Axion Futuros.
+
+23
+WWW.AXIONFUTUROS.COM
+ @axionfuturos
+www.axionfuturos.com
+AVISO DE RIESGO: 
+Todo el contenido publicado y distribuido por Axion Futuros y sus afiliados
+(colectivamente, la " Compañía ") debe tratarse sólo como información general. Ninguna
+de la información proporcionada por la Compañía o contenida en este documento tiene la
+intención de (a) asesoramiento de inversión, (b) una oferta o solicitud de una oferta para
+comprar o vender, o (c) una recomendación, respaldo o patrocinio de cualquier valor,
+empresa o fondo. Los testimonios que aparecen en los sitios web de la Compañía pueden
+no ser representativos de clientes y no son una garantía de desempeño o éxito futuros.
+El uso de la información contenida en los sitios web de la Compañía es bajo su propio
+riesgo y la Compañía y sus socios, representantes, agentes, empleados y contratistas no
+asumen ninguna responsabilidad por cualquier uso o mal uso de dicha información. 
+Los futuros y el comercio de divisas contienen un riesgo sustancial y no es para todos
+los inversores. Un inversor podría perder potencialmente todo o más que la inversión
+inicial del inversor. Solo el capital de riesgo (dinero que se puede perder sin poner en
+peligro la seguridad financiera o el estilo de vida de una persona) debe usarse para
+negociar y solo aquellas personas con suficiente capital de riesgo deben considerar la
+posibilidad de negociar. Nada de lo contenido en este documento es una solicitud u
+oferta para comprar o vender futuros, opciones o forex. El rendimiento pasado no es
+necesariamente indicativo de resultados futuros. 
+CFTC Required Disclaimer: Los resultados hipotéticos o simulados tienen ciertas
+limitaciones inherentes. A diferencia de un registro de rendimiento real, los resultados
+simulados no representan operaciones reales. Además, dado que las operaciones no se
+han ejecutado realmente, los resultados pueden haber compensado en exceso o en
+exceso el impacto, si lo hubiere, de ciertos factores del mercado, como la falta de
+liquidez. Los programas comerciales simulados en general también están sujetos al hecho
+de que están diseñados con el beneficio de la retrospectiva. No se hace ninguna
+representación de que cualquier cuenta logrará o es probable que logre ganancias o
+pérdidas similares a las que se muestran.
+24
+WWW.AXIONFUTUROS.COM
